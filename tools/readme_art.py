@@ -34,6 +34,8 @@ ICONS = {
     'catalog': 'M4 4v16M9 4v16M14 4l5 16M4 16h5',
     'setup': 'm4 5 7 7-7 7m10-1h7',
     'license': 'm12 2 8 3v6q0 7-8 11-8-4-8-11V5Zm-4 9 3 3 5-5',
+    'contact': 'M21 11a9 8 0 0 1-12 7.55L3 21l1.65-5.4A9 8 0 1 1 21 11ZM8 11h.1m3.9 0h.1m3.9 0h.1',
+    'support': 'M3 8h18v5H3ZM5 13v8h14v-8M12 8v13M12 8C3 8 4 2 7 2Q10 2 12 8C21 8 20 2 17 2Q14 2 12 8Z',
 }
 
 
@@ -102,7 +104,7 @@ def contents(lang, directory):
             'TITLE': escape(f'{num}　{title}'), 'OFFSET': str(-50*row),
             'DIGITS': digits, 'ICON': icon(ICONS[key], 0, 15, 20, 'var(--blue)'),
             'TEXT': label, 'SHIFT': number((w-222)/2), 'LEADER': number(w+120),
-            'SCENE': scene.strip(),
+            'SCENE': scene.strip(), 'HEIGHT': str(50 * len(chapters)),
         }
         svg = template
         for name, value in values.items():

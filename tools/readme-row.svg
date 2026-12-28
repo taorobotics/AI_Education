@@ -60,7 +60,7 @@
   }
  </style>
  <defs>
-  <clipPath id="frame"><rect width="100%" y="__OFFSET__" height="400" rx="18"/></clipPath>
+  <clipPath id="frame"><rect width="100%" y="__OFFSET__" height="__HEIGHT__" rx="18"/></clipPath>
   <clipPath id="leader"><rect x="__LEADER__" width="100%" height="50"/></clipPath>
   <linearGradient id="veil" gradientUnits="userSpaceOnUse" x1="0" x2="215">
    <stop stop-color="var(--paper)"/><stop offset=".3" stop-color="var(--paper)"/>
@@ -69,13 +69,13 @@
  </defs>
  <g clip-path="url(#frame)">
   <rect width="100%" height="50" fill="var(--paper)"/>
-  <svg x="100%" y="__OFFSET__" width="400" height="400" overflow="visible">
+  <svg x="100%" y="__OFFSET__" width="400" height="__HEIGHT__" overflow="visible">
    <g transform="translate(-400)">
     __SCENE__
-    <rect class="wash" x="-800" width="1200" height="400" fill="url(#veil)"/>
+    <rect class="wash" x="-800" width="1200" height="__HEIGHT__" fill="url(#veil)"/>
    </g>
   </svg>
-  <rect y="__OFFSET__" width="100%" height="400" rx="18" stroke="var(--edge)" stroke-width="2"/>
+  <rect y="__OFFSET__" width="100%" height="__HEIGHT__" rx="18" stroke="var(--edge)" stroke-width="2"/>
   <g class="digits">__DIGITS__</g>
   <g class="mark">__ICON__</g>
   <g class="chapter"><g transform="translate(__SHIFT__)">__TEXT__</g></g>

@@ -31,7 +31,9 @@
   <a href="#flight"><img src=".github/readme/contents/zh/flight.svg" width="100%" height="50" align="top" alt="05　课堂单词对战" /></a><br>
   <a href="#catalog"><img src=".github/readme/contents/zh/catalog.svg" width="100%" height="50" align="top" alt="06　教材收录范围" /></a><br>
   <a href="#setup"><img src=".github/readme/contents/zh/setup.svg" width="100%" height="50" align="top" alt="07　运行与部署" /></a><br>
-  <a href="#license"><img src=".github/readme/contents/zh/license.svg" width="100%" height="50" align="top" alt="08　素材与许可" /></a>
+  <a href="#license"><img src=".github/readme/contents/zh/license.svg" width="100%" height="50" align="top" alt="08　素材与许可" /></a><br>
+  <a href="#contact"><img src=".github/readme/contents/zh/contact.svg" width="100%" height="50" align="top" alt="09　联系与关注" /></a><br>
+  <a href="#support"><img src=".github/readme/contents/zh/support.svg" width="100%" height="50" align="top" alt="10　打赏支持" /></a>
 </p>
 
 ## <a name="recommended"></a><img src=".github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　赞助商 · LinoRoute
@@ -191,5 +193,39 @@ python tools/package_site.py
 - 书目来源包括[国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial)和 [China-Textbook-New](https://github.com/NBrangerF/China-Textbook-New)。感谢 [livebook](https://github.com/derekfuture/livebook) 与 [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) 提供灵感。教材、平台资源及第三方组件的权利仍归各自权利人，项目 MIT 许可不涵盖这些内容。
 
 欢迎[反馈书目错误或贡献互动页](https://github.com/taorobotics/AI_Education/issues)。核对页码时请附年级、学科、版次、册次、来源链接，并区分印刷页与 PDF 文件页。请勿提交学生信息或未经授权的教材文件。
+
+## <a name="contact"></a><img src=".github/readme/icons/contact.svg" width="28" align="absmiddle" alt=""> 09　联系与关注
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="docs/qrcodes/wechat.png" width="180" alt="加微信"><br>
+      <strong>加微信</strong><br>
+      <sub>二维码待上传</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="docs/qrcodes/wechat-official.png" width="180" alt="关注公众号"><br>
+      <strong>关注公众号</strong><br>
+      <sub>二维码待上传</sub>
+    </td>
+  </tr>
+</table>
+
+## <a name="support"></a><img src=".github/readme/icons/support.svg" width="28" align="absmiddle" alt=""> 10　打赏支持
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="docs/qrcodes/wechat-pay.png" width="180" alt="微信打赏"><br>
+      <strong>微信打赏</strong><br>
+      <sub>二维码待上传</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="docs/qrcodes/alipay.png" width="180" alt="支付宝打赏"><br>
+      <strong>支付宝打赏</strong><br>
+      <sub>二维码待上传</sub>
+    </td>
+  </tr>
+</table>
 
 [返回目录](#contents)

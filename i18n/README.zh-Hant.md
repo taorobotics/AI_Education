@@ -31,7 +31,9 @@
   <a href="#flight"><img src="../.github/readme/contents/zh-Hant/flight.svg" width="100%" height="50" align="top" alt="05　課堂單字對戰" /></a><br>
   <a href="#catalog"><img src="../.github/readme/contents/zh-Hant/catalog.svg" width="100%" height="50" align="top" alt="06　教材收錄範圍" /></a><br>
   <a href="#setup"><img src="../.github/readme/contents/zh-Hant/setup.svg" width="100%" height="50" align="top" alt="07　執行與部署" /></a><br>
-  <a href="#license"><img src="../.github/readme/contents/zh-Hant/license.svg" width="100%" height="50" align="top" alt="08　素材與授權" /></a>
+  <a href="#license"><img src="../.github/readme/contents/zh-Hant/license.svg" width="100%" height="50" align="top" alt="08　素材與授權" /></a><br>
+  <a href="#contact"><img src="../.github/readme/contents/zh-Hant/contact.svg" width="100%" height="50" align="top" alt="09　聯絡與關注" /></a><br>
+  <a href="#support"><img src="../.github/readme/contents/zh-Hant/support.svg" width="100%" height="50" align="top" alt="10　打賞支持" /></a>
 </p>
 
 ## <a name="recommended"></a><img src="../.github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　贊助商 · LinoRoute
@@ -191,5 +193,39 @@ python tools/package_site.py
 - 書目來源包括[國家中小學智慧教育平台](https://basic.smartedu.cn/tchMaterial)和 [China-Textbook-New](https://github.com/NBrangerF/China-Textbook-New)。感謝 [livebook](https://github.com/derekfuture/livebook) 和 [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) 提供靈感。教材、平台資源與第三方元件的權利仍歸各自的權利人所有，專案的 MIT 授權不涵蓋這些內容。
 
 歡迎[回報書目錯誤或貢獻互動書頁](https://github.com/taorobotics/AI_Education/issues)。回報頁碼時，請附上年級、科目、版次、冊次和來源連結，並註明是紙本印刷頁碼還是 PDF 檔案頁碼。請勿提交學生個人資料或未經授權的教材檔案。
+
+## <a name="contact"></a><img src="../.github/readme/icons/contact.svg" width="28" align="absmiddle" alt=""> 09　聯絡與關注
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/wechat.png" width="180" alt="加微信"><br>
+      <strong>加微信</strong><br>
+      <sub>QR 碼待上傳</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/wechat-official.png" width="180" alt="關注公眾號"><br>
+      <strong>關注公眾號</strong><br>
+      <sub>QR 碼待上傳</sub>
+    </td>
+  </tr>
+</table>
+
+## <a name="support"></a><img src="../.github/readme/icons/support.svg" width="28" align="absmiddle" alt=""> 10　打賞支持
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/wechat-pay.png" width="180" alt="微信打賞"><br>
+      <strong>微信打賞</strong><br>
+      <sub>QR 碼待上傳</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/alipay.png" width="180" alt="支付寶打賞"><br>
+      <strong>支付寶打賞</strong><br>
+      <sub>QR 碼待上傳</sub>
+    </td>
+  </tr>
+</table>
 
 [返回目錄](#contents)

@@ -31,7 +31,9 @@
   <a href="#flight"><img src="../.github/readme/contents/en/flight.svg" width="100%" height="50" align="top" alt="05　Word Flight" /></a><br>
   <a href="#catalog"><img src="../.github/readme/contents/en/catalog.svg" width="100%" height="50" align="top" alt="06　Catalog coverage" /></a><br>
   <a href="#setup"><img src="../.github/readme/contents/en/setup.svg" width="100%" height="50" align="top" alt="07　Setup and deployment" /></a><br>
-  <a href="#license"><img src="../.github/readme/contents/en/license.svg" width="100%" height="50" align="top" alt="08　Assets and licenses" /></a>
+  <a href="#license"><img src="../.github/readme/contents/en/license.svg" width="100%" height="50" align="top" alt="08　Assets and licenses" /></a><br>
+  <a href="#contact"><img src="../.github/readme/contents/en/contact.svg" width="100%" height="50" align="top" alt="09　WeChat" /></a><br>
+  <a href="#support"><img src="../.github/readme/contents/en/support.svg" width="100%" height="50" align="top" alt="10　Leave a tip" /></a>
 </p>
 
 ## <a name="recommended"></a><img src="../.github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　Sponsor · LinoRoute
@@ -197,5 +199,39 @@ The build produces `output/bookshelf.zip`. To record the demo, install FFmpeg an
 - Catalog sources include [China's national platform for primary and secondary education](https://basic.smartedu.cn/tchMaterial) and [China-Textbook-New](https://github.com/NBrangerF/China-Textbook-New). Thanks to [livebook](https://github.com/derekfuture/livebook) and [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) for inspiration. Textbooks, platform resources and third-party components remain the property of their respective rights holders and fall outside this project's MIT License.
 
 We welcome [catalog corrections and new interactive pages](https://github.com/taorobotics/AI_Education/issues). When reporting a page reference, include the grade, subject, edition, volume and source link. Specify whether the number refers to the printed page or the page in the PDF file. Please keep student information and unauthorized textbook files out of submissions.
+
+## <a name="contact"></a><img src="../.github/readme/icons/contact.svg" width="28" align="absmiddle" alt=""> 09　WeChat
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/wechat.png" width="180" alt="Add me on WeChat"><br>
+      <strong>Add me on WeChat</strong><br>
+      <sub>QR code coming soon</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/wechat-official.png" width="180" alt="Follow my official account"><br>
+      <strong>Follow my official account</strong><br>
+      <sub>QR code coming soon</sub>
+    </td>
+  </tr>
+</table>
+
+## <a name="support"></a><img src="../.github/readme/icons/support.svg" width="28" align="absmiddle" alt=""> 10　Leave a tip
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/wechat-pay.png" width="180" alt="WeChat Pay"><br>
+      <strong>WeChat Pay</strong><br>
+      <sub>QR code coming soon</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/alipay.png" width="180" alt="Alipay"><br>
+      <strong>Alipay</strong><br>
+      <sub>QR code coming soon</sub>
+    </td>
+  </tr>
+</table>
 
 [Back to contents](#contents)

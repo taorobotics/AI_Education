@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="100%" fill="none">
  <defs>
   <linearGradient id="air" x2="0" y2="1">
    <stop stop-color="#8dd1ff"/><stop offset=".69" stop-color="#e3f6ff"/><stop offset="1" stop-color="#fff5dd"/>
@@ -40,9 +40,9 @@
    <path d="M-1 0v-34m-7 6 7 8 11-14" stroke="#175877" stroke-width="3" stroke-linecap="round"/>
   </g>
  </defs>
- <path fill="url(#air)" d="M0 0h400v400H0z"/>
+ <rect fill="url(#air)" width="400" height="100%"/>
  <g class="night" opacity="0">
-  <path fill="url(#night)" d="M0 0h400v400H0z"/>
+  <rect fill="url(#night)" width="400" height="100%"/>
   <g class="stars">
    <path fill="#fff" d="M192 22a21 21 0 1 0 26 29 24 24 0 0 1-26-29Z"/>
    <path d="M114 81h1m189-54h1m58 40h1M204 96h1m99 51h1m-42-92h1M89 28h1m274 105h1" stroke="white" stroke-linecap="round" stroke-width="2.6"/>
@@ -53,9 +53,10 @@
   <path d="M257 171q23-28 57-22c7-36 43-35 53-29q12-28 41-28v91H238Z"/>
   <path d="M3 197q21-28 62-29c19-34 48-42 72-12q35 0 55 45Z"/>
   <path d="M321 45q12-12 29-9 12-26 41-13l15-7v32Z" opacity=".65"/>
+  <path d="M179 271q18-26 53-23c21-39 67-31 77-9q43-7 69 32Z" opacity=".86"/>
  </g>
  <g class="voyage">
-  <g transform="translate(262 92) rotate(8)">
+  <g transform="translate(262 115) rotate(8)">
    <path stroke="#816048" stroke-width="1.4" d="M-9 35-4 51H4L9 35"/>
    <path fill="#9c572e" d="M-5 50H5L4 57H-4Z"/>
    <path fill="#ffbe5b" d="M-6 48H6V51H-6Z"/>
@@ -65,8 +66,10 @@
    <rect x="-9" y="37" width="18" height="4" rx="2" fill="#bf5628"/>
   </g>
   <use href="#birds" x="146" y="135"/>
-  <use href="#birds" transform="translate(312 194) scale(.68)"/>
+  <use href="#birds" transform="translate(312 214) scale(.68)"/>
  </g>
+ <svg y="100%" width="400" height="400" overflow="visible">
+ <g transform="translate(0 -400)">
  <g class="valley">
   <path d="M0 285 70 221 96 239 177 158 213 196 228 191 306 262 368 193 418 213V400H0Z" fill="url(#snow)"/>
   <path fill="#559cdb" d="M177 158 142 246 178 224 192 248 180 201 203 211ZM368 193 322 259 366 238Z" opacity=".7"/>
@@ -105,4 +108,6 @@
   <path fill="#177893" d="M40 334Q222 354 234 410H40Z"/>
   <path d="M171 332h1m9 8h1m-17 7h1m37-26h1m116 26h1m-8 8h1m13-16h1m-24 6h1" stroke="#fff4ad" stroke-width="3.3" stroke-linecap="round"/>
  </g>
+ </g>
+ </svg>
 </svg>

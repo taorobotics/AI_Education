@@ -31,7 +31,9 @@
   <a href="#flight"><img src="../.github/readme/contents/ja/flight.svg" width="100%" height="50" align="top" alt="05　単語フライト対戦" /></a><br>
   <a href="#catalog"><img src="../.github/readme/contents/ja/catalog.svg" width="100%" height="50" align="top" alt="06　教材の収録範囲" /></a><br>
   <a href="#setup"><img src="../.github/readme/contents/ja/setup.svg" width="100%" height="50" align="top" alt="07　起動と公開" /></a><br>
-  <a href="#license"><img src="../.github/readme/contents/ja/license.svg" width="100%" height="50" align="top" alt="08　素材とライセンス" /></a>
+  <a href="#license"><img src="../.github/readme/contents/ja/license.svg" width="100%" height="50" align="top" alt="08　素材とライセンス" /></a><br>
+  <a href="#contact"><img src="../.github/readme/contents/ja/contact.svg" width="100%" height="50" align="top" alt="09　WeChat" /></a><br>
+  <a href="#support"><img src="../.github/readme/contents/ja/support.svg" width="100%" height="50" align="top" alt="10　開発を応援" /></a>
 </p>
 
 ## <a name="recommended"></a><img src="../.github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　スポンサー · LinoRoute
@@ -195,5 +197,39 @@ python tools/package_site.py
 - 目録の主な出典は[国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial)と [China-Textbook-New](https://github.com/NBrangerF/China-Textbook-New) です。着想を与えてくださった [livebook](https://github.com/derekfuture/livebook) と [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) の皆さんに感謝します。教科書、プラットフォームの提供素材、第三者のコンポーネントに関する権利はそれぞれの権利者に帰属し、本プロジェクトの MIT ライセンスは適用されません。
 
 [書誌情報の訂正や図解のご提案](https://github.com/taorobotics/AI_Education/issues)をお待ちしています。ページ番号についてのご報告には、学年、教科、版、巻、出典のリンクを添え、紙面に印刷されたページ番号と PDF ファイル上のページ番号を区別してお知らせください。児童・生徒の個人情報や、共有の許可を得ていない教科書ファイルは投稿しないでください。
+
+## <a name="contact"></a><img src="../.github/readme/icons/contact.svg" width="28" align="absmiddle" alt=""> 09　WeChat
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/wechat.png" width="180" alt="友だち追加"><br>
+      <strong>友だち追加</strong><br>
+      <sub>QR コード準備中</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/wechat-official.png" width="180" alt="公式アカウント"><br>
+      <strong>公式アカウント</strong><br>
+      <sub>QR コード準備中</sub>
+    </td>
+  </tr>
+</table>
+
+## <a name="support"></a><img src="../.github/readme/icons/support.svg" width="28" align="absmiddle" alt=""> 10　開発を応援
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/wechat-pay.png" width="180" alt="WeChat Pay"><br>
+      <strong>WeChat Pay</strong><br>
+      <sub>QR コード準備中</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="../docs/qrcodes/alipay.png" width="180" alt="Alipay"><br>
+      <strong>Alipay</strong><br>
+      <sub>QR コード準備中</sub>
+    </td>
+  </tr>
+</table>
 
 [目次に戻る](#contents)
