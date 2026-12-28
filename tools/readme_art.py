@@ -6,6 +6,7 @@ e.g. NotoSansSC.ttf. GitHub only needs the generated SVG files.
 """
 from html import escape
 from pathlib import Path
+import re
 import sys
 
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -48,9 +49,9 @@ TEMPLATE = (Path(__file__).with_name('readme-cover.svg').read_text(encoding='utf
 FAMILIES = {'zh':'NotoSansSC', 'zh-Hant':'NotoSansTC', 'ja':'NotoSansJP', 'en':'Manrope'}
 
 
-def face(directory, family):
+def face(directory, family, weight=800):
     font = TTFont(directory / (family + '.ttf'))
-    return font.getGlyphSet(location={'wght': 800}), font.getBestCmap(), font['head'].unitsPerEm
+    return font.getGlyphSet(location={'wght': weight}), font.getBestCmap(), font['head'].unitsPerEm
 
 
 def number(v):
@@ -85,6 +86,32 @@ def save(local, w, h, title, content):
     path.write_text(art, encoding='utf8', newline='\n')
 
 
+def contents(lang, directory):
+    """Each link shows a 50px band of the same scene. Titles come from the actual chapters."""
+    guide = ROOT / ('README.md' if lang == 'zh' else f'i18n/README.{lang}.md')
+    chapters = re.findall(r'^## <a name="([^"]+)"></a><img [^>]+> (\d\d)　(.+)$',
+                          guide.read_text(encoding='utf8'), re.M)
+    assert [key for key, _, _ in chapters] == list(ICONS)
+    fonts = face(directory, 'Manrope', 740), face(directory, FAMILIES[lang], 680)
+    scene = Path(__file__).with_name('readme-contents.svg').read_text(encoding='utf8')
+    template = Path(__file__).with_name('readme-row.svg').read_text(encoding='utf8')
+    for row, (key, num, title) in enumerate(chapters):
+        digits = lettering(fonts, num, 16, 28, 13, 31, 'var(--blue)', .3)[0]
+        label, w = lettering(fonts, title, 17, 222, 111, 31.2, 'var(--ink)', .1)
+        values = {
+            'TITLE': escape(f'{num}　{title}'), 'OFFSET': str(-50*row),
+            'DIGITS': digits, 'ICON': icon(ICONS[key], 0, 15, 20, 'var(--blue)'),
+            'TEXT': label, 'SHIFT': number((w-222)/2), 'LEADER': number(w+120),
+            'SCENE': scene.strip(),
+        }
+        svg = template
+        for name, value in values.items():
+            svg = svg.replace(f'__{name}__', value)
+        path = DEST / 'contents' / lang / (key + '.svg')
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(svg, encoding='utf8', newline='\n')
+
+
 def build(directory):
     latin = face(directory, 'Manrope')
     DEST.mkdir(parents=True, exist_ok=True)
@@ -93,6 +120,7 @@ def build(directory):
         body = '<rect width="34" height="34" rx="10" fill="#dcefff"/>' + icon(path, 6, 6)
         save(f'icons/{key}.svg', 34, 34, key, body)
     for lang, (title, grade, scope, buttons) in LABELS.items():
+        contents(lang, directory)
         fonts = (latin, face(directory, FAMILIES[lang]))
         english = lang=='en'
         if lang.startswith('zh'):

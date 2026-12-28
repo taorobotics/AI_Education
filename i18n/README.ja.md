@@ -24,14 +24,14 @@
 ## <a name="contents"></a>目次
 
 <p>
-  <a href="#recommended"><code>01</code>　スポンサー · LinoRoute</a><br>
-  <a href="#books"><code>02</code>　本棚</a><br>
-  <a href="#skill"><code>03</code>　教材検索スキル</a><br>
-  <a href="#labs"><code>04</code>　体験できる図解</a><br>
-  <a href="#flight"><code>05</code>　単語フライト対戦</a><br>
-  <a href="#catalog"><code>06</code>　教材の収録範囲</a><br>
-  <a href="#setup"><code>07</code>　起動と公開</a><br>
-  <a href="#license"><code>08</code>　素材とライセンス</a>
+  <a href="#recommended"><img src="../.github/readme/contents/ja/recommended.svg" width="100%" height="50" align="top" alt="01　スポンサー · LinoRoute" /></a><br>
+  <a href="#books"><img src="../.github/readme/contents/ja/books.svg" width="100%" height="50" align="top" alt="02　本棚" /></a><br>
+  <a href="#skill"><img src="../.github/readme/contents/ja/skill.svg" width="100%" height="50" align="top" alt="03　教材検索スキル" /></a><br>
+  <a href="#labs"><img src="../.github/readme/contents/ja/labs.svg" width="100%" height="50" align="top" alt="04　体験できる図解" /></a><br>
+  <a href="#flight"><img src="../.github/readme/contents/ja/flight.svg" width="100%" height="50" align="top" alt="05　単語フライト対戦" /></a><br>
+  <a href="#catalog"><img src="../.github/readme/contents/ja/catalog.svg" width="100%" height="50" align="top" alt="06　教材の収録範囲" /></a><br>
+  <a href="#setup"><img src="../.github/readme/contents/ja/setup.svg" width="100%" height="50" align="top" alt="07　起動と公開" /></a><br>
+  <a href="#license"><img src="../.github/readme/contents/ja/license.svg" width="100%" height="50" align="top" alt="08　素材とライセンス" /></a>
 </p>
 
 ## <a name="recommended"></a><img src="../.github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　スポンサー · LinoRoute

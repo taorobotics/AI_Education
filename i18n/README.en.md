@@ -24,14 +24,14 @@
 ## <a name="contents"></a>Table of contents
 
 <p>
-  <a href="#recommended"><code>01</code>　Sponsor · LinoRoute</a><br>
-  <a href="#books"><code>02</code>　Bookshelf</a><br>
-  <a href="#skill"><code>03</code>　Course lookup skill</a><br>
-  <a href="#labs"><code>04</code>　Interactive diagrams</a><br>
-  <a href="#flight"><code>05</code>　Word Flight</a><br>
-  <a href="#catalog"><code>06</code>　Catalog coverage</a><br>
-  <a href="#setup"><code>07</code>　Setup and deployment</a><br>
-  <a href="#license"><code>08</code>　Assets and licenses</a>
+  <a href="#recommended"><img src="../.github/readme/contents/en/recommended.svg" width="100%" height="50" align="top" alt="01　Sponsor · LinoRoute" /></a><br>
+  <a href="#books"><img src="../.github/readme/contents/en/books.svg" width="100%" height="50" align="top" alt="02　Bookshelf" /></a><br>
+  <a href="#skill"><img src="../.github/readme/contents/en/skill.svg" width="100%" height="50" align="top" alt="03　Course lookup skill" /></a><br>
+  <a href="#labs"><img src="../.github/readme/contents/en/labs.svg" width="100%" height="50" align="top" alt="04　Interactive diagrams" /></a><br>
+  <a href="#flight"><img src="../.github/readme/contents/en/flight.svg" width="100%" height="50" align="top" alt="05　Word Flight" /></a><br>
+  <a href="#catalog"><img src="../.github/readme/contents/en/catalog.svg" width="100%" height="50" align="top" alt="06　Catalog coverage" /></a><br>
+  <a href="#setup"><img src="../.github/readme/contents/en/setup.svg" width="100%" height="50" align="top" alt="07　Setup and deployment" /></a><br>
+  <a href="#license"><img src="../.github/readme/contents/en/license.svg" width="100%" height="50" align="top" alt="08　Assets and licenses" /></a>
 </p>
 
 ## <a name="recommended"></a><img src="../.github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　Sponsor · LinoRoute

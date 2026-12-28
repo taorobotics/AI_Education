@@ -24,14 +24,14 @@
 ## <a name="contents"></a>目录
 
 <p>
-  <a href="#recommended"><code>01</code>　赞助商 · LinoRoute</a><br>
-  <a href="#books"><code>02</code>　课本书架</a><br>
-  <a href="#skill"><code>03</code>　课程查询 Skill</a><br>
-  <a href="#labs"><code>04</code>　互动插图</a><br>
-  <a href="#flight"><code>05</code>　课堂单词对战</a><br>
-  <a href="#catalog"><code>06</code>　教材收录范围</a><br>
-  <a href="#setup"><code>07</code>　运行与部署</a><br>
-  <a href="#license"><code>08</code>　素材与许可</a>
+  <a href="#recommended"><img src=".github/readme/contents/zh/recommended.svg" width="100%" height="50" align="top" alt="01　赞助商 · LinoRoute" /></a><br>
+  <a href="#books"><img src=".github/readme/contents/zh/books.svg" width="100%" height="50" align="top" alt="02　课本书架" /></a><br>
+  <a href="#skill"><img src=".github/readme/contents/zh/skill.svg" width="100%" height="50" align="top" alt="03　课程查询 Skill" /></a><br>
+  <a href="#labs"><img src=".github/readme/contents/zh/labs.svg" width="100%" height="50" align="top" alt="04　互动插图" /></a><br>
+  <a href="#flight"><img src=".github/readme/contents/zh/flight.svg" width="100%" height="50" align="top" alt="05　课堂单词对战" /></a><br>
+  <a href="#catalog"><img src=".github/readme/contents/zh/catalog.svg" width="100%" height="50" align="top" alt="06　教材收录范围" /></a><br>
+  <a href="#setup"><img src=".github/readme/contents/zh/setup.svg" width="100%" height="50" align="top" alt="07　运行与部署" /></a><br>
+  <a href="#license"><img src=".github/readme/contents/zh/license.svg" width="100%" height="50" align="top" alt="08　素材与许可" /></a>
 </p>
 
 ## <a name="recommended"></a><img src=".github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　赞助商 · LinoRoute

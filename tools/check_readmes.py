@@ -17,14 +17,25 @@ def check(guide):
     chapters = dict(part.split('"></a>', 1) for part in parts)
     anchors = ['contents', *SECTIONS]
     assert len(parts) == len(anchors) and list(chapters) == anchors, guide
-    # Require a vertical pair of number and title for every real heading.
+    # One accessible, independently linked strip for each real heading.
+    lang = guide.name.split('.')[1] if guide.parent.name == 'i18n' else 'zh'
     rows = chapters['contents'].split('<p>\n', 1)[1].split('\n</p>', 1)[0].split('<br>\n')
     for number, (key, row) in enumerate(zip(SECTIONS, rows, strict=True), 1):
         heading = chapters[key].splitlines()[0]
         assert f'/icons/{key}.svg"' in heading, (guide, key)
         label = heading.split('> ', 1)[1]
         assert label.startswith(f'{number:02d}　'), (guide, label)
-        assert row.strip() == f'<a href="#{key}"><code>{number:02d}</code>{label[2:]}</a>', (guide, row)
+        link = ElementTree.fromstring(row.strip())
+        image = link.find('img')
+        assert link.get('href') == '#' + key and image is not None, (guide, key)
+        assert image.get('alt') == label and image.get('height') == '50', (guide, key)
+        assert image.get('width') == '100%' and image.get('align') == 'top'
+        svg = (guide.parent / image.attrib['src']).resolve()
+        assert svg == ROOT / '.github/readme/contents' / lang / (key + '.svg')
+        root = ElementTree.parse(svg).getroot()
+        assert root.findtext('{*}title') == label and root.get('height') == '50', (guide, key)
+        frame = root.find(".//{*}clipPath[@id='frame']/{*}rect")
+        assert int(frame.attrib['y']) == -50 * (number - 1), (guide, key)
     assert '](#contents)' in chapters['license'], guide
     skill = chapters['skill']
     assert 'Python 3.10+' in skill, guide
@@ -53,7 +64,7 @@ def check(guide):
     for url in SERVICES:
         assert offer.count('href="' + url + '"') == 3, (guide, url)
     art = [p for p in local if p.suffix == '.svg' and '.github' in p.parts]
-    assert len(art) == len(SECTIONS) + 5, (guide, art)
+    assert len(art) == 2 * len(SECTIONS) + 5, (guide, art)
     for image in art:
         doc = ElementTree.parse(image).getroot()
         assert doc.find('{http://www.w3.org/2000/svg}title') is not None, image

@@ -24,14 +24,14 @@
 ## <a name="contents"></a>目錄
 
 <p>
-  <a href="#recommended"><code>01</code>　贊助商 · LinoRoute</a><br>
-  <a href="#books"><code>02</code>　課本書架</a><br>
-  <a href="#skill"><code>03</code>　課程查詢 Skill</a><br>
-  <a href="#labs"><code>04</code>　互動插圖</a><br>
-  <a href="#flight"><code>05</code>　課堂單字對戰</a><br>
-  <a href="#catalog"><code>06</code>　教材收錄範圍</a><br>
-  <a href="#setup"><code>07</code>　執行與部署</a><br>
-  <a href="#license"><code>08</code>　素材與授權</a>
+  <a href="#recommended"><img src="../.github/readme/contents/zh-Hant/recommended.svg" width="100%" height="50" align="top" alt="01　贊助商 · LinoRoute" /></a><br>
+  <a href="#books"><img src="../.github/readme/contents/zh-Hant/books.svg" width="100%" height="50" align="top" alt="02　課本書架" /></a><br>
+  <a href="#skill"><img src="../.github/readme/contents/zh-Hant/skill.svg" width="100%" height="50" align="top" alt="03　課程查詢 Skill" /></a><br>
+  <a href="#labs"><img src="../.github/readme/contents/zh-Hant/labs.svg" width="100%" height="50" align="top" alt="04　互動插圖" /></a><br>
+  <a href="#flight"><img src="../.github/readme/contents/zh-Hant/flight.svg" width="100%" height="50" align="top" alt="05　課堂單字對戰" /></a><br>
+  <a href="#catalog"><img src="../.github/readme/contents/zh-Hant/catalog.svg" width="100%" height="50" align="top" alt="06　教材收錄範圍" /></a><br>
+  <a href="#setup"><img src="../.github/readme/contents/zh-Hant/setup.svg" width="100%" height="50" align="top" alt="07　執行與部署" /></a><br>
+  <a href="#license"><img src="../.github/readme/contents/zh-Hant/license.svg" width="100%" height="50" align="top" alt="08　素材與授權" /></a>
 </p>
 
 ## <a name="recommended"></a><img src="../.github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　贊助商 · LinoRoute

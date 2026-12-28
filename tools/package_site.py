@@ -6,7 +6,7 @@ base = Path(__file__).resolve().parents[1]
 out = base / "output" / "bookshelf.zip"
 out.parent.mkdir(exist_ok=True)
 include = ["index.html","pk.html","README.md","LICENSE",".gitignore","src/*.js","src/*.css","assets/*.svg",
-           "i18n/README.*.md",".github/readme/**/*.svg","tools/readme-cover.svg",
+           "i18n/README.*.md",".github/readme/**/*.svg","tools/readme-*.svg",
            "docs/images/*.webp","docs/images/grades/*.webp","docs/living/README.md","docs/words.csv",
            "assets/flight.woff2","tools/pk/*.py","tools/pk/*.cjs",
            "assets/*.webp","assets/fonts/noto-sans-sc/v41/*","vendor/pdfjs/*",
