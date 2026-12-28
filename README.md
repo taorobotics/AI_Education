@@ -6,6 +6,8 @@
 
 [![书架首页，按年级、学科、版本和册次筛选教材](docs/images/bookshelf.webp)](https://taorobotics.github.io/AI_Education/)
 
+可以直接对比[一年级](https://taorobotics.github.io/AI_Education/#books?g=1)与[八年级](https://taorobotics.github.io/AI_Education/#books?g=8)的语文上册。不同学制、出版社和上下册分别匹配，选具体学科可以并排看各版封面。
+
 ## 从一张插图开始
 
 | [物理 · 光的折射 ↗](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形的内角和 ↗](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
@@ -54,7 +56,8 @@
 | 合计 | 1,435 | 1,118 | 221 |
 
 - **互动书页**有 174 个不同标题的原创主题，部分复用同一模型。同年级、学科、册次的不同版本可共用拓展内容。目前有 [7 册的 8 个位置](tools/catalog/spots.md)经过 PDF 文件页核对。其余活动只按知识点组织。
-- **教材预览**按公开清单按需加载图片，可能跳页。部分来源需要登录。音乐类只提供原创可视化、来源入口或本机阅读。
+- **教材封面**按国家平台的教材资源 ID 匹配。1,410 条有独立的静态缩略图地址，首排 54 册的低分辨率预览随网站加载，其余图片按需向平台请求。另有 24 条没有可核对的资源 ID，1 条仅有视频截图。找不到对应图片、加载失败或离线时显示「示意封面」。实际封面可能因印次不同而变化。
+- **教材预览**按公开清单按需加载图片，可能跳页。部分来源需要登录。音乐类只提供静态封面、原创可视化、来源入口或本机阅读。
 - **PDF 阅读**支持选择本机文件，也可以在有整本来源时主动请求外部文件。在线模式会核对字节数和 SHA-256。预览与整本来源有重叠，实际可用性取决于外部服务。仓库与离线包均不含第三方教材原件、预览图或用户文件。
 - **覆盖范围**仍有缺口，例如六三制语文四至六年级下册、九年级下册的修订标记尚待核实。详见[数据来源、去重规则及生成命令](tools/catalog/README.md)。
 
@@ -88,6 +91,7 @@ node --test tools/pk/words-test.cjs tools/pk/engine-test.cjs
 python tools/pk/build.py
 python -m pip install playwright
 python tools/check_site.py
+python tools/check_covers.py
 python tools/pdf/check.py
 python tools/pk/teacher.py
 python tools/pk/match.py
@@ -103,7 +107,8 @@ python tools/package_site.py
 
 [六张界面截图](docs/images) · [站标](assets/mark.svg) · [书架插画](assets/sky.webp) · [示意封面图集](assets/covers.webp) · [单词赛天空](assets/flight.webp) · [词库模板](docs/words.csv)
 
-- 原创代码按 [MIT 许可](LICENSE) 发布，可修改、商用和再发布，请保留版权声明及许可全文。首页插画、封面图集和飞行背景由 AI 辅助生成，飞机、赛道及互动图使用 SVG 绘制。
+- 原创代码按 [MIT 许可](LICENSE) 发布，可修改、商用和再发布，请保留版权声明及许可全文。首页插画、备用示意封面和飞行背景由 AI 辅助生成，飞机、赛道及互动图使用 SVG 绘制。
+- [各年级首排封面预览](docs/images/grades)及书架截图里的教材封面仅用于识别书目，版权归相应出版社和权利人所有，不适用 MIT 许可。逐册来源可从[封面索引](src/grade-previews.js)和「书目信息」查阅。
 - [Noto Sans SC](https://fonts.google.com/noto/specimen/Noto+Sans+SC) 依照 [SIL Open Font License](assets/fonts/noto-sans-sc/v41/OFL.txt) 使用，附[来源清单](assets/fonts/noto-sans-sc/v41/provenance.json)。[PDF.js](vendor/pdfjs/LICENSE) 采用 Apache-2.0，字体、映射表与解码器保留[各自许可](vendor/pdfjs)。
 - 书目来源包括[国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial)和 [China-Textbook-New](https://github.com/NBrangerF/China-Textbook-New)。感谢 [livebook](https://github.com/derekfuture/livebook) 与 [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) 提供灵感。教材、平台资源及第三方组件的权利仍归各自权利人，项目 MIT 许可不涵盖这些内容。
 

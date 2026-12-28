@@ -23,6 +23,20 @@ jobs:
       - name: Verify the catalog, quiz engine and offline lesson
         run: |
           python3 tools/catalog/build.py --check
+          node - <<'JS'
+          const assert = require('node:assert/strict')
+          const fs = require('node:fs')
+          global.window = global
+          require('./src/catalog.js')
+          require('./src/covers.js')
+          require('./src/grade-previews.js')
+          const indexed = CATALOG.map(coverFor).filter(Boolean)
+          assert.equal(indexed.length, new Set(indexed).size)
+          assert.ok(indexed.length >= 1410)
+          const slots = CATALOG.map(gradePreviewFor).filter(Boolean)
+          assert.equal(new Set(slots.map(p => p.src + ':' + p.slot)).size, 54)
+          for (const { src } of slots) assert.ok(fs.statSync(src).size > 0)
+          JS
           node --test tools/pk/words-test.cjs tools/pk/engine-test.cjs
           python3 tools/pk/build.py
           git diff --exit-code --stat -- pk.html
@@ -32,9 +46,10 @@ jobs:
           cp index.html pk.html LICENSE _site/
           cp -R assets _site/
           cp -R vendor/pdfjs _site/vendor/
-          cp src/{site,reader}.css src/{catalog,previews,spots,extra-covers,stem,arts,pdf,search,site,reader,classroom}.js _site/src/
+          cp src/{site,reader}.css src/{catalog,covers,grade-previews,previews,spots,extra-covers,stem,arts,pdf,search,site,reader,classroom}.js _site/src/
           cp docs/living/{triangle,light}.js _site/docs/living/
           cp docs/images/bookshelf.webp _site/docs/images/
+          cp -R docs/images/grades _site/docs/images/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

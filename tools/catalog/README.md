@@ -23,6 +23,21 @@
 
 ## 生成与校验
 
+### 封面
+
+封面取自同一教材资源 ID 的 `custom_properties.thumbnails`，保留平台提供的完整地址和版本参数。1,410 条对应静态图片，其中 1,383 条标为修订。24 条没有匹配的官方记录，另有一条体育课视频截图被排除。每个地址都与目录快照比对，尚未逐一人工检查所有图片。横向展开的封底、书脊和封面只显示右侧正面。
+
+使用与 [sources.json](sources.json) 摘要对应的四份目录分片生成索引。以下两条命令仅读取目录，不会请求图片。
+
+```sh
+python -X utf8 tools/catalog/covers.py --from-cache tools/catalog/.cache
+python -X utf8 tools/catalog/covers.py --check
+```
+
+网站另附 9 张小尺寸书架首排预览，每张含同年级的 6 个书目。文件位置、书目 ID 和平台缩略图地址由 [grade-previews.js](../../src/grade-previews.js) 对应。平台地址变更时跳过旧图，直接按新地址加载。仅需更新这些预览时，可在联网环境运行 `python tools/grade_previews.py`，使用 Chrome 与 Playwright 截取书架，提交前请逐项核对版本和册次。不要将教材原文件加入仓库。
+
+### 书目与内页预览
+
 在项目根目录使用 Python 3.10 或更高版本。默认从精简书目离线生成，检查模式只比较文件。源文件摘要和精简书目摘要在 [sources.json](sources.json)。
 
 ```sh

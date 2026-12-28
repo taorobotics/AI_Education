@@ -35,10 +35,84 @@ const moreColors={'科学':'#aedfec','体育与健康':'#aad4f3','音乐':'#d9ce
 const bookTitle=b=>b.subject+' '+grades[b.grade]+b.term;
 const shortEdition=b=>b.edition;
 const version=b=>b.edition+' · '+b.system+(b.year?' · '+b.year:'')+(!b.revised?' · 未标修订':'');
+// Each thumbnail can be a full-resolution scan. Only fetch visible books,
+// including those inside search results, version pickers and the PDF panel.
+const visibleCovers=new IntersectionObserver(entries=>{
+ for(const {target,isIntersecting,intersectionRatio} of entries){
+   if(!target.isConnected)continue;
+   clearTimeout(target.delay);
+   if(isIntersecting&&intersectionRatio>=.08)target.delay=setTimeout(()=>target.loadCover(),70);
+ }
+},{threshold:.08});
+customElements.define('book-jacket',class extends HTMLElement{
+ connectedCallback(){
+   this.url=window.coverFor?.(byID.get(this.dataset.bookId));
+   if(!this.url||!navigator.onLine)return;
+   this.classList.add('pending');
+   visibleCovers.observe(this);
+ }
+ disconnectedCallback(){
+   visibleCovers.unobserve(this);
+   clearTimeout(this.delay);
+   clearTimeout(this.deadline);
+   this.image?.removeAttribute('src');
+   this.image=null;
+ }
+ loadCover(){
+   visibleCovers.unobserve(this);
+   if(!this.isConnected||this.image)return;
+   if(!navigator.onLine){this.classList.remove('pending');return}
+   const preview=window.gradePreviewFor?.(byID.get(this.dataset.bookId));
+   const img=this.image=new Image();
+   img.alt='';
+   img.className='original-cover';
+   img.decoding='async';
+   img.referrerPolicy='no-referrer';
+   const finish=ok=>{
+     if(this.image!==img)return;
+     clearTimeout(this.deadline);
+     this.classList.remove('pending');
+     if(ok){
+       this.append(img);
+       this.classList.add('has-original');
+     }else{
+       this.image=null;
+       img.removeAttribute('src');
+     }
+   };
+   let strip=!!preview;
+   img.onerror=()=>{
+     if(this.image!==img)return;
+     if(strip){
+       strip=false;
+       img.src=this.url;
+     }else finish(false);
+   };
+   img.onload=async()=>{
+     try{await img.decode()}catch{img.onerror();return}
+     if(this.image!==img)return;
+     const ratio=img.naturalWidth/img.naturalHeight;
+     if(strip){
+       if(ratio<4 || ratio>4.4){img.onerror();return}
+       img.classList.add('grade-strip');
+       img.style.left=(-100*preview.slot)+'%';
+     }else if(ratio>=1.24 && ratio<=1.62){
+       // Some publishers supply back, spine and front together, left to right.
+       img.classList.add('jacket-spread');
+     }else if(!(ratio>0 && ratio<1)){finish(false);return}
+     finish(true);
+   };
+   this.deadline=setTimeout(()=>this.classList.remove('pending'),8000);
+   img.src=preview?.src||this.url;
+ }
+});
+addEventListener('online',()=>all('book-jacket:not(.has-original)').forEach(el=>{
+ if(el.url&&!el.image)visibleCovers.observe(el);
+}));
 function cover(b){
  const k=covers.indexOf(b.subject==='地理图册'?'地理':b.subject), sub=esc(b.subject),[bg,fg]=(palette[k]||((moreColors[sub]||'#c9e3f6')+' #204164')).split(' ');
  const art=k>=0?'class="art atlas" style="--art:'+k%3*50+'% '+Math.floor(k/3)*50+'%"':'class="art"';
- return `<span class="cover ${sub.length>=4?'long':''}" aria-hidden="true" style="--tone:${bg};--fg:${fg}"><span ${art}>${k<0?window.extraCover(sub):''}</span><b>${sub}</b><em>${grades[b.grade]}　${esc(b.term)}</em></span>`;
+ return `<book-jacket class="cover ${sub.length>=4?'long':''}" data-book-id="${b.id}" aria-hidden="true" style="--tone:${bg};--fg:${fg}"><span ${art}>${k<0?window.extraCover(sub):''}</span><b>${sub}</b><em>${grades[b.grade]}　${esc(b.term)}</em><span class="cover-label">示意封面</span></book-jacket>`;
 }
 function remember(key,items){try{localStorage.setItem('shelf:'+key,JSON.stringify(items))}catch{notice('浏览器未允许保存，记录仅在本次打开时有效')}}
 function recall(key,init){try{return JSON.parse(localStorage.getItem('shelf:'+key))??init}catch{return init}}
@@ -191,10 +265,10 @@ const sourceLabel=b=>b.urlKind==='official'?'国家中小学智慧教育平台':
 const ext=(url,s)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(s)} ↗</a>`;
 function details(b){
  const revision=b.revised?b.status:'未核实修订状态';
- modal('书目信息',`<div class="note"><p><strong>${esc(b.title)}</strong><br>${esc(version(b))}</p><p>${esc(revision)}<br>${esc(b.note)}</p><p>${ext(b.url,sourceLabel(b))}　${ext(b.source,'目录来源')}</p><p class="subtle">封面与互动图是本站原创示意，不代表出版社编排。同年级、学科及册次的不同版本共用拓展内容。部分平台内容需登录。</p></div>`+($('#reader').hidden?row(b,'打开课本'):''));
+ modal('书目信息',`<div class="note"><p><strong>${esc(b.title)}</strong><br>${esc(version(b))}</p><p>${esc(revision)}<br>${esc(b.note)}</p><p>${ext(b.url,sourceLabel(b))}　${ext(b.source,'目录来源')}</p><p class="subtle">封面按国家平台的教材条目匹配，离线或缺图时会标注「示意封面」。互动图为本站原创。同年级、学科及册次的不同版本共用拓展内容。部分平台内容需登录。</p></div>`+($('#reader').hidden?row(b,'打开课本'):''));
 }
 function about(){
- modal('书目与来源',`<div class="note"><p>书架按年级、学科和册次组织，共收录 ${B.length.toLocaleString()} 条书目。其中 ${B.filter(b=>b.revised).length.toLocaleString()} 条标为依据 2022 年版课标修订。课标年份与出版年份分开记录。</p><p>书目来自 ${ext('https://basic.smartedu.cn/tchMaterial','国家中小学智慧教育平台')} 和 ${ext('https://github.com/NBrangerF/China-Textbook-New','China-Textbook-New')}。收录范围受公开数据限制，选用版本请以学校为准。</p><p>本站提供示意封面与原创互动页。教材预览和在线 PDF 由浏览器直接向第三方书源请求，原书权利归各权利人所有。也可以选择本地 PDF 阅读。收藏、阅读记录和自建词库保存在本机浏览器。</p><p>${ext('https://github.com/taorobotics/AI_Education','GitHub 源码与使用说明')}　${ext('https://github.com/taorobotics/AI_Education/issues','反馈问题')}</p></div>`);
+ modal('书目与来源',`<div class="note"><p>书架按年级、学科和册次组织，共收录 ${B.length.toLocaleString()} 条书目。其中 ${B.filter(b=>b.revised).length.toLocaleString()} 条标为依据 2022 年版课标修订。课标年份与出版年份分开记录。</p><p>书目来自 ${ext('https://basic.smartedu.cn/tchMaterial','国家中小学智慧教育平台')} 和 ${ext('https://github.com/NBrangerF/China-Textbook-New','China-Textbook-New')}。收录范围受公开数据限制，选用版本请以学校为准。</p><p>封面按每册的资源编号匹配。各年级首排附有小图，其余封面、教材预览和在线 PDF 由浏览器按需向外部书源请求。缺图、离线或加载失败时显示「示意封面」。原书权利归各权利人所有。也可以选择本地 PDF 阅读。收藏、阅读记录和自建词库保存在本机浏览器。</p><p>${ext('https://github.com/taorobotics/AI_Education','GitHub 源码与使用说明')}　${ext('https://github.com/taorobotics/AI_Education/issues','反馈问题')}</p></div>`);
 }
 $('#search').onclick=showSearch;
 $('#edition').onclick=e=>pop(e.currentTarget,versions,state.version,v=>sync({version:v}));

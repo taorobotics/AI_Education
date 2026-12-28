@@ -1,4 +1,4 @@
-"""Capture the README examples from the real offline site and standalone lesson.
+"""Capture the README examples using bundled grade previews and standalone lesson.
 
 Run python tools/screenshots.py with Playwright and Chrome installed.
 Chrome encodes the WebP files directly. There is no image editing or mock content.
@@ -52,6 +52,7 @@ def capture(page, name, quality=88):
 def shelf(page, mobile=False):
     page.goto(INDEX)
     page.locator('#results .book').first.wait_for()
+    page.locator('#results .book .grade-strip').nth(3 if mobile else 5).wait_for()
     ready(page)
     # Stop between two rows so the screenshot does not include cut-off covers.
     last = 3 if mobile else 5
@@ -118,25 +119,25 @@ def race(page):
 
 def main():
     DEST.mkdir(exist_ok=True,parents=True)
-    errors, remote = [], []
+    errors = []
     with sync_playwright() as pw:
         browser = pw.chromium.launch(channel='chrome',headless=True)
         def create(mobile):
             ctx = browser.new_context(
-                offline=True, is_mobile=mobile, has_touch=mobile, locale='zh-CN',
+                is_mobile=mobile, has_touch=mobile, locale='zh-CN',
                 device_scale_factor=1, reduced_motion='reduce',
                 viewport={'width':390,'height':844} if mobile else {'width':1440,'height':900})
             page = ctx.new_page()
             page.on('pageerror', lambda err: errors.append(str(err)))
-            page.on('request',lambda req: remote.append(req.url) if re.match(r'https?://',req.url) else None)
+            page.route(re.compile('^https?://'),lambda route:route.abort())
             return page
 
         desk = create(False)
         size = (shelf(desk)+reader(desk,True)+reader(desk,False)+teacher(desk)+race(desk)
                 +shelf(create(True),mobile=True))
         browser.close()
-    assert not errors and not remote, (errors,remote)
-    print(f'Total {size:,} bytes. No external requests.')
+    assert not errors, errors
+    print(f'Total {size:,} bytes. External requests blocked.')
 
 
 if __name__=='__main__':
