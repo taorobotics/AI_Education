@@ -21,11 +21,20 @@
   <strong>公開サイト</strong> &ensp; <a href="https://taorobotics.github.io/AI_Education/"><code>https://taorobotics.github.io/AI_Education/</code></a>
 </p>
 
-<p align="center">
-  <a href="#recommended">スポンサー</a> &emsp; <a href="#books">本棚</a> &emsp; <a href="#skill">教材検索&nbsp;Skill</a> &emsp; <a href="#labs">図解</a> &emsp; <a href="#flight">単語対戦</a> &emsp; <a href="#catalog">収録範囲</a> &emsp; <a href="#setup">公開手順</a> &emsp; <a href="#license">ライセンス</a>
+## <a name="contents"></a>目次
+
+<p>
+  <a href="#recommended"><code>01</code>　スポンサー · LinoRoute</a><br>
+  <a href="#books"><code>02</code>　本棚</a><br>
+  <a href="#skill"><code>03</code>　教材検索スキル</a><br>
+  <a href="#labs"><code>04</code>　体験できる図解</a><br>
+  <a href="#flight"><code>05</code>　単語フライト対戦</a><br>
+  <a href="#catalog"><code>06</code>　教材の収録範囲</a><br>
+  <a href="#setup"><code>07</code>　起動と公開</a><br>
+  <a href="#license"><code>08</code>　素材とライセンス</a>
 </p>
 
-## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/ja/recommended.svg" alt="スポンサー · LinoRoute"></a>
+## <a name="recommended"></a><img src="../.github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　スポンサー · LinoRoute
 
 <table>
   <tr>
@@ -50,7 +59,7 @@
   </tr>
 </table>
 
-## <a name="books" href="#books"><img src="../.github/readme/headings/ja/books.svg" alt="本棚"></a>
+## <a name="books"></a><img src="../.github/readme/icons/books.svg" width="28" align="absmiddle" alt=""> 02　本棚
 
 <p align="center"><a href="https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip">オフライン版</a> &ensp;·&ensp; <a href="https://github.com/taorobotics/AI_Education/releases/latest">リリース一覧</a></p>
 
@@ -62,9 +71,7 @@
 
 まずは [1 年生](https://taorobotics.github.io/AI_Education/#books?g=1)と [8 年生](https://taorobotics.github.io/AI_Education/#books?g=8)の「语文」（中国の国語科）の上巻を見比べてみてください。学制や出版社、上下巻の違いに合わせて表紙が切り替わります。教科を 1 つ選ぶと、各版の表紙を並べて比較できます。
 
-<a name="skill"></a>
-
-### Codex で教材を探す
+## <a name="skill"></a><img src="../.github/readme/icons/skill.svg" width="28" align="absmiddle" alt=""> 03　教材検索スキル
 
 検索には Python 3.10+ の標準ライブラリだけを使います。目録、オリジナルの図解、英語の単語対戦用のサンプルリストをオフラインで検索できます。教科書の本文は検索対象外です。PDF のページ番号を確認済みのテーマは一部に限られます。
 
@@ -83,7 +90,7 @@ $textbook-shelf 人教版の 8 年生用物理教科書（上巻）で「光の�
 図解へのリンクと、確認済みの PDF ファイル上のページ番号を教えてください。
 ```
 
-## <a name="labs" href="#labs"><img src="../.github/readme/headings/ja/labs.svg" alt="体験できる図解"></a>
+## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　体験できる図解
 
 | [物理 · 光の屈折 →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形の内角の和 →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
@@ -99,7 +106,7 @@ $textbook-shelf 人教版の 8 年生用物理教科書（上巻）で「光の�
 
 </details>
 
-## <a name="flight" href="#flight"><img src="../.github/readme/headings/ja/flight.svg" alt="単語フライト対戦"></a>
+## <a name="flight"></a><img src="../.github/readme/icons/flight.svg" width="28" align="absmiddle" alt=""> 05　単語フライト対戦
 
 [対戦を始める](https://taorobotics.github.io/AI_Education/pk.html)　·　[教材を HTML ファイル 1 つでダウンロード](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html)　·　[CSV の記入例](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv)　·　[デモ動画](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
 
@@ -120,7 +127,7 @@ $textbook-shelf 人教版の 8 年生用物理教科書（上巻）で「光の�
 
 各チームの 4 つのキーは、選択肢を左から右、上から下に読んだ順に対応します。タッチスクリーンでは 2 人が同時に選べます。自作の単語リスト、お気に入り、読書の進み具合は、使用中のブラウザに保存されます。端末を変えたり、ローカルファイルを移動したり、サイトデータを消去したりすると、記録を読み出せなくなることがあります。大切なリストは「导出 CSV」でバックアップしてください。
 
-## <a name="catalog" href="#catalog"><img src="../.github/readme/headings/ja/catalog.svg" alt="教材の収録範囲"></a>
+## <a name="catalog"></a><img src="../.github/readme/icons/catalog.svg" width="28" align="absmiddle" alt=""> 06　教材の収録範囲
 
 現在の目録には **9 学年・22 分類** の教科書を収録しています。学制、版、巻の組み合わせごとに 1 件の書誌情報を登録しています。初期画面には、中国の教育課程基準である「義務教育課程標準」（2022 年版）に基づいて改訂された 8 年生の教科書が並びます。同じ教科の別の版は、表紙の下から選べます。**教育課程基準の年と教科書の発行年は別々に記録しています。** 採択する教科書は地域によって異なるため、実際に使う版は学校にご確認ください。
 
@@ -136,7 +143,7 @@ $textbook-shelf 人教版の 8 年生用物理教科書（上巻）で「光の�
 - **PDF の閲覧**　端末内のファイルを選んで開けます。全ページ版の提供元がある場合は、利用者の操作で外部の PDF を読み込むこともできます。オンラインで読み込む際は、バイト数と SHA-256 を照合します。プレビューと全ページ版の両方がある教科書もあります。実際に閲覧できるかどうかは、提供元のサービス状況によります。リポジトリにもオフライン版にも、第三者の教科書の原本、本文のプレビュー画像、利用者のファイルは含まれません。
 - **未確認の範囲**　たとえば六三制（小学校 6 年・中学校 3 年）の「语文」では、4～6 年生と 9 年生の各下巻について、改訂の有無をまだ確認できていません。詳しくは[データの出典、重複の処理方法、目録の生成コマンド](../tools/catalog/README.md)をご覧ください。
 
-## <a name="setup" href="#setup"><img src="../.github/readme/headings/ja/setup.svg" alt="起動と公開"></a>
+## <a name="setup"></a><img src="../.github/readme/icons/setup.svg" width="28" align="absmiddle" alt=""> 07　起動と公開
 
 [bookshelf.zip](https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip) を展開し、`index.html` をダブルクリックします。本棚、図解、確認問題、端末内の PDF の閲覧、単語対戦はオフラインでも使えます。単語の練習だけなら、`pk.html` を単独で開けます。サイトは HTML、CSS、JavaScript、SVG で構成され、利用登録もアプリケーションサーバーの起動も不要です。
 
@@ -178,7 +185,7 @@ python tools/package_site.py
 
 </details>
 
-## <a name="license" href="#license"><img src="../.github/readme/headings/ja/license.svg" alt="素材とライセンス"></a>
+## <a name="license"></a><img src="../.github/readme/icons/license.svg" width="28" align="absmiddle" alt=""> 08　素材とライセンス
 
 [スクリーンショット 6 点](../docs/images) · [サイトアイコン](../assets/mark.svg) · [本棚のイラスト](../assets/sky.webp) · [表紙の代替画像集](../assets/covers.webp) · [単語対戦の背景](../assets/flight.webp) · [単語リストのテンプレート](../docs/words.csv)
 
@@ -188,3 +195,5 @@ python tools/package_site.py
 - 目録の主な出典は[国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial)と [China-Textbook-New](https://github.com/NBrangerF/China-Textbook-New) です。着想を与えてくださった [livebook](https://github.com/derekfuture/livebook) と [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) の皆さんに感謝します。教科書、プラットフォームの提供素材、第三者のコンポーネントに関する権利はそれぞれの権利者に帰属し、本プロジェクトの MIT ライセンスは適用されません。
 
 [書誌情報の訂正や図解のご提案](https://github.com/taorobotics/AI_Education/issues)をお待ちしています。ページ番号についてのご報告には、学年、教科、版、巻、出典のリンクを添え、紙面に印刷されたページ番号と PDF ファイル上のページ番号を区別してお知らせください。児童・生徒の個人情報や、共有の許可を得ていない教科書ファイルは投稿しないでください。
+
+[目次に戻る](#contents)

@@ -21,11 +21,20 @@
   <strong>線上體驗</strong> &ensp; <a href="https://taorobotics.github.io/AI_Education/"><code>https://taorobotics.github.io/AI_Education/</code></a>
 </p>
 
-<p align="center">
-  <a href="#recommended">贊助商</a> &emsp; <a href="#books">書架</a> &emsp; <a href="#skill">課程查詢&nbsp;Skill</a> &emsp; <a href="#labs">互動插圖</a> &emsp; <a href="#flight">單字對戰</a> &emsp; <a href="#catalog">收錄範圍</a> &emsp; <a href="#setup">部署</a> &emsp; <a href="#license">授權</a>
+## <a name="contents"></a>目錄
+
+<p>
+  <a href="#recommended"><code>01</code>　贊助商 · LinoRoute</a><br>
+  <a href="#books"><code>02</code>　課本書架</a><br>
+  <a href="#skill"><code>03</code>　課程查詢 Skill</a><br>
+  <a href="#labs"><code>04</code>　互動插圖</a><br>
+  <a href="#flight"><code>05</code>　課堂單字對戰</a><br>
+  <a href="#catalog"><code>06</code>　教材收錄範圍</a><br>
+  <a href="#setup"><code>07</code>　執行與部署</a><br>
+  <a href="#license"><code>08</code>　素材與授權</a>
 </p>
 
-## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/zh-Hant/recommended.svg" alt="贊助商 · LinoRoute"></a>
+## <a name="recommended"></a><img src="../.github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　贊助商 · LinoRoute
 
 <table>
   <tr>
@@ -50,7 +59,7 @@
   </tr>
 </table>
 
-## <a name="books" href="#books"><img src="../.github/readme/headings/zh-Hant/books.svg" alt="課本書架"></a>
+## <a name="books"></a><img src="../.github/readme/icons/books.svg" width="28" align="absmiddle" alt=""> 02　課本書架
 
 <p align="center"><a href="https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip">下載離線版</a> &ensp;·&ensp; <a href="https://github.com/taorobotics/AI_Education/releases/latest">所有發行檔案</a></p>
 
@@ -60,9 +69,7 @@
 
 試著比較[一年級](https://taorobotics.github.io/AI_Education/#books?g=1)和[八年級](https://taorobotics.github.io/AI_Education/#books?g=8)的語文上冊。書架會依學制、出版社及冊次顯示對應的封面。選定科目後，就能並排比較各個版本。
 
-<a name="skill"></a>
-
-### 用 Codex 查詢課程
+## <a name="skill"></a><img src="../.github/readme/icons/skill.svg" width="28" align="absmiddle" alt=""> 03　課程查詢 Skill
 
 查詢程式只需 Python 3.10+ 的標準函式庫，就能離線查詢書目、原創互動內容和英語單字對戰的範例詞庫。查詢範圍不含教材全文，只有部分主題已核對 PDF 檔案頁碼。
 
@@ -79,7 +86,7 @@ https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
 $textbook-shelf 請查人教版八年級物理上冊的「光的折射」，提供互動插圖連結和已核對的 PDF 檔案頁碼。
 ```
 
-## <a name="labs" href="#labs"><img src="../.github/readme/headings/zh-Hant/labs.svg" alt="互動插圖"></a>
+## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　互動插圖
 
 | [物理 · 光的折射 →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [數學 · 三角形的內角和 →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
@@ -95,7 +102,7 @@ $textbook-shelf 請查人教版八年級物理上冊的「光的折射」，提�
 
 </details>
 
-## <a name="flight" href="#flight"><img src="../.github/readme/headings/zh-Hant/flight.svg" alt="課堂單字對戰"></a>
+## <a name="flight"></a><img src="../.github/readme/icons/flight.svg" width="28" align="absmiddle" alt=""> 05　課堂單字對戰
 
 [開始對戰](https://taorobotics.github.io/AI_Education/pk.html)　·　[下載單檔版互動教材](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html)　·　[下載 CSV 範例](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv)　·　[觀看示範影片](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
 
@@ -116,7 +123,7 @@ $textbook-shelf 請查人教版八年級物理上冊的「光的折射」，提�
 
 每隊的四個按鍵依照畫面上由左至右、由上至下的順序對應四個選項。使用觸控螢幕時，兩隊可以同時點選。自建單字庫、收藏和閱讀進度都儲存在目前的瀏覽器。更換裝置、移動本機檔案或清除網站資料後，可能無法再讀取這些紀錄。重要的單字庫請匯出為 CSV 檔備份。
 
-## <a name="catalog" href="#catalog"><img src="../.github/readme/headings/zh-Hant/catalog.svg" alt="教材收錄範圍"></a>
+## <a name="catalog"></a><img src="../.github/readme/icons/catalog.svg" width="28" align="absmiddle" alt=""> 06　教材收錄範圍
 
 目前書目涵蓋 **9 個年級、22 個分類**。每筆書目都對應特定學制、版本和冊次。書架預設顯示八年級依據 2022 年版課程標準修訂的教材，按封面下方的版本名稱即可切換同科的其他版本。**課程標準的年份與教材出版年份分開記錄**。各地選用的版本不同，請以學校的用書為準。
 
@@ -132,7 +139,7 @@ $textbook-shelf 請查人教版八年級物理上冊的「光的折射」，提�
 - **PDF 閱讀**支援開啟本機檔案。有全冊來源時，也可選擇從外部網站載入。線上閱讀時會核對檔案大小與 SHA-256 雜湊值。部分書目同時有預覽和全冊來源，能否開啟取決於外部服務。專案儲存庫及離線包均不含第三方教材原檔、教材內頁預覽圖或使用者檔案。
 - **待補資料**包括六三制語文四至六年級下冊及九年級下冊，這幾冊的修訂狀態仍待核實。詳見[資料來源、重複書目的處理方式與產生書目的指令](../tools/catalog/README.md)。
 
-## <a name="setup" href="#setup"><img src="../.github/readme/headings/zh-Hant/setup.svg" alt="執行與部署"></a>
+## <a name="setup"></a><img src="../.github/readme/icons/setup.svg" width="28" align="absmiddle" alt=""> 07　執行與部署
 
 下載並解壓縮 [bookshelf.zip](https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip)，按兩下 `index.html` 即可開啟。書架、互動插圖、自我測驗、本機 PDF 閱讀和單字賽都能離線使用。若只需要課堂練習，可直接開啟 `pk.html`。網站採用原生 HTML、CSS、JavaScript 和 SVG，無須註冊或架設後端服務。
 
@@ -174,7 +181,7 @@ python tools/package_site.py
 
 </details>
 
-## <a name="license" href="#license"><img src="../.github/readme/headings/zh-Hant/license.svg" alt="素材與授權"></a>
+## <a name="license"></a><img src="../.github/readme/icons/license.svg" width="28" align="absmiddle" alt=""> 08　素材與授權
 
 [六張介面截圖](../docs/images) · [網站圖示](../assets/mark.svg) · [書架插畫](../assets/sky.webp) · [示意封面圖集](../assets/covers.webp) · [單字賽的天空背景](../assets/flight.webp) · [單字庫範本](../docs/words.csv)
 
@@ -184,3 +191,5 @@ python tools/package_site.py
 - 書目來源包括[國家中小學智慧教育平台](https://basic.smartedu.cn/tchMaterial)和 [China-Textbook-New](https://github.com/NBrangerF/China-Textbook-New)。感謝 [livebook](https://github.com/derekfuture/livebook) 和 [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) 提供靈感。教材、平台資源與第三方元件的權利仍歸各自的權利人所有，專案的 MIT 授權不涵蓋這些內容。
 
 歡迎[回報書目錯誤或貢獻互動書頁](https://github.com/taorobotics/AI_Education/issues)。回報頁碼時，請附上年級、科目、版次、冊次和來源連結，並註明是紙本印刷頁碼還是 PDF 檔案頁碼。請勿提交學生個人資料或未經授權的教材檔案。
+
+[返回目錄](#contents)

@@ -21,11 +21,20 @@
   <strong>Live demo</strong> &ensp; <a href="https://taorobotics.github.io/AI_Education/"><code>https://taorobotics.github.io/AI_Education/</code></a>
 </p>
 
-<p align="center">
-  <a href="#recommended">Sponsor</a> &emsp; <a href="#books">Shelf</a> &emsp; <a href="#skill">Course search&nbsp;skill</a> &emsp; <a href="#labs">Diagrams</a> &emsp; <a href="#flight">Word&nbsp;Flight</a> &emsp; <a href="#catalog">Catalog</a> &emsp; <a href="#setup">Setup</a> &emsp; <a href="#license">Licenses</a>
+## <a name="contents"></a>Table of contents
+
+<p>
+  <a href="#recommended"><code>01</code>　Sponsor · LinoRoute</a><br>
+  <a href="#books"><code>02</code>　Bookshelf</a><br>
+  <a href="#skill"><code>03</code>　Course lookup skill</a><br>
+  <a href="#labs"><code>04</code>　Interactive diagrams</a><br>
+  <a href="#flight"><code>05</code>　Word Flight</a><br>
+  <a href="#catalog"><code>06</code>　Catalog coverage</a><br>
+  <a href="#setup"><code>07</code>　Setup and deployment</a><br>
+  <a href="#license"><code>08</code>　Assets and licenses</a>
 </p>
 
-## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/en/recommended.svg" alt="Sponsor · LinoRoute"></a>
+## <a name="recommended"></a><img src="../.github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　Sponsor · LinoRoute
 
 <table>
   <tr>
@@ -50,7 +59,7 @@
   </tr>
 </table>
 
-## <a name="books" href="#books"><img src="../.github/readme/headings/en/books.svg" alt="Bookshelf"></a>
+## <a name="books"></a><img src="../.github/readme/icons/books.svg" width="28" align="absmiddle" alt=""> 02　Bookshelf
 
 <p align="center"><a href="https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip">Download offline</a> &ensp;·&ensp; <a href="https://github.com/taorobotics/AI_Education/releases/latest">All releases</a></p>
 
@@ -62,9 +71,7 @@ The site is in Simplified Chinese. This guide includes the Chinese labels you'll
 
 Try comparing the first volume (上册) of the Chinese language textbook (语文) for [Grade 1](https://taorobotics.github.io/AI_Education/#books?g=1) and [Grade 8](https://taorobotics.github.io/AI_Education/#books?g=8). Select a subject to see the covers of different editions side by side. The catalog distinguishes school systems, publishers and volumes.
 
-<a name="skill"></a>
-
-### Find lessons with Codex
+## <a name="skill"></a><img src="../.github/readme/icons/skill.svg" width="28" align="absmiddle" alt=""> 03　Course lookup skill
 
 The search script uses only the Python 3.10+ standard library. It searches the catalog, original interactive lessons and Word Flight sample lists offline. It doesn't search the full text of textbooks. Only some topics have verified PDF page numbers.
 
@@ -83,7 +90,7 @@ $textbook-shelf Find “Refraction of light” (光的折射) in Grade 8 Physics
 Give me the link to the interactive diagram and the verified page number in the PDF.
 ```
 
-## <a name="labs" href="#labs"><img src="../.github/readme/headings/en/labs.svg" alt="Interactive diagrams"></a>
+## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　Interactive diagrams
 
 | [Physics · Refraction of light →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [Math · The sum of a triangle's interior angles →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
@@ -99,7 +106,7 @@ Press `/` and search for `一年级语文上册` to see how the characters 山 (
 
 </details>
 
-## <a name="flight" href="#flight"><img src="../.github/readme/headings/en/flight.svg" alt="Word Flight"></a>
+## <a name="flight"></a><img src="../.github/readme/icons/flight.svg" width="28" align="absmiddle" alt=""> 05　Word Flight
 
 [Play Word Flight](https://taorobotics.github.io/AI_Education/pk.html) · [Download the standalone HTML lesson](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html) · [Download a sample CSV](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv) · [Watch the demo](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
 
@@ -122,7 +129,7 @@ The four keys follow the choices from left to right across the top row, then the
 
 Your browser stores custom word lists, bookmarks and reading progress. You may lose access to them if you switch devices, move a local file or clear site data. Export important word lists as CSV backups.
 
-## <a name="catalog" href="#catalog"><img src="../.github/readme/headings/en/catalog.svg" alt="Catalog coverage"></a>
+## <a name="catalog"></a><img src="../.github/readme/icons/catalog.svg" width="28" align="absmiddle" alt=""> 06　Catalog coverage
 
 The current snapshot spans **9 grades and 22 categories**. Each entry identifies a school system, edition and volume. The bookshelf opens to Grade 8 textbooks marked as revised to align with the 2022 curriculum standards. Use the selector below a cover to switch editions for that subject. **The year of the curriculum standards and the book's publication year are recorded separately.** Check with your school to find out which edition it uses.
 
@@ -138,7 +145,7 @@ The current snapshot spans **9 grades and 22 categories**. Each entry identifies
 - **PDF reader.** Open a file from your device or request a full PDF when an external source is listed. For online files, the reader checks the byte count and SHA-256 digest. Some entries have both a preview index and a full PDF source. Availability depends on the external services. The repository and offline package exclude third-party textbook files, page previews and user files.
 - **Known gaps.** Revision status remains unverified for some Chinese language textbooks, including the second volumes (下册) for grades 4–6 and 9 in the system with six years of primary school and three years of junior secondary school. See [catalog sources, deduplication rules and build commands](../tools/catalog/README.md).
 
-## <a name="setup" href="#setup"><img src="../.github/readme/headings/en/setup.svg" alt="Setup and deployment"></a>
+## <a name="setup"></a><img src="../.github/readme/icons/setup.svg" width="28" align="absmiddle" alt=""> 07　Setup and deployment
 
 Download [bookshelf.zip](https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip) from the [latest release](https://github.com/taorobotics/AI_Education/releases/latest), extract it and double-click `index.html`. The bookshelf, interactive diagrams, quizzes, local PDF reader and Word Flight all work offline. For Word Flight alone, open `pk.html`. The site uses plain HTML, CSS, JavaScript and SVG. No account or application server is required.
 
@@ -180,7 +187,7 @@ The build produces `output/bookshelf.zip`. To record the demo, install FFmpeg an
 
 </details>
 
-## <a name="license" href="#license"><img src="../.github/readme/headings/en/license.svg" alt="Assets and licenses"></a>
+## <a name="license"></a><img src="../.github/readme/icons/license.svg" width="28" align="absmiddle" alt=""> 08　Assets and licenses
 
 [Six screenshots](../docs/images) · [Site icon](../assets/mark.svg) · [Bookshelf illustration](../assets/sky.webp) · [Placeholder covers](../assets/covers.webp) · [Word Flight background](../assets/flight.webp) · [Word list template](../docs/words.csv)
 
@@ -190,3 +197,5 @@ The build produces `output/bookshelf.zip`. To record the demo, install FFmpeg an
 - Catalog sources include [China's national platform for primary and secondary education](https://basic.smartedu.cn/tchMaterial) and [China-Textbook-New](https://github.com/NBrangerF/China-Textbook-New). Thanks to [livebook](https://github.com/derekfuture/livebook) and [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) for inspiration. Textbooks, platform resources and third-party components remain the property of their respective rights holders and fall outside this project's MIT License.
 
 We welcome [catalog corrections and new interactive pages](https://github.com/taorobotics/AI_Education/issues). When reporting a page reference, include the grade, subject, edition, volume and source link. Specify whether the number refers to the printed page or the page in the PDF file. Please keep student information and unauthorized textbook files out of submissions.
+
+[Back to contents](#contents)

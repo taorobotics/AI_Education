@@ -5,7 +5,6 @@ and JP. Save each [wght].ttf file under its family name without spaces,
 e.g. NotoSansSC.ttf. GitHub only needs the generated SVG files.
 """
 from html import escape
-from math import ceil
 from pathlib import Path
 import sys
 
@@ -17,21 +16,18 @@ ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / '.github/readme'
 LABELS = {
     'zh': ('九年义务教育·书架', '一至九年级', '互动书页与单词 PK',
-           ['打开书架', '单词飞行赛', '查看接入方式', '查看会员套餐'],
-           ['赞助商 · LinoRoute', '课本书架', '互动插图', '课堂单词对战', '教材收录范围', '运行与部署', '素材与许可']),
+           ['打开书架', '单词飞行赛', '查看接入方式', '查看会员套餐']),
     'zh-Hant': ('九年義務教育·書架', '一至九年級', '互動書頁與單字對戰',
-                ['開啟書架', '單字飛行賽', '查看串接方式', '查看會員方案'],
-                ['贊助商 · LinoRoute', '課本書架', '互動插圖', '課堂單字對戰', '教材收錄範圍', '執行與部署', '素材與授權']),
+                ['開啟書架', '單字飛行賽', '查看串接方式', '查看會員方案']),
     'en': ('Textbook Shelf', 'GRADES 1–9', 'INTERACTIVE LESSONS',
-           ['Open shelf', 'Word Flight', 'Explore the API', 'View plans'],
-           ['Sponsor · LinoRoute', 'Bookshelf', 'Interactive diagrams', 'Word Flight', 'Catalog coverage', 'Setup and deployment', 'Assets and licenses']),
+           ['Open shelf', 'Word Flight', 'Explore the API', 'View plans']),
     'ja': ('小中学校の教科書棚', '小学1年〜中学3年', '図解と単語対戦',
-           ['本棚を開く', '単語対戦', '接続方法を見る', 'プランを見る'],
-           ['スポンサー · LinoRoute', '本棚', '体験できる図解', '単語フライト対戦', '教材の収録範囲', '起動と公開', '素材とライセンス']),
+           ['本棚を開く', '単語対戦', '接続方法を見る', 'プランを見る']),
 }
 ICONS = {
     'recommended': 'M12 21 4 13C-2 6 6-1 12 6C18-1 26 6 20 13Z',
     'books': 'M3 4Q8 3 12 7Q16 3 21 4V19Q16 18 12 21Q8 18 3 19ZM12 7V21',
+    'skill': 'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0ZM15 15l6 6M7 10h6m-3-3v6',
     'labs': 'M4 19 10 4 21 17ZM10 4 13 18M4 19 16 11',
     'flight': 'M3 3 22 12 3 21 6 12ZM6 12H22',
     'catalog': 'M4 4v16M9 4v16M14 4l5 16M4 16h5',
@@ -92,7 +88,11 @@ def save(local, w, h, title, content):
 def build(directory):
     latin = face(directory, 'Manrope')
     DEST.mkdir(parents=True, exist_ok=True)
-    for lang, (title, grade, scope, buttons, headings) in LABELS.items():
+    # Keep the chapter text in Markdown so GitHub can build a searchable outline.
+    for key, path in ICONS.items():
+        body = '<rect width="34" height="34" rx="10" fill="#dcefff"/>' + icon(path, 6, 6)
+        save(f'icons/{key}.svg', 34, 34, key, body)
+    for lang, (title, grade, scope, buttons) in LABELS.items():
         fonts = (latin, face(directory, FAMILIES[lang]))
         english = lang=='en'
         if lang.startswith('zh'):
@@ -111,12 +111,6 @@ def build(directory):
         cover = TEMPLATE.replace('__TITLE__', escape(title)).replace('__LETTERING__', headline)
         filename = 'cover.svg' if lang=='zh' else f'cover-{lang}.svg'
         (DEST/filename).write_text(cover, encoding='utf8', newline='\n')
-        for key, label in zip(ICONS, headings, strict=True):
-            line, w = lettering(fonts, label, 24 if english else 23, 312, 156, 30, 'currentColor', -.45)
-            body = ('<style>svg{color:#19191d}@media(prefers-color-scheme:dark){svg{color:#f6f6fa}}</style>'
-                    '<rect y="5" width="34" height="34" rx="10" fill="#dcefff"/>'
-                    + icon(ICONS[key], 6, 11) + f'<g transform="translate({47-(312-w)/2:.2f} 0)">{line}</g>')
-            save(f'headings/{lang}/{key}.svg', ceil(w+50), 44, label, body)
         for i, (key, label) in enumerate(zip(('shelf','flight','api','plans'),buttons,strict=True)):
             fg, bg, edge = (('#0b4fae', '#e2f2ff', '#aed7ff') if key == 'flight'
                             else ('#fff', '#1262ce', '#1262ce'))

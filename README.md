@@ -21,11 +21,20 @@
   <strong>在线体验地址</strong> &ensp; <a href="https://taorobotics.github.io/AI_Education/"><code>https://taorobotics.github.io/AI_Education/</code></a>
 </p>
 
-<p align="center">
-  <a href="#recommended">赞助商</a> &emsp; <a href="#books">书架</a> &emsp; <a href="#skill">课程查询&nbsp;Skill</a> &emsp; <a href="#labs">互动插图</a> &emsp; <a href="#flight">单词&nbsp;PK</a> &emsp; <a href="#catalog">收录范围</a> &emsp; <a href="#setup">部署</a> &emsp; <a href="#license">许可</a>
+## <a name="contents"></a>目录
+
+<p>
+  <a href="#recommended"><code>01</code>　赞助商 · LinoRoute</a><br>
+  <a href="#books"><code>02</code>　课本书架</a><br>
+  <a href="#skill"><code>03</code>　课程查询 Skill</a><br>
+  <a href="#labs"><code>04</code>　互动插图</a><br>
+  <a href="#flight"><code>05</code>　课堂单词对战</a><br>
+  <a href="#catalog"><code>06</code>　教材收录范围</a><br>
+  <a href="#setup"><code>07</code>　运行与部署</a><br>
+  <a href="#license"><code>08</code>　素材与许可</a>
 </p>
 
-## <a name="recommended" href="#recommended"><img src=".github/readme/headings/zh/recommended.svg" alt="赞助商 · LinoRoute"></a>
+## <a name="recommended"></a><img src=".github/readme/icons/recommended.svg" width="28" align="absmiddle" alt=""> 01　赞助商 · LinoRoute
 
 <table>
   <tr>
@@ -50,7 +59,7 @@
   </tr>
 </table>
 
-## <a name="books" href="#books"><img src=".github/readme/headings/zh/books.svg" alt="课本书架"></a>
+## <a name="books"></a><img src=".github/readme/icons/books.svg" width="28" align="absmiddle" alt=""> 02　课本书架
 
 <p align="center"><a href="https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip">下载离线书架</a> &ensp;·&ensp; <a href="https://github.com/taorobotics/AI_Education/releases/latest">全部发布文件</a></p>
 
@@ -60,9 +69,7 @@
 
 可以直接对比[一年级](https://taorobotics.github.io/AI_Education/#books?g=1)与[八年级](https://taorobotics.github.io/AI_Education/#books?g=8)的语文上册。不同学制、出版社和上下册分别匹配，选具体学科可以并排看各版封面。
 
-<a name="skill"></a>
-
-### 用 Codex 查询课程
+## <a name="skill"></a><img src=".github/readme/icons/skill.svg" width="28" align="absmiddle" alt=""> 03　课程查询 Skill
 
 查询脚本只用 Python 3.10+ 标准库，可离线查书目、原创互动内容和英语 PK 示范词库。它不搜索教材全文，只有部分知识点核对过 PDF 文件页码。
 
@@ -79,7 +86,7 @@ https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
 $textbook-shelf 请查人教版八年级物理上册的「光的折射」，给我互动插图链接和已核对的 PDF 文件页码。
 ```
 
-## <a name="labs" href="#labs"><img src=".github/readme/headings/zh/labs.svg" alt="互动插图"></a>
+## <a name="labs"></a><img src=".github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　互动插图
 
 | [物理 · 光的折射 →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形的内角和 →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
@@ -95,7 +102,7 @@ $textbook-shelf 请查人教版八年级物理上册的「光的折射」，给�
 
 </details>
 
-## <a name="flight" href="#flight"><img src=".github/readme/headings/zh/flight.svg" alt="课堂单词对战"></a>
+## <a name="flight"></a><img src=".github/readme/icons/flight.svg" width="28" align="absmiddle" alt=""> 05　课堂单词对战
 
 [开始对战](https://taorobotics.github.io/AI_Education/pk.html)　·　[下载单文件课件](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html)　·　[下载 CSV 范例](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv)　·　[查看演示视频](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
 
@@ -116,7 +123,7 @@ $textbook-shelf 请查人教版八年级物理上册的「光的折射」，给�
 
 四个键按从左到右、从上到下对应选项，触摸屏可同时点选。自建词库、收藏和进度保存在当前浏览器。换设备、移动本地文件或清理站点数据可能导致记录不可用，重要词库请导出 CSV 备份。
 
-## <a name="catalog" href="#catalog"><img src=".github/readme/headings/zh/catalog.svg" alt="教材收录范围"></a>
+## <a name="catalog"></a><img src=".github/readme/icons/catalog.svg" width="28" align="absmiddle" alt=""> 06　教材收录范围
 
 当前快照覆盖 **9 个年级、22 个分类**。每条书目对应具体学制、版本和册次。默认显示八年级、按 2022 年版课标修订的教材。同一学科可在封面下切换版本。**课标年份与教材出版年份分开记录**，各地选用版本请以学校为准。
 
@@ -132,7 +139,7 @@ $textbook-shelf 请查人教版八年级物理上册的「光的折射」，给�
 - **PDF 阅读**支持选择本机文件，也可以在有整本来源时主动请求外部文件。在线模式会核对字节数和 SHA-256。预览与整本来源有重叠，实际可用性取决于外部服务。仓库与离线包均不含第三方教材原件、预览图或用户文件。
 - **覆盖范围**仍有缺口，例如六三制语文四至六年级下册、九年级下册的修订标记尚待核实。详见[数据来源、去重规则及生成命令](tools/catalog/README.md)。
 
-## <a name="setup" href="#setup"><img src=".github/readme/headings/zh/setup.svg" alt="运行与部署"></a>
+## <a name="setup"></a><img src=".github/readme/icons/setup.svg" width="28" align="absmiddle" alt=""> 07　运行与部署
 
 解压 [bookshelf.zip](https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip)，双击 `index.html`。书架、互动、自测、本地 PDF 和单词赛都可以离线使用。只需要课堂练习时可单独打开 `pk.html`。网站使用原生 HTML、CSS、JavaScript 和 SVG，无需注册或运行应用后端。
 
@@ -174,7 +181,7 @@ python tools/package_site.py
 
 </details>
 
-## <a name="license" href="#license"><img src=".github/readme/headings/zh/license.svg" alt="素材与许可"></a>
+## <a name="license"></a><img src=".github/readme/icons/license.svg" width="28" align="absmiddle" alt=""> 08　素材与许可
 
 [六张界面截图](docs/images) · [站标](assets/mark.svg) · [书架插画](assets/sky.webp) · [示意封面图集](assets/covers.webp) · [单词赛天空](assets/flight.webp) · [词库模板](docs/words.csv)
 
@@ -184,3 +191,5 @@ python tools/package_site.py
 - 书目来源包括[国家中小学智慧教育平台](https://basic.smartedu.cn/tchMaterial)和 [China-Textbook-New](https://github.com/NBrangerF/China-Textbook-New)。感谢 [livebook](https://github.com/derekfuture/livebook) 与 [ChinaTextbook](https://github.com/TapXWorld/ChinaTextbook) 提供灵感。教材、平台资源及第三方组件的权利仍归各自权利人，项目 MIT 许可不涵盖这些内容。
 
 欢迎[反馈书目错误或贡献互动页](https://github.com/taorobotics/AI_Education/issues)。核对页码时请附年级、学科、版次、册次、来源链接，并区分印刷页与 PDF 文件页。请勿提交学生信息或未经授权的教材文件。
+
+[返回目录](#contents)
