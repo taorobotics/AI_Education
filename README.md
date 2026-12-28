@@ -22,12 +22,10 @@
 </p>
 
 <p align="center">
-  <a href="#recommended">作者推荐</a> &emsp; <a href="#books">书架</a> &emsp; <a href="#labs">互动插图</a> &emsp; <a href="#flight">单词&nbsp;PK</a> &emsp; <a href="#catalog">收录范围</a> &emsp; <a href="#setup">部署</a> &emsp; <a href="#license">许可</a>
+  <a href="#recommended">赞助商</a> &emsp; <a href="#books">书架</a> &emsp; <a href="#labs">互动插图</a> &emsp; <a href="#flight">单词&nbsp;PK</a> &emsp; <a href="#catalog">收录范围</a> &emsp; <a href="#setup">部署</a> &emsp; <a href="#license">许可</a>
 </p>
 
-## <a name="recommended" href="#recommended"><img src=".github/readme/headings/zh/recommended.svg" alt="开发者推荐"></a>
-
-<p align="center"><strong>广告 · LinoRoute</strong><br><sub>两项 LinoRoute 服务都由我运营，付费订单会给我带来收入。书架和课堂 PK 均可免费使用。</sub></p>
+## <a name="recommended" href="#recommended"><img src=".github/readme/headings/zh/recommended.svg" alt="赞助商 · LinoRoute"></a>
 
 <table>
   <tr>

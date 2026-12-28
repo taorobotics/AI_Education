@@ -22,12 +22,10 @@
 </p>
 
 <p align="center">
-  <a href="#recommended">作者のおすすめ</a> &emsp; <a href="#books">本棚</a> &emsp; <a href="#labs">図解</a> &emsp; <a href="#flight">単語対戦</a> &emsp; <a href="#catalog">収録範囲</a> &emsp; <a href="#setup">公開手順</a> &emsp; <a href="#license">ライセンス</a>
+  <a href="#recommended">スポンサー</a> &emsp; <a href="#books">本棚</a> &emsp; <a href="#labs">図解</a> &emsp; <a href="#flight">単語対戦</a> &emsp; <a href="#catalog">収録範囲</a> &emsp; <a href="#setup">公開手順</a> &emsp; <a href="#license">ライセンス</a>
 </p>
 
-## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/ja/recommended.svg" alt="開発者におすすめ"></a>
-
-<p align="center"><strong>広告 · LinoRoute</strong><br><sub>どちらも私が運営する LinoRoute のサービスで、有料のご注文が私の収入になります。本棚と単語対戦は無料で使えます。</sub></p>
+## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/ja/recommended.svg" alt="スポンサー · LinoRoute"></a>
 
 <table>
   <tr>

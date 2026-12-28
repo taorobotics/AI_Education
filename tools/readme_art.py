@@ -18,16 +18,16 @@ DEST = ROOT / '.github/readme'
 LABELS = {
     'zh': ('九年义务教育·书架', '一至九年级', '互动书页与单词 PK',
            ['打开书架', '单词飞行赛', '查看接入方式', '查看会员套餐'],
-           ['开发者推荐', '课本书架', '互动插图', '课堂单词对战', '教材收录范围', '运行与部署', '素材与许可']),
+           ['赞助商 · LinoRoute', '课本书架', '互动插图', '课堂单词对战', '教材收录范围', '运行与部署', '素材与许可']),
     'zh-Hant': ('九年義務教育·書架', '一至九年級', '互動書頁與單字對戰',
                 ['開啟書架', '單字飛行賽', '查看串接方式', '查看會員方案'],
-                ['開發者推薦', '課本書架', '互動插圖', '課堂單字對戰', '教材收錄範圍', '執行與部署', '素材與授權']),
+                ['贊助商 · LinoRoute', '課本書架', '互動插圖', '課堂單字對戰', '教材收錄範圍', '執行與部署', '素材與授權']),
     'en': ('Textbook Shelf', 'GRADES 1–9', 'INTERACTIVE LESSONS',
            ['Open shelf', 'Word Flight', 'Explore the API', 'View plans'],
-           ['Developer picks', 'Bookshelf', 'Interactive diagrams', 'Word Flight', 'Catalog coverage', 'Setup and deployment', 'Assets and licenses']),
+           ['Sponsor · LinoRoute', 'Bookshelf', 'Interactive diagrams', 'Word Flight', 'Catalog coverage', 'Setup and deployment', 'Assets and licenses']),
     'ja': ('小中学校の教科書棚', '小学1年〜中学3年', '図解と単語対戦',
            ['本棚を開く', '単語対戦', '接続方法を見る', 'プランを見る'],
-           ['開発者におすすめ', '本棚', '体験できる図解', '単語フライト対戦', '教材の収録範囲', '起動と公開', '素材とライセンス']),
+           ['スポンサー · LinoRoute', '本棚', '体験できる図解', '単語フライト対戦', '教材の収録範囲', '起動と公開', '素材とライセンス']),
 }
 ICONS = {
     'recommended': 'M12 21 4 13C-2 6 6-1 12 6C18-1 26 6 20 13Z',

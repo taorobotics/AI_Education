@@ -22,12 +22,10 @@
 </p>
 
 <p align="center">
-  <a href="#recommended">作者推薦</a> &emsp; <a href="#books">書架</a> &emsp; <a href="#labs">互動插圖</a> &emsp; <a href="#flight">單字對戰</a> &emsp; <a href="#catalog">收錄範圍</a> &emsp; <a href="#setup">部署</a> &emsp; <a href="#license">授權</a>
+  <a href="#recommended">贊助商</a> &emsp; <a href="#books">書架</a> &emsp; <a href="#labs">互動插圖</a> &emsp; <a href="#flight">單字對戰</a> &emsp; <a href="#catalog">收錄範圍</a> &emsp; <a href="#setup">部署</a> &emsp; <a href="#license">授權</a>
 </p>
 
-## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/zh-Hant/recommended.svg" alt="開發者推薦"></a>
-
-<p align="center"><strong>廣告 · LinoRoute</strong><br><sub>這兩項 LinoRoute 服務都由我經營，我會從付費訂單獲得收入。書架與課堂單字對戰皆可免費使用。</sub></p>
+## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/zh-Hant/recommended.svg" alt="贊助商 · LinoRoute"></a>
 
 <table>
   <tr>

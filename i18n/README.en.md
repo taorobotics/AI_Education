@@ -22,12 +22,10 @@
 </p>
 
 <p align="center">
-  <a href="#recommended">Developer&nbsp;picks</a> &emsp; <a href="#books">Shelf</a> &emsp; <a href="#labs">Diagrams</a> &emsp; <a href="#flight">Word&nbsp;Flight</a> &emsp; <a href="#catalog">Catalog</a> &emsp; <a href="#setup">Setup</a> &emsp; <a href="#license">Licenses</a>
+  <a href="#recommended">Sponsor</a> &emsp; <a href="#books">Shelf</a> &emsp; <a href="#labs">Diagrams</a> &emsp; <a href="#flight">Word&nbsp;Flight</a> &emsp; <a href="#catalog">Catalog</a> &emsp; <a href="#setup">Setup</a> &emsp; <a href="#license">Licenses</a>
 </p>
 
-## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/en/recommended.svg" alt="Developer picks"></a>
-
-<p align="center"><strong>Ad · LinoRoute</strong><br><sub>I run both LinoRoute services and earn income from paid orders. The bookshelf and Word Flight are free to use.</sub></p>
+## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/en/recommended.svg" alt="Sponsor · LinoRoute"></a>
 
 <table>
   <tr>

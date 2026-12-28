@@ -123,24 +123,20 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:var
 .bottom{color:var(--muted);gap:15px;text-align:center;font-size:13px;border-top:1px solid var(--line);padding:24px 0 36px}
 .bottom button{gap:6px;margin-left:auto}
 .bottom .ic{width:16px}
-/* Author links are separate from the reading and classroom controls. */
+/* Sponsor links are separate from the reading and classroom controls. */
 #banner[hidden] ~ :is(.service-links,.service-panel){display:none}
-.service-links,.service-panel header,.service-links a{display:flex;align-items:center}
+.service-links,.service-links a{display:flex;align-items:center}
 .service-links{gap:18px;margin-top:8px;padding:0 4px;justify-content:flex-end;color:var(--muted);font-size:13px}
 .service-links + #filters{padding-top:8px}
 #banner[hidden] ~ #filters{padding-top:20px}
-.ad-label{display:inline-block;border:1px solid #cad4df;border-radius:5px;color:var(--muted);font-size:11px;line-height:1.55;padding:0 5px}
-.service-owner{margin-left:-11px;font-weight:600}
-.service-owner span{font-weight:400}
+#sponsor-label{font-weight:500;white-space:nowrap}
 .service-links a{min-height:36px;gap:6px;font-weight:600;color:var(--blue-deep);white-space:nowrap}
 .service-links svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .service-links a span,.service-cards a span span{display:inline-block;transition:transform .2s}
 .service-links a:hover span,.service-cards a:hover span span{transform:translateX(3px)}
 .service-links a:hover{text-decoration:underline;text-underline-offset:4px}
 .service-panel{max-width:950px;margin:52px auto 35px}
-.service-panel header{justify-content:center;gap:12px;margin-bottom:18px}
-.service-panel h2{font-size:20px;letter-spacing:-.02em}
-.service-panel h2 span{font-size:16px;font-weight:550;letter-spacing:.03em;margin-left:6px}
+.service-panel h2{text-align:center;margin-bottom:18px;font-size:20px;letter-spacing:-.02em}
 .service-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .service-cards a{display:flex;flex-direction:column;align-items:flex-start;padding:12px 12px 20px;background:#fff;border:1px solid var(--line);border-radius:22px;transition:box-shadow .24s}
 .service-cards img{width:100%;height:auto;display:block}
@@ -150,20 +146,17 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:var
 .service-cards p{color:#405570;font-size:14px;text-wrap:pretty}
 .service-cards small{color:var(--muted);font-size:13px;margin-bottom:15px}
 .service-cards a>span{margin:auto 10px 0;color:var(--blue-deep);font-size:14px;font-weight:650}
-.service-panel>p{font-size:13px;color:var(--muted);text-align:center;margin-top:16px;text-wrap:balance}
 @media(hover:hover){.service-cards a:hover{box-shadow:0 8px 26px #283d5b12}}
 @media(max-width:720px){
  .service-links{justify-content:center;gap:12px;font-size:12px;padding:0}
- .service-owner{margin-left:-7px}
  .service-links a{gap:4px}
  .service-cards{grid-template-columns:1fr;gap:14px}
  .service-panel{margin-top:36px;max-width:458px}
 }
 @media(max-width:530px){
- .service-owner span,.service-links svg{display:none}
+ .service-links svg{display:none}
  .service-links{gap:clamp(8px,3.8vw,16px)}
 }
-@media(max-width:359px){.service-owner{display:none}}
 @media print{.service-links,.service-panel{display:none}}
 #menu,dialog{border:1px solid #e0e8f1;border-radius:18px;box-shadow:0 12px 48px #233a601f,0 3px 10px #2148760a;background:#fff;color:var(--ink);padding:12px}
 #menu{position:fixed;inset:auto;margin:0;max-height:65vh;overflow-y:auto;min-width:146px;max-width:min(360px,94vw);border-radius:14px;padding:7px}
