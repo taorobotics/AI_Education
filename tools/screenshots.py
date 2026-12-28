@@ -20,7 +20,7 @@ def ready(page):
     page.mouse.move(1, 1)
     page.evaluate("""async () => {
       await document.fonts.ready;
-      await Promise.all([...document.images].map(image => image.decode()));
+      await Promise.all([...document.images].filter(image=>image.loading!=='lazy').map(image=>image.decode()));
       await new Promise(resolve => requestAnimationFrame(()=>requestAnimationFrame(resolve)));
     }""")
 
@@ -34,7 +34,7 @@ def capture(page, name, quality=88):
     # diagrams and CJK text stay sharp when the README is viewed on a HiDPI screen.
     # A narrow Chrome surface reserves a scrollbar gutter during CDP capture.
     # Frame the first two rows inside that gutter on mobile.
-    frame = {'width': 375, 'height': 1021, 'scale': 2} if name == 'mobile' else {
+    frame = {'width': 375, 'height': page.viewport_size['height'], 'scale': 2} if name == 'mobile' else {
         **page.viewport_size, 'scale': 1.5,
     }
     encoded = client.send('Page.captureScreenshot', {
@@ -52,7 +52,7 @@ def capture(page, name, quality=88):
 def shelf(page, mobile=False):
     page.goto(INDEX)
     page.locator('#results .book').first.wait_for()
-    page.locator('#results .book .grade-strip').nth(3 if mobile else 5).wait_for()
+    page.locator('#results .book .grade-strip').first.wait_for()
     ready(page)
     # Stop between two rows so the screenshot does not include cut-off covers.
     last = 3 if mobile else 5
@@ -62,6 +62,7 @@ def shelf(page, mobile=False):
     end = bounds['y'] + bounds['height']
     assert next_top > end
     page.set_viewport_size({'width':page.viewport_size['width'], 'height':round(end+.76*(next_top-end))})
+    page.locator('#results .book .grade-strip').nth(last).wait_for()
     return capture(page, 'mobile' if mobile else 'bookshelf', quality=86)
 
 

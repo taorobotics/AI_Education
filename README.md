@@ -8,6 +8,31 @@
 
 可以直接对比[一年级](https://taorobotics.github.io/AI_Education/#books?g=1)与[八年级](https://taorobotics.github.io/AI_Education/#books?g=8)的语文上册。不同学制、出版社和上下册分别匹配，选具体学科可以并排看各版封面。
 
+## LinoRoute · 作者自营服务
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://linoroute.com/"><img src="assets/linoroute-gateway.svg" width="520" alt="LinoRoute · API 中转站"></a>
+      <h3><a href="https://linoroute.com/">API 中转站</a></h3>
+      通过同一个接口调用 GPT、Claude 和 Gemini 等模型。<br>
+      <sub>按用量计费，无需订阅 AI 会员。</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://shop.linoroute.com/"><img src="assets/linoroute-membership.svg" width="520" alt="LinoRoute · AI 会员代充"></a>
+      <h3><a href="https://shop.linoroute.com/">AI 会员代充</a></h3>
+      开通或续费 ChatGPT、Claude 和 Gemini 会员。<br>
+      <sub>暂不支持在中国大陆购买或使用。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://linoroute.com/"><img src="assets/linoroute-api-zh.svg" width="132" alt="查看接入方式"></a></td>
+    <td align="center"><a href="https://shop.linoroute.com/"><img src="assets/linoroute-plans-zh.svg" width="132" alt="查看会员套餐"></a></td>
+  </tr>
+</table>
+
+<p align="center"><sub>广告 · 两项 LinoRoute 服务均由书架作者运营。使用书架和课堂 PK 无需购买任何服务。</sub></p>
+
 ## 从一张插图开始
 
 | [物理 · 光的折射 ↗](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形的内角和 ↗](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |

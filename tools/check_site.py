@@ -54,6 +54,13 @@ def check_site(browser, mobile):
         assert find('[data-grade="8"]').get_attribute("aria-pressed") == 'true'
         assert not any('/vendor/pdfjs/' in r for r in requests)
         step('initial shelf')
+        for group in ('.service-links', '.service-cards'):
+            links = find(group + ' a')
+            assert links.evaluate_all('items=>items.map(a=>a.href)') == [
+                'https://linoroute.com/', 'https://shop.linoroute.com/']
+            assert links.evaluate_all("""items=>items.every(a=>a.target==='_blank' &&
+                ['sponsored','noopener','noreferrer'].every(t=>a.relList.contains(t)))""")
+        step('LinoRoute links')
 
         for grade in range(1, 10):
             click(f'[data-grade="{grade}"]')
@@ -154,6 +161,7 @@ def check_site(browser, mobile):
         back()
         step('recent reading')
         click('[data-tab="labs"]')
+        assert find('.service-links').is_hidden() and find('.service-panel').is_hidden()
         groups = 0
         for grade in range(1,10):
             click(f'[data-grade="{grade}"]')

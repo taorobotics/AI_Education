@@ -13,7 +13,7 @@
 <meta property="og:image:alt" content="九年义务教育·书架首页，可选择年级、学科与教材版本">
 <link rel="icon" href="assets/mark.svg">
 <link rel="stylesheet" href="assets/fonts/noto-sans-sc/v41/noto-sans-sc.3bcf594a184524ef.css">
-<link rel="stylesheet" href="src/site.css?v=1.1.0">
+<link rel="stylesheet" href="src/site.css?v=1.1.1">
 <link rel="stylesheet" href="src/reader.css">
 </head>
 <body>
@@ -38,6 +38,16 @@
       <p>一至九年级 · 新课标教材与原创互动插图</p>
       <button id="feature" class="primary"><i data-icon="play"></i>体验互动插图<i data-icon="right"></i></button></div>
     </section>
+    <aside class="service-links" aria-label="LinoRoute 作者自营广告">
+      <span class="ad-label">广告</span>
+      <span class="service-owner">LinoRoute <span>· 作者自营</span></span>
+      <a href="https://linoroute.com/" target="_blank" rel="sponsored noopener noreferrer" title="LinoRoute · 按用量计费">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-13-4 16"/></svg>API 中转站<span aria-hidden="true">↗</span>
+      </a>
+      <a href="https://shop.linoroute.com/" target="_blank" rel="sponsored noopener noreferrer" title="LinoRoute · 暂不支持在中国大陆购买或使用" aria-describedby="membership-note">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg>AI 会员代充<span aria-hidden="true">↗</span>
+      </a>
+    </aside>
     <div id="filters">
       <div class="filter"><h2><i data-icon="cap"></i>年级</h2><div id="grades" class="options"></div></div>
       <div class="filter"><h2><i data-icon="book"></i>学科</h2><div id="subjects" class="options"></div></div>
@@ -54,6 +64,29 @@
       <div id="results"></div>
       <div id="extra"></div>
     </section>
+    <aside class="service-panel" aria-labelledby="services-title">
+      <header>
+        <h2 id="services-title">LinoRoute <span>作者自营服务</span></h2>
+        <span class="ad-label">广告</span>
+      </header>
+      <div class="service-cards">
+        <a href="https://linoroute.com/" target="_blank" rel="sponsored noopener noreferrer">
+          <img src="assets/linoroute-gateway.svg" width="440" height="192" alt="LinoRoute API Gateway" loading="lazy">
+          <h3>API 中转站</h3>
+          <p>通过同一个接口调用 GPT、Claude 和 Gemini 等模型。</p>
+          <small>按用量计费，无需订阅 AI 会员。</small>
+          <span>查看接入方式 <span aria-hidden="true">↗</span></span>
+        </a>
+        <a href="https://shop.linoroute.com/" target="_blank" rel="sponsored noopener noreferrer">
+          <img src="assets/linoroute-membership.svg" width="440" height="192" alt="LinoRoute Membership" loading="lazy">
+          <h3>AI 会员代充</h3>
+          <p>开通或续费 ChatGPT、Claude 和 Gemini 会员。</p>
+          <small id="membership-note">暂不支持在中国大陆购买或使用。</small>
+          <span>查看会员套餐 <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+      <p>两项服务均由书架作者运营。使用书架和课堂 PK 无需购买任何服务。</p>
+    </aside>
   </main>
   <footer class="wrap bottom"><span>九年义务教育·书架</span><span>教材封面来自国家中小学智慧教育平台</span><button data-action="about">书目与来源<i data-icon="info"></i></button></footer>
 </div>
