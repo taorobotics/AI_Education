@@ -8,7 +8,9 @@ def read(path):
     return (ROOT/path).read_text(encoding='utf8')
 
 def data(path):
-    return base64.b64encode((ROOT/path).read_bytes()).decode('ascii')
+    # Normalize SVG line endings before embedding so Windows and CI agree.
+    raw=read(path).encode('utf8') if path.endswith('.svg') else (ROOT/path).read_bytes()
+    return base64.b64encode(raw).decode('ascii')
 
 def build():
     scripts=['pk-words','pk-engine','pk-ui','pk-teacher','pk-race']
