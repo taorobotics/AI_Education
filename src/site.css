@@ -146,8 +146,9 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:#82
 .service-cards a{display:flex;flex-direction:column;align-items:flex-start;padding:12px 12px 20px;background:#fff;border:1px solid var(--line);border-radius:22px;transition:transform .24s var(--ease),box-shadow .24s}
 .service-cards img{width:100%;height:auto;display:block}
 .service-cards h3{margin:17px 10px 5px;font-size:19px}
+.service-cards h3 span{display:inline-block;padding-left:10px;margin-left:6px;border-left:1px solid #cdd7e2;font-size:14px;color:#556b86}
 .service-cards p,.service-cards small{margin:0 10px;line-height:1.75}
-.service-cards p{color:#405570;font-size:14px}
+.service-cards p{color:#405570;font-size:14px;text-wrap:pretty}
 .service-cards small{color:var(--muted);font-size:13px;margin-bottom:15px}
 .service-cards a>span{margin:auto 10px 0;color:#245fcf;font-size:14px;font-weight:650}
 .service-cards a:last-child>span{color:#865312}

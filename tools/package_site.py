@@ -6,6 +6,7 @@ base = Path(__file__).resolve().parents[1]
 out = base / "output" / "bookshelf.zip"
 out.parent.mkdir(exist_ok=True)
 include = ["index.html","pk.html","README.md","LICENSE",".gitignore","src/*.js","src/*.css","assets/*.svg",
+           "i18n/README.*.md",".github/readme/**/*.svg","tools/readme-cover.svg",
            "docs/images/*.webp","docs/images/grades/*.webp","docs/living/README.md","docs/words.csv",
            "assets/flight.woff2","tools/pk/*.py","tools/pk/*.cjs",
            "assets/*.webp","assets/fonts/noto-sans-sc/v41/*","vendor/pdfjs/*",
@@ -20,6 +21,7 @@ with ZipFile(out, "w", compression=ZIP_DEFLATED, compresslevel=9) as z:
         z.write(p,p.relative_to(base).as_posix())
 with ZipFile(out) as z:
     assert z.testzip() is None
+    assert {"i18n/README.en.md", "i18n/README.ja.md", "i18n/README.zh-Hant.md", ".github/readme/cover.svg"} <= set(z.namelist())
     assert {"src/grade-previews.js", *(f"docs/images/grades/{i}.webp" for i in range(1,10))} <= set(z.namelist())
     assert {"index.html","pk.html","src/catalog.js","src/covers.js","LICENSE","docs/images/bookshelf.webp","docs/classroom-pk.html","vendor/pdfjs/engine.js","assets/fonts/noto-sans-sc/v41/OFL.txt"} <= set(z.namelist())
 print(f"{out.name}   {len(files)} files   {out.stat().st_size:,} bytes")

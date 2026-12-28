@@ -1,6 +1,60 @@
-# 九年义务教育·书架
+<p align="center">
+  <a href="https://taorobotics.github.io/AI_Education/"><img src=".github/readme/cover.svg" width="1200" alt="九年义务教育·书架 · 一至九年级 · 互动书页与单词 PK"></a>
+</p>
 
-[**在线打开书架**](https://taorobotics.github.io/AI_Education/)　·　[双人单词 PK](https://taorobotics.github.io/AI_Education/pk.html)　·　[下载离线书架](https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip)　·　[所有发布文件](https://github.com/taorobotics/AI_Education/releases/latest)
+<p align="center">
+  <strong>简体中文</strong> &nbsp;·&nbsp; <a href="i18n/README.zh-Hant.md" lang="zh-Hant">繁體中文</a> &nbsp;·&nbsp; <a href="i18n/README.en.md" lang="en">English</a> &nbsp;·&nbsp; <a href="i18n/README.ja.md" lang="ja">日本語</a>
+</p>
+
+<p align="center">
+  <strong>课本书架</strong>　按年级、学科和版本查找 1,435 条书目，打开插图做实验。<br>
+  <strong>单词飞行赛</strong>　导入自己的词库，两队共用一块屏幕，离线也能玩。
+</p>
+
+<p align="center">
+  <a href="https://taorobotics.github.io/AI_Education/"><img src=".github/readme/shelf-zh.svg" width="132" alt="打开书架"></a>
+  &nbsp;
+  <a href="https://taorobotics.github.io/AI_Education/pk.html"><img src=".github/readme/flight-zh.svg" width="132" alt="单词飞行赛"></a>
+</p>
+
+<p align="center">
+  <strong>在线体验地址</strong> &ensp; <a href="https://taorobotics.github.io/AI_Education/"><code>https://taorobotics.github.io/AI_Education/</code></a>
+</p>
+
+<p align="center">
+  <a href="#recommended">作者推荐</a> &emsp; <a href="#books">书架</a> &emsp; <a href="#labs">互动插图</a> &emsp; <a href="#flight">单词&nbsp;PK</a> &emsp; <a href="#catalog">收录范围</a> &emsp; <a href="#setup">部署</a> &emsp; <a href="#license">许可</a>
+</p>
+
+## <a name="recommended" href="#recommended"><img src=".github/readme/headings/zh/recommended.svg" alt="开发者推荐"></a>
+
+<p align="center"><strong>广告 · LinoRoute</strong><br><sub>两项 LinoRoute 服务都由我运营，付费订单会给我带来收入。书架和课堂 PK 均可免费使用。</sub></p>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://linoroute.com/"><img src="assets/linoroute-gateway.svg" width="520" alt="LinoRoute · API 中转站"></a>
+      <h3><a href="https://linoroute.com/">API 中转站</a></h3>
+      <strong>给应用接入 AI</strong><br>
+      做网站、插件或自动化工具时，通过同一个接口调用 GPT、Claude 和 Gemini 等模型。<br>
+      <sub>按用量计费，无需订阅 AI 会员。</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://shop.linoroute.com/"><img src="assets/linoroute-membership.svg" width="520" alt="LinoRoute · AI 会员代充"></a>
+      <h3><a href="https://shop.linoroute.com/">AI 会员代充</a></h3>
+      <strong>用 AI 辅助编程</strong><br>
+      开通或续费 ChatGPT、Claude 或 Gemini 会员，用 AI 写代码、查文档和排查报错。<br>
+      <sub>暂不支持在中国大陆购买或使用。</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://linoroute.com/"><img src=".github/readme/api-zh.svg" width="132" alt="查看接入方式"></a></td>
+    <td align="center"><a href="https://shop.linoroute.com/"><img src=".github/readme/plans-zh.svg" width="132" alt="查看会员套餐"></a></td>
+  </tr>
+</table>
+
+## <a name="books" href="#books"><img src=".github/readme/headings/zh/books.svg" alt="课本书架"></a>
+
+<p align="center"><a href="https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip">下载离线书架</a> &ensp;·&ensp; <a href="https://github.com/taorobotics/AI_Education/releases/latest">全部发布文件</a></p>
 
 一到九年级的互动教材书架。选一本书，翻到感兴趣的知识点，动手改变插图里的条件。英语课上，两队还可以共用一块屏幕，来一局老师自己出题的单词飞行赛。
 
@@ -8,37 +62,12 @@
 
 可以直接对比[一年级](https://taorobotics.github.io/AI_Education/#books?g=1)与[八年级](https://taorobotics.github.io/AI_Education/#books?g=8)的语文上册。不同学制、出版社和上下册分别匹配，选具体学科可以并排看各版封面。
 
-## LinoRoute · 作者自营服务
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://linoroute.com/"><img src="assets/linoroute-gateway.svg" width="520" alt="LinoRoute · API 中转站"></a>
-      <h3><a href="https://linoroute.com/">API 中转站</a></h3>
-      通过同一个接口调用 GPT、Claude 和 Gemini 等模型。<br>
-      <sub>按用量计费，无需订阅 AI 会员。</sub>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://shop.linoroute.com/"><img src="assets/linoroute-membership.svg" width="520" alt="LinoRoute · AI 会员代充"></a>
-      <h3><a href="https://shop.linoroute.com/">AI 会员代充</a></h3>
-      开通或续费 ChatGPT、Claude 和 Gemini 会员。<br>
-      <sub>暂不支持在中国大陆购买或使用。</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://linoroute.com/"><img src="assets/linoroute-api-zh.svg" width="132" alt="查看接入方式"></a></td>
-    <td align="center"><a href="https://shop.linoroute.com/"><img src="assets/linoroute-plans-zh.svg" width="132" alt="查看会员套餐"></a></td>
-  </tr>
-</table>
-
-<p align="center"><sub>广告 · 两项 LinoRoute 服务均由书架作者运营。使用书架和课堂 PK 无需购买任何服务。</sub></p>
-
-## 从一张插图开始
+## <a name="labs" href="#labs"><img src=".github/readme/headings/zh/labs.svg" alt="互动插图"></a>
 
 | [物理 · 光的折射 ↗](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形的内角和 ↗](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
-| [![光从空气进入水中，调节光源并留影对照](docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![拖动三角形顶点，观察三个角拼成平角](docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
-| 把手电筒转到 45°，选水，点「留影」。换成玻璃，看看哪条光线更靠近法线。 | 先拖出一个钝角三角形，再点「拼一拼」。让三个角拼成平角后，继续拖动顶点。 |
+| [![光从空气进入水中，调节光源并对比折射角](docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![拖动三角形顶点，观察三个角拼成平角](docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| 把入射角调到 45°，选「水」，记下折射角。保持入射角不变，换成「玻璃」，看看光线是否更靠近法线。 | 先拖出一个钝角三角形，再点「拼一拼」。让三个角拼成平角后，继续拖动顶点。 |
 
 按 `/` 搜索「一年级语文上册」，还可以看看「山、水、日」的字形变化。用方向键、轻扫或页码框翻页。复制书页链接，学生打开时就能到达同一册的同一页。自选的本地文件不会随链接分享。
 
@@ -49,7 +78,7 @@
 
 </details>
 
-## 课堂 PK · 单词飞行赛
+## <a name="flight" href="#flight"><img src=".github/readme/headings/zh/flight.svg" alt="课堂单词对战"></a>
 
 [开始对战](https://taorobotics.github.io/AI_Education/pk.html)　·　[下载单文件课件](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html)　·　[下载 CSV 范例](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv)　·　[查看演示视频](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
 
@@ -70,7 +99,7 @@
 
 四个键按从左到右、从上到下对应选项，触摸屏可同时点选。自建词库、收藏和进度保存在当前浏览器。换设备、移动本地文件或清理站点数据可能导致记录不可用，重要词库请导出 CSV 备份。
 
-## 书架里有什么
+## <a name="catalog" href="#catalog"><img src=".github/readme/headings/zh/catalog.svg" alt="教材收录范围"></a>
 
 当前快照覆盖 **9 个年级、22 个分类**。每条书目对应具体学制、版本和册次。默认显示八年级、按 2022 年版课标修订的教材。同一学科可在封面下切换版本。**课标年份与教材出版年份分开记录**，各地选用版本请以学校为准。
 
@@ -86,7 +115,7 @@
 - **PDF 阅读**支持选择本机文件，也可以在有整本来源时主动请求外部文件。在线模式会核对字节数和 SHA-256。预览与整本来源有重叠，实际可用性取决于外部服务。仓库与离线包均不含第三方教材原件、预览图或用户文件。
 - **覆盖范围**仍有缺口，例如六三制语文四至六年级下册、九年级下册的修订标记尚待核实。详见[数据来源、去重规则及生成命令](tools/catalog/README.md)。
 
-## 本地使用与部署
+## <a name="setup" href="#setup"><img src=".github/readme/headings/zh/setup.svg" alt="运行与部署"></a>
 
 解压 [bookshelf.zip](https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip)，双击 `index.html`。书架、互动、自测、本地 PDF 和单词赛都可以离线使用。只需要课堂练习时可单独打开 `pk.html`。网站使用原生 HTML、CSS、JavaScript 和 SVG，无需注册或运行应用后端。
 
@@ -128,7 +157,7 @@ python tools/package_site.py
 
 </details>
 
-## 素材与许可
+## <a name="license" href="#license"><img src=".github/readme/headings/zh/license.svg" alt="素材与许可"></a>
 
 [六张界面截图](docs/images) · [站标](assets/mark.svg) · [书架插画](assets/sky.webp) · [示意封面图集](assets/covers.webp) · [单词赛天空](assets/flight.webp) · [词库模板](docs/words.csv)
 

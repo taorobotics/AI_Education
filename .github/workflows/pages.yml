@@ -23,6 +23,7 @@ jobs:
       - name: Verify the catalog, quiz engine and offline lesson
         run: |
           python3 tools/catalog/build.py --check
+          python3 tools/check_readmes.py
           node - <<'JS'
           const assert = require('node:assert/strict')
           const fs = require('node:fs')
