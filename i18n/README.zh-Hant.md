@@ -64,7 +64,7 @@
 
 ## <a name="labs" href="#labs"><img src="../.github/readme/headings/zh-Hant/labs.svg" alt="互動插圖"></a>
 
-| [物理 · 光的折射 ↗](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [數學 · 三角形的內角和 ↗](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [物理 · 光的折射 →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [數學 · 三角形的內角和 →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
 | [![光從空氣斜射入水中，折射光線向法線偏折](../docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![拖曳三角形的頂點，觀察三個內角如何拼成平角](../docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | 拖曳光源，把入射角調到 45°。先選「水」，記下折射角。保持入射角不變，再選「玻璃」，比較兩次的折射角。哪一道折射光更靠近法線？ | 先拖曳頂點 A，畫出一個鈍角三角形，再按「拼一拼」。三個內角拼成平角後，繼續移動頂點，看看結果會不會改變。 |

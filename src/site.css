@@ -136,14 +136,14 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:#82
 .service-links a:last-child{color:#895513}
 .service-links svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .service-links a span,.service-cards a span span{display:inline-block;transition:transform .2s}
-.service-links a:hover span,.service-cards a:hover span span{transform:translate(2px,-2px)}
+.service-links a:hover span,.service-cards a:hover span span{transform:translateX(3px)}
 .service-links a:hover{text-decoration:underline;text-underline-offset:4px}
 .service-panel{max-width:950px;margin:52px auto 35px}
 .service-panel header{justify-content:center;gap:12px;margin-bottom:18px}
 .service-panel h2{font-size:20px;letter-spacing:-.02em}
 .service-panel h2 span{font-size:16px;font-weight:550;letter-spacing:.03em;margin-left:6px}
 .service-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.service-cards a{display:flex;flex-direction:column;align-items:flex-start;padding:12px 12px 20px;background:#fff;border:1px solid var(--line);border-radius:22px;transition:transform .24s var(--ease),box-shadow .24s}
+.service-cards a{display:flex;flex-direction:column;align-items:flex-start;padding:12px 12px 20px;background:#fff;border:1px solid var(--line);border-radius:22px;transition:box-shadow .24s}
 .service-cards img{width:100%;height:auto;display:block}
 .service-cards h3{margin:17px 10px 5px;font-size:19px}
 .service-cards h3 span{display:inline-block;padding-left:10px;margin-left:6px;border-left:1px solid #cdd7e2;font-size:14px;color:#556b86}
@@ -153,7 +153,7 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:#82
 .service-cards a>span{margin:auto 10px 0;color:#245fcf;font-size:14px;font-weight:650}
 .service-cards a:last-child>span{color:#865312}
 .service-panel>p{font-size:13px;color:var(--muted);text-align:center;margin-top:16px;text-wrap:balance}
-@media(hover:hover){.service-cards a:hover{transform:translateY(-3px);box-shadow:0 8px 26px #283d5b12}}
+@media(hover:hover){.service-cards a:hover{box-shadow:0 8px 26px #283d5b12}}
 @media(max-width:720px){
  .service-links{justify-content:center;gap:12px;font-size:12px;padding:0}
  .service-owner{margin-left:-7px}

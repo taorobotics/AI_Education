@@ -18,7 +18,7 @@ const PK=(()=>{
    trash:'M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7',
    paste:'M8 6H5v15h14V6h-3M8 3h8v5H8zm1 10h6m-6 4h4',
    check:'M17 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8 12l3 3 5-6',
-   jet:'M2 10 22 2l-8 20-4-8-8-4Zm8 4L22 2',
+   jet:'M3 3 22 12 3 21 6 12ZM6 12H22',
    help:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM9 9a3 3 0 1 1 3 3v1m0 3v.5',
    pause:'M8 5v14m8-14v14',play:'m6 4 14 8-14 8Z',
    skip:'M5 5l10 7-10 7ZM19 5v14',reset:'M4 5v6h6M4 11a8 8 0 1 1 2 7',

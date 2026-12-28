@@ -66,7 +66,7 @@ Try comparing the first volume (上册) of the Chinese language textbook (语文
 
 ## <a name="labs" href="#labs"><img src="../.github/readme/headings/en/labs.svg" alt="Interactive diagrams"></a>
 
-| [Physics · Refraction of light ↗](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [Math · The sum of a triangle's interior angles ↗](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [Physics · Refraction of light →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [Math · The sum of a triangle's interior angles →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
 | [![A beam of light bends as it passes from air into water](../docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![The three interior angles of a triangle fit together to form a straight angle](../docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | Set the flashlight to 45°. Select 水 (water) and note the angle of refraction. Switch to 玻璃 (glass). Which ray is closer to the dashed vertical line, called the normal? | Drag vertex A until the triangle has an obtuse angle. Click 拼一拼 to bring all three angles together. Once they form a straight angle, drag A again. What changes? |

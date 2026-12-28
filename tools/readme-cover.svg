@@ -48,8 +48,8 @@
    <path d="M28 13 75-5M70-56 75-5" stroke="#60aa80" stroke-width="2" stroke-dasharray="4 4"/>
    <g fill="#059f69" stroke="#ddffdc" stroke-width="2"><circle cx="28" cy="13" r="6"/><circle cx="70" cy="-56" r="6"/><circle cx="117" cy="-6" r="6"/></g>
   </g>
-  <path d="M830 61C889-19 932 90 901 76C870 62 968 28 1020 53" stroke="#dcfbe2" stroke-opacity=".84" stroke-width="2.4" stroke-dasharray="6 8" stroke-linecap="round"/>
-  <g transform="translate(1018 44) rotate(-8)" stroke-linejoin="round">
+  <path d="M830 61C889-19 932 90 901 76C870 62 955 13 994 24C1032 31 1049 55 1070 55" stroke="#dcfbe2" stroke-opacity=".84" stroke-width="2.4" stroke-dasharray="6 8" stroke-linecap="round"/>
+  <g transform="translate(1080 24) rotate(25)" stroke-linejoin="round">
    <path d="M0 1 95-11 22 24Z" fill="url(#plane)" stroke="#d5ffd6" stroke-width="1.5"/>
    <path d="M22 23 95-11 36 33 20 48Z" fill="#038658"/>
    <path d="M20 48 32 23 95-11Z" fill="#42cd86"/>

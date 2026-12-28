@@ -64,7 +64,7 @@
 
 ## <a name="labs" href="#labs"><img src=".github/readme/headings/zh/labs.svg" alt="互动插图"></a>
 
-| [物理 · 光的折射 ↗](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形的内角和 ↗](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [物理 · 光的折射 →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形的内角和 →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
 | [![光从空气进入水中，调节光源并对比折射角](docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![拖动三角形顶点，观察三个角拼成平角](docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | 把入射角调到 45°，选「水」，记下折射角。保持入射角不变，换成「玻璃」，看看光线是否更靠近法线。 | 先拖出一个钝角三角形，再点「拼一拼」。让三个角拼成平角后，继续拖动顶点。 |

@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
 const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const marks={
- jet:'M2 10 22 2l-8 20-4-8-8-4Zm8 4L22 2',
+ jet:'M3 3 22 12 3 21 6 12ZM6 12H22',
  library:'M3 4v16M7 4v16M11 6v14M15 4l5 15',
  orbit:'M19 12a7 7 0 1 1-7-7m6 1c-3-2-19 9-16 12S21 11 22 7q.6-2-2-2M19 5a2 2 0 1 0-4 0 2 2 0 0 0 4 0',
  mark:'M6 3h12q1 0 1 1v17l-7-4-7 4V4q0-1 1-1Z',
@@ -19,7 +19,7 @@ const marks={
  close:'m6 6 12 12M6 18 18 6',check:'m4 13 5 5 11-12',back:'m10 5-7 7 7 7m-7-7h18',
  zoom:'M3 9V4h6m6 0h6v5m0 6v5h-6m-6 0H3v-5',
  link:'m10 14 4-4m-2-3 3-3a4 4 0 1 1 6 6l-4 4m-5 3-3 3a4 4 0 1 1-6-6l4-4',
- out:'M13 4h7v7m0-7L10 14M9 5H4v15h15v-5', plus:'M4 12h16m-8-8v16',minus:'M4 12h16',
+ out:'M4 12H20M14 6L20 12 14 18', plus:'M4 12h16m-8-8v16',minus:'M4 12h16',
  upload:'M4 15v5h16v-5M12 16V3M6 9l6-6 6 6',pause:'M8 5v14m8-14v14'
 };
 const icon=name=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${marks[name]}" ${name==='play'?'fill="currentColor"':''}/></svg>`;
@@ -262,7 +262,7 @@ function titlesFor(book){
  return titles;
 }
 const sourceLabel=b=>b.urlKind==='official'?'国家中小学智慧教育平台':b.urlKind==='reference'?'第三方书目信息':'源目录';
-const ext=(url,s)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(s)} ↗</a>`;
+const ext=(url,s)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(s)} →</a>`;
 function details(b){
  const revision=b.revised?b.status:'未核实修订状态';
  modal('书目信息',`<div class="note"><p><strong>${esc(b.title)}</strong><br>${esc(version(b))}</p><p>${esc(revision)}<br>${esc(b.note)}</p><p>${ext(b.url,sourceLabel(b))}　${ext(b.source,'目录来源')}</p><p class="subtle">封面按国家平台的教材条目匹配，离线或缺图时会标注「示意封面」。互动图为本站原创。同年级、学科及册次的不同版本共用拓展内容。部分平台内容需登录。</p></div>`+($('#reader').hidden?row(b,'打开课本'):''));

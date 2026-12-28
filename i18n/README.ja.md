@@ -66,7 +66,7 @@
 
 ## <a name="labs" href="#labs"><img src="../.github/readme/headings/ja/labs.svg" alt="体験できる図解"></a>
 
-| [物理 · 光の屈折 ↗](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形の内角の和 ↗](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [物理 · 光の屈折 →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形の内角の和 →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
 | [![空気中から水中に進む光。光源を動かして屈折の様子を観察できます](../docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![三角形の頂点を動かし、3 つの角を 1 か所に集めて平角になることを確かめます](../docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | 「水」を選び、懐中電灯を動かして入射角を 45° に合わせます。「发射光束」で光の道筋を確かめ、角度を変えずに「玻璃」（ガラス）に切り替えます。水とガラスでは、どちらの屈折光が法線に近いでしょうか。 | 頂点をドラッグして鈍角三角形を作り、「拼一拼」を押します。3 つの角が集まって平角（180°）になったら、もう一度頂点を動かしてみましょう。 |
