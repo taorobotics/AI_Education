@@ -121,7 +121,8 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:var
 .pill{display:inline-flex;font-size:12px;background:var(--sky-tint);color:var(--blue-deep);border-radius:6px;padding:4px 7px;gap:6px}
 #extra{display:flex;justify-content:center;margin:36px auto}
 .bottom{color:var(--muted);gap:15px;text-align:center;font-size:13px;border-top:1px solid var(--line);padding:24px 0 36px}
-.bottom button{gap:6px;margin-left:auto}
+.bottom button{gap:6px;min-height:36px}
+.bottom button:first-of-type{margin-left:auto;color:var(--blue-deep)}
 .bottom .ic{width:16px}
 /* Sponsor links are separate from the reading and classroom controls. */
 #banner[hidden] ~ :is(.service-links,.service-panel){display:none}
@@ -182,6 +183,10 @@ html:has(dialog[open]){overflow:hidden}
 .note{line-height:1.9;color:#425772}
 .note a,.inlink{color:var(--blue-deep);text-decoration:underline;text-underline-offset:4px}
 .note p+p{margin-top:13px}
+.skill-install textarea{display:block;resize:none;field-sizing:content;width:100%;padding:12px;margin:14px 0 10px;border-radius:10px;border:1px solid #ccdef0;background:var(--paper);color:var(--ink);font:14px/1.55 var(--sans);overflow-wrap:anywhere}
+.skill-install>div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:20px;font-size:14px}
+.skill-install .primary{min-height:38px;font-size:14px;padding:0 14px}
+.skill-install blockquote{margin:6px 0 0;padding-left:12px;border-left:3px solid var(--sky-blue);color:var(--ink)}
 .empty{grid-column:1/-1;text-align:center;padding:52px 0 90px}
 .empty .ic{width:46px;height:46px;margin:0 auto 15px;color:var(--blue)}
 .empty p{margin:12px 0 25px;color:var(--muted)}
@@ -261,6 +266,9 @@ html:has(dialog[open]){overflow:hidden}
 @media(prefers-reduced-motion:reduce){*,*::after,*::before{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
 @media(max-width:365px){
+ .bottom{flex-wrap:wrap;justify-content:center;column-gap:20px}
+ .bottom>span:first-child{width:100%}
+ .bottom button:first-of-type{margin-left:0}
  #subjects button{padding-inline:3px}
  .popgrid button{font-size:13px}
  .intro .primary{font-size:11px;min-height:30px}

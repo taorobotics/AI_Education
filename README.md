@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="#recommended">赞助商</a> &emsp; <a href="#books">书架</a> &emsp; <a href="#labs">互动插图</a> &emsp; <a href="#flight">单词&nbsp;PK</a> &emsp; <a href="#catalog">收录范围</a> &emsp; <a href="#setup">部署</a> &emsp; <a href="#license">许可</a>
+  <a href="#recommended">赞助商</a> &emsp; <a href="#books">书架</a> &emsp; <a href="#skill">课程查询&nbsp;Skill</a> &emsp; <a href="#labs">互动插图</a> &emsp; <a href="#flight">单词&nbsp;PK</a> &emsp; <a href="#catalog">收录范围</a> &emsp; <a href="#setup">部署</a> &emsp; <a href="#license">许可</a>
 </p>
 
 ## <a name="recommended" href="#recommended"><img src=".github/readme/headings/zh/recommended.svg" alt="赞助商 · LinoRoute"></a>
@@ -59,6 +59,25 @@
 [![书架首页，按年级、学科、版本和册次筛选教材](docs/images/bookshelf.webp)](https://taorobotics.github.io/AI_Education/)
 
 可以直接对比[一年级](https://taorobotics.github.io/AI_Education/#books?g=1)与[八年级](https://taorobotics.github.io/AI_Education/#books?g=8)的语文上册。不同学制、出版社和上下册分别匹配，选具体学科可以并排看各版封面。
+
+<a name="skill"></a>
+
+### 用 Codex 查询课程
+
+查询脚本只用 Python 3.10+ 标准库，可离线查书目、原创互动内容和英语 PK 示范词库。它不搜索教材全文，只有部分知识点核对过 PDF 文件页码。
+
+复制这段安装提示词，发送给 Codex。
+
+```text
+请用 $skill-installer 从以下地址安装 textbook-shelf。如果已有同名 Skill，请先告诉我，不要覆盖。
+https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
+```
+
+安装好后，在下一条消息里试试这条查询。如果 Codex 没有识别这个 Skill，可以重启 Codex 再试。
+
+```text
+$textbook-shelf 请查人教版八年级物理上册的「光的折射」，给我互动插图链接和已核对的 PDF 文件页码。
+```
 
 ## <a name="labs" href="#labs"><img src=".github/readme/headings/zh/labs.svg" alt="互动插图"></a>
 

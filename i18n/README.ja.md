@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="#recommended">スポンサー</a> &emsp; <a href="#books">本棚</a> &emsp; <a href="#labs">図解</a> &emsp; <a href="#flight">単語対戦</a> &emsp; <a href="#catalog">収録範囲</a> &emsp; <a href="#setup">公開手順</a> &emsp; <a href="#license">ライセンス</a>
+  <a href="#recommended">スポンサー</a> &emsp; <a href="#books">本棚</a> &emsp; <a href="#skill">教材検索&nbsp;Skill</a> &emsp; <a href="#labs">図解</a> &emsp; <a href="#flight">単語対戦</a> &emsp; <a href="#catalog">収録範囲</a> &emsp; <a href="#setup">公開手順</a> &emsp; <a href="#license">ライセンス</a>
 </p>
 
 ## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/ja/recommended.svg" alt="スポンサー · LinoRoute"></a>
@@ -61,6 +61,27 @@
 [![本棚のトップ画面。学年、教科、版、巻で教科書を絞り込めます](../docs/images/bookshelf.webp)](https://taorobotics.github.io/AI_Education/)
 
 まずは [1 年生](https://taorobotics.github.io/AI_Education/#books?g=1)と [8 年生](https://taorobotics.github.io/AI_Education/#books?g=8)の「语文」（中国の国語科）の上巻を見比べてみてください。学制や出版社、上下巻の違いに合わせて表紙が切り替わります。教科を 1 つ選ぶと、各版の表紙を並べて比較できます。
+
+<a name="skill"></a>
+
+### Codex で教材を探す
+
+検索には Python 3.10+ の標準ライブラリだけを使います。目録、オリジナルの図解、英語の単語対戦用のサンプルリストをオフラインで検索できます。教科書の本文は検索対象外です。PDF のページ番号を確認済みのテーマは一部に限られます。
+
+次のプロンプトをコピーして Codex に送り、Skill をインストールします。
+
+```text
+$skill-installer を使って、次の URL から textbook-shelf をインストールしてください。
+同名の Skill がすでにある場合は、上書きせずに知らせてください。
+https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
+```
+
+インストール後、次のメッセージでこの質問を試してみてください。Skill が見つからない場合は、Codex を再起動してもう一度お試しください。
+
+```text
+$textbook-shelf 人教版の 8 年生用物理教科書（上巻）で「光の屈折」（光的折射）を探してください。
+図解へのリンクと、確認済みの PDF ファイル上のページ番号を教えてください。
+```
 
 ## <a name="labs" href="#labs"><img src="../.github/readme/headings/ja/labs.svg" alt="体験できる図解"></a>
 

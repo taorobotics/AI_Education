@@ -20,9 +20,11 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - name: Verify the catalog, quiz engine and offline lesson
+      - name: Verify the catalog, skill index, quiz engine and offline lesson
         run: |
           python3 tools/catalog/build.py --check
+          node tools/build_skill.cjs --check
+          python3 tools/check_skill.py
           python3 tools/check_readmes.py
           node - <<'JS'
           const assert = require('node:assert/strict')
@@ -47,7 +49,7 @@ jobs:
           cp index.html pk.html LICENSE _site/
           cp -R assets _site/
           cp -R vendor/pdfjs _site/vendor/
-          cp src/{site,reader}.css src/{catalog,covers,grade-previews,previews,spots,extra-covers,stem,arts,pdf,search,site,reader,classroom}.js _site/src/
+          cp src/{site,reader}.css src/{catalog,covers,grade-previews,previews,spots,extra-covers,stem,arts,lessons,pdf,search,site,reader,classroom}.js _site/src/
           cp docs/living/{triangle,light}.js _site/docs/living/
           cp docs/images/bookshelf.webp _site/docs/images/
           cp -R docs/images/grades _site/docs/images/

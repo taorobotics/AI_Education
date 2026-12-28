@@ -62,6 +62,24 @@ def check_site(browser, mobile):
                 ['sponsored','noopener','noreferrer'].every(t=>a.relList.contains(t)))""")
         step('LinoRoute links')
 
+        click('[data-action="skill"]')
+        field = find('#sheet textarea')
+        prompt = field.input_value()
+        assert prompt in (Path(__file__).resolve().parents[1] / 'README.md').read_text(encoding='utf8')
+        # Test both clipboard paths without writing to the user's clipboard.
+        page.evaluate("""() => Object.defineProperty(navigator,'clipboard',{configurable:true,
+            value:{writeText:async text=>{window.copied=text}}})""")
+        click('#copy-skill')
+        assert page.evaluate('window.copied') == prompt
+        page.evaluate('delete navigator.clipboard')
+        page.evaluate("Object.defineProperty(navigator,'clipboard',{configurable:true,value:undefined})")
+        click('#copy-skill')
+        assert field.evaluate('el=>el.selectionStart===0 && el.selectionEnd===el.value.length')
+        page.evaluate('delete navigator.clipboard')
+        step('copy skill installation prompt')
+        click('#sheet [data-action=dismiss]')
+        page.evaluate('window.scrollTo(0,0)')
+
         for selector, key in [('#grades [data-grade="7"]', 'Enter'),
                               ('#subjects [data-subject="数学"]', 'Space')]:
             find(selector).press(key)

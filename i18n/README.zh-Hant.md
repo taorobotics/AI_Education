@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="#recommended">贊助商</a> &emsp; <a href="#books">書架</a> &emsp; <a href="#labs">互動插圖</a> &emsp; <a href="#flight">單字對戰</a> &emsp; <a href="#catalog">收錄範圍</a> &emsp; <a href="#setup">部署</a> &emsp; <a href="#license">授權</a>
+  <a href="#recommended">贊助商</a> &emsp; <a href="#books">書架</a> &emsp; <a href="#skill">課程查詢&nbsp;Skill</a> &emsp; <a href="#labs">互動插圖</a> &emsp; <a href="#flight">單字對戰</a> &emsp; <a href="#catalog">收錄範圍</a> &emsp; <a href="#setup">部署</a> &emsp; <a href="#license">授權</a>
 </p>
 
 ## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/zh-Hant/recommended.svg" alt="贊助商 · LinoRoute"></a>
@@ -59,6 +59,25 @@
 [![書架首頁，可依年級、科目、版本和冊次篩選教材](../docs/images/bookshelf.webp)](https://taorobotics.github.io/AI_Education/)
 
 試著比較[一年級](https://taorobotics.github.io/AI_Education/#books?g=1)和[八年級](https://taorobotics.github.io/AI_Education/#books?g=8)的語文上冊。書架會依學制、出版社及冊次顯示對應的封面。選定科目後，就能並排比較各個版本。
+
+<a name="skill"></a>
+
+### 用 Codex 查詢課程
+
+查詢程式只需 Python 3.10+ 的標準函式庫，就能離線查詢書目、原創互動內容和英語單字對戰的範例詞庫。查詢範圍不含教材全文，只有部分主題已核對 PDF 檔案頁碼。
+
+複製以下安裝提示詞，傳給 Codex。
+
+```text
+請用 $skill-installer 從以下網址安裝 textbook-shelf。如果已有同名的 Skill，請先告訴我，不要覆寫。
+https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
+```
+
+安裝完成後，在下一則訊息試試這個問題。如果 Codex 找不到這個 Skill，可以重新啟動 Codex 再試。
+
+```text
+$textbook-shelf 請查人教版八年級物理上冊的「光的折射」，提供互動插圖連結和已核對的 PDF 檔案頁碼。
+```
 
 ## <a name="labs" href="#labs"><img src="../.github/readme/headings/zh-Hant/labs.svg" alt="互動插圖"></a>
 

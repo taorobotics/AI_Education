@@ -249,22 +249,34 @@ function draw(){
  });
  $('#extra').innerHTML=groups.length>limit?`<button class="plain" data-action="more">显示更多 ${icon('down')}</button>`:'';
 }
-const hasClassic=b=>b.grade===8&&b.term!=='下册'&&['数学','物理'].includes(b.subject);
-const lessonFor=b=>window.STEM(b)||window.ARTS(b);
-function titlesFor(book){
- const titles=[lessonFor(book).title];
- if(hasClassic(book))titles.unshift(book.subject==='物理'?'光的折射':'三角形的内角和');
- if(book.term==='全一册'){
-   const extra=lessonFor({...book,term:'下册'}).title;
-   if(!titles.includes(extra))titles.push(extra);
- }
- return titles;
-}
+const {hasClassic,lessonFor,orderedLessons}=window.BookLessons;
+const titlesFor=book=>orderedLessons(book).map(entry=>entry.title);
 const sourceLabel=b=>b.urlKind==='official'?'国家中小学智慧教育平台':b.urlKind==='reference'?'第三方书目信息':'源目录';
 const ext=(url,s)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(s)} →</a>`;
 function details(b){
  const revision=b.revised?b.status:'未核实修订状态';
  modal('书目信息',`<div class="note"><p><strong>${esc(b.title)}</strong><br>${esc(version(b))}</p><p>${esc(revision)}<br>${esc(b.note)}</p><p>${ext(b.url,sourceLabel(b))}　${ext(b.source,'目录来源')}</p><p class="subtle">封面按国家平台的教材条目匹配，离线或缺图时会标注「示意封面」。互动图为本站原创。同年级、学科及册次的不同版本共用拓展内容。部分平台内容需登录。</p></div>`+($('#reader').hidden?row(b,'打开课本'):''));
+}
+function showSkill(){
+ const url='https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf';
+ const prompt='请用 $skill-installer 从以下地址安装 textbook-shelf。如果已有同名 Skill，请先告诉我，不要覆盖。\n'+url;
+ modal('课程查询 Skill',`<div class="note skill-install">
+   <p>把提示词发给 Codex，安装后就能离线查书目、互动课和英语示范词库。需要 Python 3.10+。</p>
+   <textarea readonly rows="7" aria-label="安装提示词" spellcheck="false">${esc(prompt)}</textarea>
+   <div><button class="primary" id="copy-skill" aria-live="polite">复制安装提示词</button><a href="${url}" target="_blank" rel="noopener noreferrer">查看源码 →</a></div>
+   <p>安装后，在下一条消息里试试</p>
+   <blockquote>请用 $textbook-shelf 查人教版八年级物理上册的光的折射，给我互动课链接和已核对的 PDF 文件页。</blockquote>
+ </div>`);
+ const copy=$('#copy-skill'), field=sheet.querySelector('textarea');
+ copy.onclick=async()=>{
+   try{
+     await navigator.clipboard.writeText(prompt);
+     copy.textContent='已复制，粘贴到 Codex';
+   }catch{
+     field.focus();field.select();
+     copy.textContent='请手动复制选中的文字';
+   }
+ };
 }
 function about(){
  modal('书目与来源',`<div class="note"><p>书架按年级、学科和册次组织，共收录 ${B.length.toLocaleString()} 条书目。其中 ${B.filter(b=>b.revised).length.toLocaleString()} 条标为依据 2022 年版课标修订。课标年份与出版年份分开记录。</p><p>书目来自 ${ext('https://basic.smartedu.cn/tchMaterial','国家中小学智慧教育平台')} 和 ${ext('https://github.com/NBrangerF/China-Textbook-New','China-Textbook-New')}。收录范围受公开数据限制，选用版本请以学校为准。</p><p>封面按每册的资源编号匹配。各年级首排附有小图，其余封面、教材预览和在线 PDF 由浏览器按需向外部书源请求。缺图、离线或加载失败时显示「示意封面」。原书权利归各权利人所有。也可以选择本地 PDF 阅读。收藏、阅读记录和自建词库保存在本机浏览器。</p><p>${ext('https://github.com/taorobotics/AI_Education','GitHub 源码与使用说明')}　${ext('https://github.com/taorobotics/AI_Education/issues','反馈问题')}</p></div>`);
@@ -297,6 +309,7 @@ document.addEventListener('click',e=>{
  if(d.action==='reset')sync(initial);
  if(d.action==='subjects')modal('选择学科','<div class="popgrid">'+subjectList().map(s=>filterBtn(s,state.subject===s,'subject',s)).join('')+'</div>');
  if(d.action==='about')about();
+ if(d.action==='skill')showSkill();
  if(d.action==='dismiss')sheet.close();
  if(d.action==='more'){limit+=24;draw()}
  if(d.action==='recent'){

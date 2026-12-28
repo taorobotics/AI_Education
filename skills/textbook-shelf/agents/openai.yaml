@@ -1,0 +1,4 @@
+interface:
+  display_name: "九年义务教育·书架"
+  short_description: "按年级、学科和知识点查找教材、互动课程、自测题与英语示范词库"
+  default_prompt: "请用 $textbook-shelf 查一下人教版八年级物理上册的光的折射，给我互动课和已核对的 PDF 文件页。"

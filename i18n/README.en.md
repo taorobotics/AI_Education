@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="#recommended">Sponsor</a> &emsp; <a href="#books">Shelf</a> &emsp; <a href="#labs">Diagrams</a> &emsp; <a href="#flight">Word&nbsp;Flight</a> &emsp; <a href="#catalog">Catalog</a> &emsp; <a href="#setup">Setup</a> &emsp; <a href="#license">Licenses</a>
+  <a href="#recommended">Sponsor</a> &emsp; <a href="#books">Shelf</a> &emsp; <a href="#skill">Course search&nbsp;skill</a> &emsp; <a href="#labs">Diagrams</a> &emsp; <a href="#flight">Word&nbsp;Flight</a> &emsp; <a href="#catalog">Catalog</a> &emsp; <a href="#setup">Setup</a> &emsp; <a href="#license">Licenses</a>
 </p>
 
 ## <a name="recommended" href="#recommended"><img src="../.github/readme/headings/en/recommended.svg" alt="Sponsor · LinoRoute"></a>
@@ -61,6 +61,27 @@ The site is in Simplified Chinese. This guide includes the Chinese labels you'll
 [![Textbook Shelf with filters for grade, subject, edition and volume](../docs/images/bookshelf.webp)](https://taorobotics.github.io/AI_Education/)
 
 Try comparing the first volume (上册) of the Chinese language textbook (语文) for [Grade 1](https://taorobotics.github.io/AI_Education/#books?g=1) and [Grade 8](https://taorobotics.github.io/AI_Education/#books?g=8). Select a subject to see the covers of different editions side by side. The catalog distinguishes school systems, publishers and volumes.
+
+<a name="skill"></a>
+
+### Find lessons with Codex
+
+The search script uses only the Python 3.10+ standard library. It searches the catalog, original interactive lessons and Word Flight sample lists offline. It doesn't search the full text of textbooks. Only some topics have verified PDF page numbers.
+
+Copy this installation prompt into Codex.
+
+```text
+Use $skill-installer to install textbook-shelf from the URL below.
+If a skill with that name already exists, let me know and leave it untouched.
+https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
+```
+
+After installation, try this in your next message. If Codex can't find the skill, restart Codex and try again.
+
+```text
+$textbook-shelf Find “Refraction of light” (光的折射) in Grade 8 Physics, Volume 1 (人教版).
+Give me the link to the interactive diagram and the verified page number in the PDF.
+```
 
 ## <a name="labs" href="#labs"><img src="../.github/readme/headings/en/labs.svg" alt="Interactive diagrams"></a>
 
