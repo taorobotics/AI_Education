@@ -1,11 +1,19 @@
 # README 二维码
 
-简体中文、繁體中文、English 和日本語共用这四张图。当前均为占位插图，无法扫码。
+四份 README 共用这五张图。当前均为占位插图，无法扫码。
+
+## 第一行 · 联系与关注
 
 | 文件 | 用途 |
 | --- | --- |
-| [wechat.png](wechat.png) | 加个人微信 |
 | [wechat-official.png](wechat-official.png) | 关注微信公众号 |
+| [wechat.png](wechat.png) | 添加主微信 |
+| [wechat-backup.png](wechat-backup.png) | 添加备用微信 |
+
+## 第二行 · 打赏支持
+
+| 文件 | 用途 |
+| --- | --- |
 | [wechat-pay.png](wechat-pay.png) | 微信打赏 |
 | [alipay.png](alipay.png) | 支付宝打赏 |
 

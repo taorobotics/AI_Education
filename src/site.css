@@ -46,8 +46,6 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:var
 .primary:hover{background:var(--blue-deep);box-shadow:0 6px 15px #0a62c331;transform:translateY(-2px)}
 .intro .primary{font-weight:650;background-image:linear-gradient(#ffffff12,transparent 72%);box-shadow:0 5px 13px #0866cd36,inset 0 1px #ffffff42}
 .primary .ic{width:17px;height:17px}
-.primary .ic:last-child{transition:transform .35s var(--ease)}
-.primary:hover .ic:last-child{transform:translateX(3px)}
 .glints{position:absolute;left:55%;top:75%}
 .glints i{position:absolute;width:5px;height:5px;border-radius:50%;background:white;opacity:0;box-shadow:0 0 6px #fff;animation:droplet 2.7s ease-out both}
 @keyframes droplet{0%,30%{opacity:0;transform:translate(0,0)}40%,70%{opacity:.9}100%{opacity:0;transform:translate(var(--x),var(--y))}}
@@ -133,9 +131,7 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:var
 #sponsor-label{font-weight:500;white-space:nowrap}
 .service-links a{min-height:36px;gap:6px;font-weight:600;color:var(--blue-deep);white-space:nowrap}
 .service-links svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.service-links a span,.service-cards a span span{display:inline-block;transition:transform .2s}
-.service-links a:hover span,.service-cards a:hover span span{transform:translateX(3px)}
-.service-links a:hover{text-decoration:underline;text-underline-offset:4px}
+.service-links a:hover,.service-cards a:hover>span{text-decoration:underline;text-underline-offset:4px}
 .service-panel{max-width:950px;margin:52px auto 35px}
 .service-panel h2{text-align:center;margin-bottom:18px;font-size:20px;letter-spacing:-.02em}
 .service-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
@@ -176,7 +172,6 @@ html:has(dialog[open]){overflow:hidden}
 .xrow{display:flex;width:100%;padding:13px 8px;gap:14px;border-top:1px solid #edf1f5;text-align:left}
 .xrow .cover{width:46px;flex:none}
 .xrow>span:not(.cover){flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.7}
-.xrow .ic{width:17px;color:#607693}
 .xrow small{display:block;line-height:1.5;font-size:13px;color:var(--muted)}
 .search-input{width:100%;background:var(--paper);color:var(--ink);outline-offset:1px;border:1px solid var(--line);padding:12px 14px;border-radius:10px;margin-bottom:12px;font-size:16px}
 #hits{max-height:52dvh;overflow:auto}
@@ -230,7 +225,6 @@ html:has(dialog[open]){overflow:hidden}
  .intro h1{font-size:clamp(24px,5.5vw,31px);letter-spacing:.03em}
  .intro p{font-size:12px;margin:9px 0 15px}
  .intro .primary{font-size:13px;min-height:34px;padding:0 13px;gap:5px}.intro .primary .ic:first-child{width:13px}
- .intro .primary .ic:last-child{display:none}
  #filters{padding:16px 0;gap:14px}.filter{align-items:flex-start}.filter h2{min-width:42px;font-size:14px;line-height:32px;color:#365372}
  .options{display:grid;grid-template-columns:repeat(5,1fr);gap:6px 2px}.options button{font-size:14px;padding:0;min-height:32px;border-radius:8px}
  #subjects{display:flex;justify-content:space-between}#subjects button{flex:1;padding:0 5px}

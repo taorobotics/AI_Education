@@ -94,7 +94,7 @@ $textbook-shelf 人教版の 8 年生用物理教科書（上巻）で「光の�
 
 ## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　体験できる図解
 
-| [物理 · 光の屈折 →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形の内角の和 →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [物理 · 光の屈折](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形の内角の和](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
 | [![空気中から水中に進む光。光源を動かして屈折の様子を観察できます](../docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![三角形の頂点を動かし、3 つの角を 1 か所に集めて平角になることを確かめます](../docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | 「水」を選び、懐中電灯を動かして入射角を 45° に合わせます。「发射光束」で光の道筋を確かめ、角度を変えずに「玻璃」（ガラス）に切り替えます。水とガラスでは、どちらの屈折光が法線に近いでしょうか。 | 頂点をドラッグして鈍角三角形を作り、「拼一拼」を押します。3 つの角が集まって平角（180°）になったら、もう一度頂点を動かしてみましょう。 |
@@ -118,7 +118,7 @@ $textbook-shelf 人教版の 8 年生用物理教科書（上巻）で「光の�
 
 本棚や英語の教科書から「课堂 PK」を開くと、選択中の学年の単語リストが優先されます。単独で開いた場合の初期設定は 5 年生の「在路上」です。学年別のサンプルは全 9 組で、計 120 語にオリジナルの例文が付いています。今週の授業で習う単語に入れ替えて使えます。
 
-1. **単語を準備する**　「我的词库」→「新建词库」でリストを作成します。サンプルをもとに作る場合は「编辑词库」を押します。Excel から英語・中国語・例文の 3 列を貼り付けるか、「导入 CSV」から [UTF-8 の CSV ファイル](../docs/words.csv)を読み込みます。例文は省略できます。意味の異なる単語を 4 語以上用意してください。
+1. **単語を準備する**　「我的词库」で「新建词库」を選び、リストを作成します。サンプルをもとに作る場合は「编辑词库」を押します。Excel から英語・中国語・例文の 3 列を貼り付けるか、「导入 CSV」から [UTF-8 の CSV ファイル](../docs/words.csv)を読み込みます。例文は省略できます。意味の異なる単語を 4 語以上用意してください。
 2. **出題内容を決める**　「出题方式」で「英译中」（英語から中国語）、「中译英」（中国語から英語）、「中英交替」（交互）のいずれかを選びます。問題数と制限時間の初期設定は全 8 問、1 問 12 秒です。「预览题目」で選択肢を確認し、必要に応じて不正解の選択肢を別の単語に差し替えます。最後に「使用这组题」を押します。
 3. **教室の画面に映して対戦する**　「试按键位」でキーの反応を確認し、「开始对战」を押します。解答は 1 人につき各問 1 回です。両チームの解答がそろうか、制限時間が過ぎると正解が表示されます。正解ごとに 1 点入ります。同点なら延長戦ができます。左右を入れ替えて再戦したり、間違えた単語だけを復習したりすることもできます。
 4. **別のパソコンに持ち出す**　「导出课件」で書き出した HTML ファイルを教室のパソコンにコピーし、ダブルクリックするとオフラインで使えます。ファイルには**選択中のリストの全単語、例文、正解、チーム名、設定、確定した出題順**が含まれます。生徒に配布する前に、内容をすべて確認してください。
@@ -157,7 +157,7 @@ cd AI_Education
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-自分のリポジトリで公開するには、GitHub の **Settings → Pages → Source** で **GitHub Actions** を選択し、**Actions → GitHub Pages** からワークフローを 1 回手動で実行します。以降は `main` にプッシュするたびに、目録のチェック、単語対戦のテスト、単一 HTML 版の教材の検証が自動で行われ、静的ファイルが公開されます。[公開用ワークフロー](https://github.com/taorobotics/AI_Education/actions/workflows/pages.yml)で実行状況を確認できます。
+自分のリポジトリで公開するには、GitHub の **Settings** で **Pages** を開き、**Source** に **GitHub Actions** を指定します。次に **Actions** タブで **GitHub Pages** を 1 回手動で実行します。以降は `main` にプッシュするたびに、目録のチェック、単語対戦のテスト、単一 HTML 版の教材の検証が自動で行われ、静的ファイルが公開されます。[公開用ワークフロー](https://github.com/taorobotics/AI_Education/actions/workflows/pages.yml)で実行状況を確認できます。
 
 <details>
 <summary>ソースコードの構成、教材の再ビルド、テストの実行</summary>
@@ -202,15 +202,22 @@ python tools/package_site.py
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
-      <img src="../docs/qrcodes/wechat.png" width="180" alt="友だち追加"><br>
-      <strong>友だち追加</strong><br>
-      <sub>QR コード準備中</sub>
+    <th align="center" width="33%">公式</th>
+    <th align="center" width="33%">メイン</th>
+    <th align="center" width="33%">予備</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="../docs/qrcodes/wechat-official.png" width="180" alt="公式"><br>
+      <sub>準備中</sub>
     </td>
-    <td align="center" valign="top" width="50%">
-      <img src="../docs/qrcodes/wechat-official.png" width="180" alt="公式アカウント"><br>
-      <strong>公式アカウント</strong><br>
-      <sub>QR コード準備中</sub>
+    <td align="center" valign="top">
+      <img src="../docs/qrcodes/wechat.png" width="180" alt="メイン"><br>
+      <sub>準備中</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="../docs/qrcodes/wechat-backup.png" width="180" alt="予備"><br>
+      <sub>準備中</sub>
     </td>
   </tr>
 </table>
@@ -219,15 +226,17 @@ python tools/package_site.py
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
+    <th align="center" width="50%">WeChat Pay</th>
+    <th align="center" width="50%">Alipay</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
       <img src="../docs/qrcodes/wechat-pay.png" width="180" alt="WeChat Pay"><br>
-      <strong>WeChat Pay</strong><br>
-      <sub>QR コード準備中</sub>
+      <sub>準備中</sub>
     </td>
-    <td align="center" valign="top" width="50%">
+    <td align="center" valign="top">
       <img src="../docs/qrcodes/alipay.png" width="180" alt="Alipay"><br>
-      <strong>Alipay</strong><br>
-      <sub>QR コード準備中</sub>
+      <sub>準備中</sub>
     </td>
   </tr>
 </table>

@@ -90,7 +90,7 @@ $textbook-shelf 請查人教版八年級物理上冊的「光的折射」，提�
 
 ## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　互動插圖
 
-| [物理 · 光的折射 →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [數學 · 三角形的內角和 →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [物理 · 光的折射](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [數學 · 三角形的內角和](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
 | [![光從空氣斜射入水中，折射光線向法線偏折](../docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![拖曳三角形的頂點，觀察三個內角如何拼成平角](../docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | 拖曳光源，把入射角調到 45°。先選「水」，記下折射角。保持入射角不變，再選「玻璃」，比較兩次的折射角。哪一道折射光更靠近法線？ | 先拖曳頂點 A，畫出一個鈍角三角形，再按「拼一拼」。三個內角拼成平角後，繼續移動頂點，看看結果會不會改變。 |
@@ -114,7 +114,7 @@ $textbook-shelf 請查人教版八年級物理上冊的「光的折射」，提�
 
 從書架或英語課本進入單字飛行賽，系統會優先選用目前年級的單字庫。單獨開啟時，預設使用五年級的「在路上」。內建 9 組原創練習，共有 120 個單字與搭配的例句。老師可以換成本週要教的內容。
 
-1. **備課**　按「我的词库 → 新建词库」，或直接編輯範例單字庫。從 Excel 複製英文、中文、例句三欄貼上，也可以匯入 [UTF-8 編碼的 CSV 檔](../docs/words.csv)。例句可留白，請至少準備四個意思不同的單字。
+1. **備課**　在「我的词库」中按「新建词库」，或直接編輯範例單字庫。從 Excel 複製英文、中文、例句三欄貼上，也可以匯入 [UTF-8 編碼的 CSV 檔](../docs/words.csv)。例句可留白，請至少準備四個意思不同的單字。
 2. **選題**　選擇英翻中或中翻英，再設定題數和作答時間。預設為 8 題，每題 12 秒。按「预览题目」檢查各題的干擾選項，視需要手動換詞，最後按「使用这组题」。
 3. **投影對戰**　先按「试按键位」確認按鍵，再按「开始对战」。每隊每題只能作答一次，等兩隊都答完或時間到才公布答案，答對得一分。結算後可以加賽決勝、交換左右位置再比一場，或只練習答錯的單字。
 4. **帶到教室**　按「导出课件」，把產生的 HTML 檔複製到另一台電腦，按兩下就能離線使用。檔案包含**目前整份單字庫、例句、答案、隊名、設定與已確認的出題順序**。分享給學生前，請先檢查全部內容。
@@ -153,7 +153,7 @@ cd AI_Education
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-若要部署自己的網站，請到 GitHub 儲存庫的 **Settings → Pages → Source** 選擇 **GitHub Actions**，接著在 **Actions → GitHub Pages** 手動執行一次工作流程。之後每次推送到 `main`，系統都會自動檢查書目、執行單字賽測試、核對單檔版互動教材，最後發布靜態檔案。可查看[部署流程](https://github.com/taorobotics/AI_Education/actions/workflows/pages.yml)。
+若要部署自己的網站，請在 GitHub 儲存庫的 **Settings** 中開啟 **Pages**，將 **Source** 設為 **GitHub Actions**，接著在 **Actions** 中手動執行一次 **GitHub Pages** 工作流程。之後每次推送到 `main`，系統都會自動檢查書目、執行單字賽測試、核對單檔版互動教材，最後發布靜態檔案。可查看[部署流程](https://github.com/taorobotics/AI_Education/actions/workflows/pages.yml)。
 
 <details>
 <summary>原始碼結構、重建互動教材與執行測試</summary>
@@ -198,15 +198,22 @@ python tools/package_site.py
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
-      <img src="../docs/qrcodes/wechat.png" width="180" alt="加微信"><br>
-      <strong>加微信</strong><br>
-      <sub>QR 碼待上傳</sub>
+    <th align="center" width="33%">公眾號</th>
+    <th align="center" width="33%">主微信</th>
+    <th align="center" width="33%">備用微信</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="../docs/qrcodes/wechat-official.png" width="180" alt="公眾號"><br>
+      <sub>待上傳</sub>
     </td>
-    <td align="center" valign="top" width="50%">
-      <img src="../docs/qrcodes/wechat-official.png" width="180" alt="關注公眾號"><br>
-      <strong>關注公眾號</strong><br>
-      <sub>QR 碼待上傳</sub>
+    <td align="center" valign="top">
+      <img src="../docs/qrcodes/wechat.png" width="180" alt="主微信"><br>
+      <sub>待上傳</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="../docs/qrcodes/wechat-backup.png" width="180" alt="備用微信"><br>
+      <sub>待上傳</sub>
     </td>
   </tr>
 </table>
@@ -215,15 +222,17 @@ python tools/package_site.py
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
+    <th align="center" width="50%">微信打賞</th>
+    <th align="center" width="50%">支付寶打賞</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
       <img src="../docs/qrcodes/wechat-pay.png" width="180" alt="微信打賞"><br>
-      <strong>微信打賞</strong><br>
-      <sub>QR 碼待上傳</sub>
+      <sub>待上傳</sub>
     </td>
-    <td align="center" valign="top" width="50%">
+    <td align="center" valign="top">
       <img src="../docs/qrcodes/alipay.png" width="180" alt="支付寶打賞"><br>
-      <strong>支付寶打賞</strong><br>
-      <sub>QR 碼待上傳</sub>
+      <sub>待上傳</sub>
     </td>
   </tr>
 </table>

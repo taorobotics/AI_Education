@@ -19,7 +19,7 @@ const marks={
  close:'m6 6 12 12M6 18 18 6',check:'m4 13 5 5 11-12',back:'m10 5-7 7 7 7m-7-7h18',
  zoom:'M3 9V4h6m6 0h6v5m0 6v5h-6m-6 0H3v-5',
  link:'m10 14 4-4m-2-3 3-3a4 4 0 1 1 6 6l-4 4m-5 3-3 3a4 4 0 1 1-6-6l4-4',
- out:'M4 12H20M14 6L20 12 14 18', plus:'M4 12h16m-8-8v16',minus:'M4 12h16',
+ plus:'M4 12h16m-8-8v16',minus:'M4 12h16',
  upload:'M4 15v5h16v-5M12 16V3M6 9l6-6 6 6',pause:'M8 5v14m8-14v14'
 };
 const icon=name=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${marks[name]}" ${name==='play'?'fill="currentColor"':''}/></svg>`;
@@ -148,7 +148,7 @@ function toggleSave(b){
  notice(was?'已取消收藏':'已添加到我的收藏');
  if(state.tab==='saved'&&$('#reader').hidden)draw();
 }
-const row=(b,subtitle)=>`<button class="xrow" data-open="${b.id}">${cover(b)}<span>${esc(bookTitle(b))}<small>${esc(subtitle||version(b))}</small></span>${icon('right')}</button>`;
+const row=(b,subtitle)=>`<button class="xrow" data-open="${b.id}">${cover(b)}<span>${esc(bookTitle(b))}<small>${esc(subtitle||version(b))}</small></span></button>`;
 function showSearch(){
  modal('搜索课本','<input class="search-input" aria-label="关键词" placeholder="试试「初二物理上」或「北师大版」" type="search"><div id="hits"></div>');
  const input=$('.search-input'),hits=$('#hits');
@@ -252,7 +252,7 @@ function draw(){
 const {hasClassic,lessonFor,orderedLessons}=window.BookLessons;
 const titlesFor=book=>orderedLessons(book).map(entry=>entry.title);
 const sourceLabel=b=>b.urlKind==='official'?'国家中小学智慧教育平台':b.urlKind==='reference'?'第三方书目信息':'源目录';
-const ext=(url,s)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(s)} →</a>`;
+const ext=(url,s)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(s)}</a>`;
 function details(b){
  const revision=b.revised?b.status:'未核实修订状态';
  modal('书目信息',`<div class="note"><p><strong>${esc(b.title)}</strong><br>${esc(version(b))}</p><p>${esc(revision)}<br>${esc(b.note)}</p><p>${ext(b.url,sourceLabel(b))}　${ext(b.source,'目录来源')}</p><p class="subtle">封面按国家平台的教材条目匹配，离线或缺图时会标注「示意封面」。互动图为本站原创。同年级、学科及册次的不同版本共用拓展内容。部分平台内容需登录。</p></div>`+($('#reader').hidden?row(b,'打开课本'):''));
@@ -263,7 +263,7 @@ function showSkill(){
  modal('课程查询 Skill',`<div class="note skill-install">
    <p>把提示词发给 Codex，安装后就能离线查书目、互动课和英语示范词库。需要 Python 3.10+。</p>
    <textarea readonly rows="7" aria-label="安装提示词" spellcheck="false">${esc(prompt)}</textarea>
-   <div><button class="primary" id="copy-skill" aria-live="polite">复制安装提示词</button><a href="${url}" target="_blank" rel="noopener noreferrer">查看源码 →</a></div>
+   <div><button class="primary" id="copy-skill" aria-live="polite">复制安装提示词</button><a href="${url}" target="_blank" rel="noopener noreferrer">查看源码</a></div>
    <p>安装后，在下一条消息里试试</p>
    <blockquote>请用 $textbook-shelf 查人教版八年级物理上册的光的折射，给我互动课链接和已核对的 PDF 文件页。</blockquote>
  </div>`);

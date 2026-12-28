@@ -90,7 +90,7 @@ $textbook-shelf 请查人教版八年级物理上册的「光的折射」，给�
 
 ## <a name="labs"></a><img src=".github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　互动插图
 
-| [物理 · 光的折射 →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形的内角和 →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [物理 · 光的折射](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形的内角和](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
 | [![光从空气进入水中，调节光源并对比折射角](docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![拖动三角形顶点，观察三个角拼成平角](docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | 把入射角调到 45°，选「水」，记下折射角。保持入射角不变，换成「玻璃」，看看光线是否更靠近法线。 | 先拖出一个钝角三角形，再点「拼一拼」。让三个角拼成平角后，继续拖动顶点。 |
@@ -114,7 +114,7 @@ $textbook-shelf 请查人教版八年级物理上册的「光的折射」，给�
 
 从书架或英语课本进入会优先匹配当前年级。单独打开时默认使用五年级「在路上」。内置 9 组、共 120 个原创示范词和例句，老师可以换成本周的教学内容。
 
-1. **备课**　点「我的词库 → 新建词库」，也可编辑示范词库。粘贴 Excel 的英文、中文、例句三列，或导入 [UTF-8 CSV](docs/words.csv)。例句可留空，至少准备四组意思不同的词。
+1. **备课**　在「我的词库」中点「新建词库」，也可编辑示范词库。粘贴 Excel 的英文、中文、例句三列，或导入 [UTF-8 CSV](docs/words.csv)。例句可留空，至少准备四组意思不同的词。
 2. **定题**　选中英互译方向、题量和作答时间，默认 8 题，每题 12 秒。点「预览题目」检查干扰项，可手动换词，再点「使用这组题」。
 3. **投屏**　点「试按键位」，然后「开始对战」。每人每题可答一次。双方都答完或超时后揭晓，答对得一分。结算后可以加赛、换边再赛或只练错词。
 4. **带去教室**　点「导出课件」，把生成的 HTML 拷到另一台电脑，双击即可离线使用。文件含**当前整份词库、例句、答案、队名、设置和已确认的题序**。发给学生前请检查全部内容。
@@ -153,7 +153,7 @@ cd AI_Education
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-部署自己的副本时，在 GitHub 仓库的 **Settings → Pages → Source** 选择 **GitHub Actions**，然后在 **Actions → GitHub Pages** 手动运行一次。此后推送到 `main` 会自动检查书目、运行单词赛测试、核对单文件课件并发布静态文件。可查看[部署流程](https://github.com/taorobotics/AI_Education/actions/workflows/pages.yml)。
+部署自己的副本时，打开 GitHub 仓库 **Settings** 下的 **Pages**，将 **Source** 设为 **GitHub Actions**，然后在 **Actions** 中手动运行一次 **GitHub Pages**。此后推送到 `main` 会自动检查书目、运行单词赛测试、核对单文件课件并发布静态文件。可查看[部署流程](https://github.com/taorobotics/AI_Education/actions/workflows/pages.yml)。
 
 <details>
 <summary>源码结构、重建课件和运行测试</summary>
@@ -198,15 +198,22 @@ python tools/package_site.py
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
-      <img src="docs/qrcodes/wechat.png" width="180" alt="加微信"><br>
-      <strong>加微信</strong><br>
-      <sub>二维码待上传</sub>
+    <th align="center" width="33%">公众号</th>
+    <th align="center" width="33%">主微信</th>
+    <th align="center" width="33%">备用微信</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="docs/qrcodes/wechat-official.png" width="180" alt="公众号"><br>
+      <sub>待上传</sub>
     </td>
-    <td align="center" valign="top" width="50%">
-      <img src="docs/qrcodes/wechat-official.png" width="180" alt="关注公众号"><br>
-      <strong>关注公众号</strong><br>
-      <sub>二维码待上传</sub>
+    <td align="center" valign="top">
+      <img src="docs/qrcodes/wechat.png" width="180" alt="主微信"><br>
+      <sub>待上传</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/qrcodes/wechat-backup.png" width="180" alt="备用微信"><br>
+      <sub>待上传</sub>
     </td>
   </tr>
 </table>
@@ -215,15 +222,17 @@ python tools/package_site.py
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
+    <th align="center" width="50%">微信打赏</th>
+    <th align="center" width="50%">支付宝打赏</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
       <img src="docs/qrcodes/wechat-pay.png" width="180" alt="微信打赏"><br>
-      <strong>微信打赏</strong><br>
-      <sub>二维码待上传</sub>
+      <sub>待上传</sub>
     </td>
-    <td align="center" valign="top" width="50%">
+    <td align="center" valign="top">
       <img src="docs/qrcodes/alipay.png" width="180" alt="支付宝打赏"><br>
-      <strong>支付宝打赏</strong><br>
-      <sub>二维码待上传</sub>
+      <sub>待上传</sub>
     </td>
   </tr>
 </table>

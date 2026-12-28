@@ -94,7 +94,7 @@ Give me the link to the interactive diagram and the verified page number in the 
 
 ## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　Interactive diagrams
 
-| [Physics · Refraction of light →](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [Math · The sum of a triangle's interior angles →](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [Physics · Refraction of light](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [Math · The sum of a triangle's interior angles](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
 | [![A beam of light bends as it passes from air into water](../docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![The three interior angles of a triangle fit together to form a straight angle](../docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
 | Set the flashlight to 45°. Select 水 (water) and note the angle of refraction. Switch to 玻璃 (glass). Which ray is closer to the dashed vertical line, called the normal? | Drag vertex A until the triangle has an obtuse angle. Click 拼一拼 to bring all three angles together. Once they form a straight angle, drag A again. What changes? |
@@ -118,7 +118,7 @@ Press `/` and search for `一年级语文上册` to see how the characters 山 (
 
 When you launch Word Flight from the bookshelf or an English textbook, it picks a word list for the current grade if available. The standalone version defaults to the Grade 5 list 在路上 (On the Road). The nine original sample lists include 120 words with example sentences. You can replace them with this week's vocabulary.
 
-1. **Prepare a word list.** Choose 我的词库 → 新建词库 to create a list, or click 编辑词库 to adapt a sample. Paste three columns from Excel (English word, Chinese meaning, example sentence) or import a [UTF-8 CSV](../docs/words.csv). Example sentences are optional. Use at least four words with distinct meanings.
+1. **Prepare a word list.** Open 我的词库 and select 新建词库 to create a list, or click 编辑词库 to adapt a sample. Paste three columns from Excel (English word, Chinese meaning, example sentence) or import a [UTF-8 CSV](../docs/words.csv). Example sentences are optional. Use at least four words with distinct meanings.
 2. **Review the questions.** Choose the translation direction, number of questions and time limit. The default is eight questions with 12 seconds each. Click 预览题目 to check the answer choices. You can replace any incorrect option before clicking 使用这组题 to confirm the set.
 3. **Play on a shared screen.** Click 试按键位 to test the keys, then 开始对战 to start. Each team gets one answer per question. Answers appear once both teams have responded or time runs out. Each correct answer earns one point. At the end, you can break a tie (加赛一题), switch sides for a rematch (换边再赛) or practice just the words either team missed (只练错词).
 4. **Take the lesson to class.** Click 导出课件, copy the HTML file to another computer and double-click it to play offline. The file contains **the entire selected word list, example sentences, answers, team names, settings and confirmed question order**. Review all of it before sharing the file with students.
@@ -159,7 +159,7 @@ cd AI_Education
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-To deploy your own copy on GitHub, open **Settings → Pages → Source** in your repository and select **GitHub Actions**. Run **Actions → GitHub Pages** manually once. Subsequent pushes to `main` automatically check the catalog, run the Word Flight tests, verify the standalone lesson and publish the static site. See the [deployment workflow](https://github.com/taorobotics/AI_Education/actions/workflows/pages.yml).
+To deploy your own copy on GitHub, open **Pages** in your repository’s **Settings** and set **Source** to **GitHub Actions**. In the **Actions** tab, run **GitHub Pages** manually once. Subsequent pushes to `main` automatically check the catalog, run the Word Flight tests, verify the standalone lesson and publish the static site. See the [deployment workflow](https://github.com/taorobotics/AI_Education/actions/workflows/pages.yml).
 
 <details>
 <summary>Source files, rebuilding Word Flight and running tests</summary>
@@ -204,15 +204,22 @@ We welcome [catalog corrections and new interactive pages](https://github.com/ta
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
-      <img src="../docs/qrcodes/wechat.png" width="180" alt="Add me on WeChat"><br>
-      <strong>Add me on WeChat</strong><br>
-      <sub>QR code coming soon</sub>
+    <th align="center" width="33%">Official</th>
+    <th align="center" width="33%">Main</th>
+    <th align="center" width="33%">Backup</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="../docs/qrcodes/wechat-official.png" width="180" alt="Official"><br>
+      <sub>Coming soon</sub>
     </td>
-    <td align="center" valign="top" width="50%">
-      <img src="../docs/qrcodes/wechat-official.png" width="180" alt="Follow my official account"><br>
-      <strong>Follow my official account</strong><br>
-      <sub>QR code coming soon</sub>
+    <td align="center" valign="top">
+      <img src="../docs/qrcodes/wechat.png" width="180" alt="Main"><br>
+      <sub>Coming soon</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="../docs/qrcodes/wechat-backup.png" width="180" alt="Backup"><br>
+      <sub>Coming soon</sub>
     </td>
   </tr>
 </table>
@@ -221,15 +228,17 @@ We welcome [catalog corrections and new interactive pages](https://github.com/ta
 
 <table>
   <tr>
-    <td align="center" valign="top" width="50%">
-      <img src="../docs/qrcodes/wechat-pay.png" width="180" alt="WeChat Pay"><br>
-      <strong>WeChat Pay</strong><br>
-      <sub>QR code coming soon</sub>
+    <th align="center" width="50%">WeChat Pay tip</th>
+    <th align="center" width="50%">Alipay tip</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="../docs/qrcodes/wechat-pay.png" width="180" alt="WeChat Pay tip"><br>
+      <sub>Coming soon</sub>
     </td>
-    <td align="center" valign="top" width="50%">
-      <img src="../docs/qrcodes/alipay.png" width="180" alt="Alipay"><br>
-      <strong>Alipay</strong><br>
-      <sub>QR code coming soon</sub>
+    <td align="center" valign="top">
+      <img src="../docs/qrcodes/alipay.png" width="180" alt="Alipay tip"><br>
+      <sub>Coming soon</sub>
     </td>
   </tr>
 </table>

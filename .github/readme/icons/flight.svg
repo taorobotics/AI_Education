@@ -1,4 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34" role="img" aria-labelledby="label">
 <title id="label">flight</title>
-<rect width="34" height="34" rx="10" fill="#dcefff"/><path d="M3 3 22 12 3 21 6 12ZM6 12H22" transform="translate(6 6) scale(0.917)" fill="none" stroke="#1262ce" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+<rect width="34" height="34" rx="10" fill="#dcefff"/><path d="M10 8V4a2 2 0 0 1 4 0v4l8 5v2l-8-2v5l3 2v2l-5-1-5 1v-2l3-2v-5l-8 2v-2Z" transform="translate(6 6) scale(0.917)" fill="none" stroke="#1262ce" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

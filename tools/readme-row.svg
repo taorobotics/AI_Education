@@ -82,8 +82,7 @@
   <g clip-path="url(#leader)">
    <svg x="100%" width="24" height="50" overflow="visible">
     <g class="end">
-     <path d="M-1400 25H-20" stroke="var(--rule)" stroke-dasharray=".5 5" stroke-width="1.6" stroke-linecap="round"/>
-     <path d="m-5 20 5 5-5 5" stroke="var(--blue)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+     <path d="M-1400 25H-8" stroke="var(--rule)" stroke-dasharray=".5 5" stroke-width="1.6" stroke-linecap="round"/>
     </g>
    </svg>
   </g>

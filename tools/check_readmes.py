@@ -7,13 +7,14 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 GUIDES = {ROOT / 'README.md', *(ROOT / 'i18n').glob('README.*.md')}
 SERVICES = ['https://linoroute.com/', 'https://shop.linoroute.com/']
-QR_SLOTS = {'contact': ['wechat', 'wechat-official'], 'support': ['wechat-pay', 'alipay']}
+QR_SLOTS = {'contact': ['wechat-official', 'wechat', 'wechat-backup'], 'support': ['wechat-pay', 'alipay']}
 SECTIONS = ['recommended', 'books', 'skill', 'labs', 'flight', 'catalog', 'setup', 'license', *QR_SLOTS]
 SKILL_URL = 'https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf'
 
 
 def check(guide):
     text = guide.read_text(encoding='utf8')
+    assert not re.search(r'[→↗➜➔]', text), (guide, 'unexpected link arrow')
     header, *parts = text.split('## <a name="')
     chapters = dict(part.split('"></a>', 1) for part in parts)
     anchors = ['contents', *SECTIONS]
@@ -40,8 +41,13 @@ def check(guide):
         assert int(frame.attrib['height']) == 50 * len(SECTIONS), (guide, key)
     assert '](#contents)' in chapters[SECTIONS[-1]], guide
     for section, names in QR_SLOTS.items():
-        images = re.findall(r'<img src="([^"]*qrcodes/[^"]+)"[^>]* alt="[^"]+"', chapters[section])
-        assert [(guide.parent / src).resolve() for src in images] == [
+        # Keep personal contacts and payment codes in separate, labelled tables.
+        tables = re.findall(r'<table>.*?</table>', chapters[section], re.S)
+        assert len(tables) == 1, (guide, section)
+        labels = re.findall(r'<th [^>]*>([^<]+)</th>', tables[0])
+        images = re.findall(r'<img src="([^"]*qrcodes/[^"]+)"[^>]* alt="([^"]+)"', tables[0])
+        assert labels == [alt for _, alt in images] and len(set(labels)) == len(names), (guide, section)
+        assert [(guide.parent / src).resolve() for src, _ in images] == [
             ROOT / 'docs/qrcodes' / (name + '.png') for name in names
         ], (guide, section)
     skill = chapters['skill']

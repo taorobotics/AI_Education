@@ -142,9 +142,9 @@ function mountClassic(el,light){
 function mountLesson(folio){
  const entry=lessons[Math.floor((pageNo-1)/2)], quiz=pageNo%2===0, q=entry.quiz;
  const spot=spots().find(s=>s.lesson===entry.key);
- const action=spot?`<button class="to-page" data-at="${spot.page}">${icon('book')}对照 PDF 第 ${spot.page} 页 ${icon('right')}</button>`:'';
+ const action=spot?`<button class="to-page" data-at="${spot.page}">${icon('book')}对照 PDF 第 ${spot.page} 页</button>`:'';
  const summary=quiz?`<div class="quiz"><h3>${esc(q.question)}</h3><div class="answers">${q.answers.map((ans,i)=>`<button data-answer="${i}">${esc(ans)}</button>`).join('')}</div><div role="status" id="feedback"></div></div>`:
- `<div class="instruction"><h3>动手试一试</h3>${esc(entry.prompt)}</div><button data-r="next" class="attempt">想一想，答一题 ${icon('right')}</button>`;
+ `<div class="instruction"><h3>动手试一试</h3>${esc(entry.prompt)}</div><button data-r="next" class="attempt">想一想，答一题</button>`;
  folio.innerHTML=`<article class="spread">
   <div class="leaf copy">
    <div class="chapter">${esc(book.subject)}<i></i>${quiz?'自测与回顾':'原创互动'} </div>
@@ -168,15 +168,15 @@ function mountLesson(folio){
  });
 }
 function contents(){
- modal('互动目录',lessons.map((l,i)=>`<button class="xrow" data-lesson="${2*i+1}"><span>${esc(l.title)}<small>第 ${2*i+1} 组书页 · 探索插图</small></span>${icon('right')}</button><button class="xrow" data-lesson="${2*i+2}"><span>自测与回顾<small>${esc(l.quiz.question)}</small></span>${icon('right')}</button>`).join(''));
+ modal('互动目录',lessons.map((l,i)=>`<button class="xrow" data-lesson="${2*i+1}"><span>${esc(l.title)}<small>第 ${2*i+1} 组书页 · 探索插图</small></span></button><button class="xrow" data-lesson="${2*i+2}"><span>自测与回顾<small>${esc(l.quiz.question)}</small></span></button>`).join(''));
 }
 function localOnly(){return mode==='pdf'&&localFile}
 function noPreview(el){
- el.innerHTML=`<div class="pdf-state">${icon('book')}<h2>这册暂无公开预览图</h2><p>可前往${sourceLabel(book)}查看，或用本机 PDF 翻页。</p><div class="buttons"><a class="primary" href="${esc(book.url)}" target="_blank" rel="noopener noreferrer">查看书目 ${icon('out')}</a><button class="plain" data-r="pdf">打开 PDF</button></div></div>`;
+ el.innerHTML=`<div class="pdf-state">${icon('book')}<h2>这册暂无公开预览图</h2><p>可前往${sourceLabel(book)}查看，或用本机 PDF 翻页。</p><div class="buttons"><a class="primary" href="${esc(book.url)}" target="_blank" rel="noopener noreferrer">查看书目</a><button class="plain" data-r="pdf">打开 PDF</button></div></div>`;
 }
 function pdfStart(el,msg=''){
  const source=canFetch(book);
- const list=spots().map(s=>`<button class="xrow" data-at="${s.page}"><span>${s.label}<small>PDF 文件第 ${s.page} 页 · 打开后可进入互动插图</small></span>${icon('right')}</button>`).join('');
+ const list=spots().map(s=>`<button class="xrow" data-at="${s.page}"><span>${s.label}<small>PDF 文件第 ${s.page} 页 · 打开后可进入互动插图</small></span></button>`).join('');
  el.innerHTML=`<div class="pdf-state">${cover(book)}
   <h2>${esc(bookTitle(book))}</h2><p>${esc(version(book))}</p>
   <div class="buttons">${source?`<button class="primary" data-r="fetch">${icon('book')}在线阅读 ${sizeText(book.bytes)}</button>`:''}
@@ -229,7 +229,7 @@ function pages(el,generation){
      if(generation!==stamp)return;
      paper.replaceChildren(surface);
      const spot=pdf&&!localFile&&spots().find(s=>s.page===i);
-     if(spot)paper.insertAdjacentHTML('beforeend',`<button class="spot primary" data-hot="${spot.lesson}">${icon('orbit')}${spot.label} ${icon('right')}</button>`);
+     if(spot)paper.insertAdjacentHTML('beforeend',`<button class="spot primary" data-hot="${spot.lesson}">${icon('orbit')}${spot.label}</button>`);
    };
    if(pdf){
      const target=Math.min(2300,Math.max(950,paper.clientWidth*Math.max(1.7,devicePixelRatio)));

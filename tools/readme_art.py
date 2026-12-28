@@ -30,9 +30,9 @@ ICONS = {
     'books': 'M3 4Q8 3 12 7Q16 3 21 4V19Q16 18 12 21Q8 18 3 19ZM12 7V21',
     'skill': 'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0ZM15 15l6 6M7 10h6m-3-3v6',
     'labs': 'M4 19 10 4 21 17ZM10 4 13 18M4 19 16 11',
-    'flight': 'M3 3 22 12 3 21 6 12ZM6 12H22',
+    'flight': 'M10 8V4a2 2 0 0 1 4 0v4l8 5v2l-8-2v5l3 2v2l-5-1-5 1v-2l3-2v-5l-8 2v-2Z',
     'catalog': 'M4 4v16M9 4v16M14 4l5 16M4 16h5',
-    'setup': 'm4 5 7 7-7 7m10-1h7',
+    'setup': 'M4 4h16q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V6q0-2 2-2ZM12 17v4m-5 0h10',
     'license': 'm12 2 8 3v6q0 7-8 11-8-4-8-11V5Zm-4 9 3 3 5-5',
     'contact': 'M21 11a9 8 0 0 1-12 7.55L3 21l1.65-5.4A9 8 0 1 1 21 11ZM8 11h.1m3.9 0h.1m3.9 0h.1',
     'support': 'M3 8h18v5H3ZM5 13v8h14v-8M12 8v13M12 8C3 8 4 2 7 2Q10 2 12 8C21 8 20 2 17 2Q14 2 12 8Z',
@@ -145,11 +145,12 @@ def build(directory):
             fg, bg, edge = (('#0b4fae', '#e2f2ff', '#aed7ff') if key == 'flight'
                             else ('#fff', '#1262ce', '#1262ce'))
             height = 40 if i<2 else 36
-            arrow = ['books','flight',None,None][i]
-            path = ICONS[arrow] if arrow else 'M5 12H19M13 6L19 12 13 18'
-            line, w = lettering(fonts, label, 14 if english else 14.5, 99, 55, height/2+5, fg, -.25 if english else 0)
+            line, w = lettering(fonts, label, 14 if english else 14.5, 99 if i<2 else 114,
+                                55 if i<2 else 66, height/2+5, fg, -.25 if english else 0)
             body = (f'<rect x=".5" y=".5" width="131" height="{height-1}" rx="10" fill="{bg}" stroke="{edge}"/>'
-                    + line + icon(path, 58+w/2, height/2-8.5, 17, fg))
+                    + line)
+            if i < 2:
+                body += icon(ICONS['books' if key == 'shelf' else key], 58+w/2, height/2-8.5, 17, fg)
             save(f'{key}-{lang}.svg', 132, height, label, body)
 
 
