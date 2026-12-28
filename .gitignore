@@ -1,0 +1,23 @@
+/tmp/
+/output/
+**/.cache/
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db
+# Keep imported books out of commits.
+*.pdf
+*.pdf.part*
+*.zip
+.env
+.env.*
+*.pem
+*.key
+
+# Local design notes and experiments
+/docs/product-plan.md
+/docs/visual-brief.html
+/docs/motion/
+/docs/research/
+/docs/superpowers/

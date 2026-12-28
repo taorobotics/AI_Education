@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单词飞行赛 · 网页课件 PK 设计提案</title>
+<link rel="stylesheet" href="../assets/fonts/noto-sans-sc/v41/noto-sans-sc.3bcf594a184524ef.css">
+<style>
+*{box-sizing:border-box}body{font:16px/1.75 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;background:#f4f8fc;color:#1a324e;margin:0}main{width:min(1100px,92%);margin:auto;padding-bottom:65px}
+header,nav,.top,.team,.teams,.result,.line{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{height:80px;border-bottom:1px solid #dde5ed;font-size:14px;color:#47617f}
+a{color:#2058ad;text-underline-offset:4px}header a{display:flex;align-items:center;font-weight:770;gap:9px;text-decoration:none;color:#142e4d;font-size:19px}
+header i{display:inline-block;width:.4em;height:.4em;border-radius:50%;background:black;margin:0 .15em;vertical-align:.16em}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4.5vw,55px);line-height:1.3;letter-spacing:.035em;margin:40px 0 10px}p{color:#486078}
+h2{margin:38px 0 13px;font-size:24px}h3{font-size:18px;margin:12px 0 5px}.intro{font-size:17px;max-width:790px}
+nav{margin:26px 0 14px;justify-content:flex-start;gap:8px;flex-wrap:wrap}
+button{font-weight:600;line-height:1.4;font-family:inherit;font-size:15px;cursor:pointer;border:none;color:#335579;border-radius:12px;background:#e6eef8;padding:11px 21px;transition:background .18s}
+button[aria-pressed=true]{background:#215dc9;color:white}button:hover{box-shadow:0 0 0 2px #91b8f3}button:focus-visible{outline:3px solid orange;outline-offset:4px}
+nav small{margin-left:auto;color:#67809c}
+.board{padding:clamp(16px,3vw,36px);border-radius:24px;min-height:440px;background:linear-gradient(125deg,#122c53,#162846 53%,#2d273c);color:white;position:relative;overflow:hidden;box-shadow:0 13px 26px -16px #1934565c}
+.top{color:#d1dff4;font-size:15px;letter-spacing:.04em}
+.top span:nth-child(2){padding:4px 16px;border-radius:22px;background:#ffffff12;font-weight:700}
+.flight{width:100%;display:block;margin-top:8px}.flight path{stroke-linejoin:round;stroke-linecap:round}
+.teams{gap:20px;align-items:stretch}.side{flex:1;min-width:0;padding:16px 23px 22px;color:#fff;border:1px solid #699dea76;border-radius:17px;background:#528be320}
+.side:last-child{background:#ffb7630d;border-color:#ec9d5966}
+.team{font-weight:700;font-size:18px;color:#93c9ff}
+.team strong{font-size:30px;line-height:1}.side:last-child .team{color:#ffba80}
+.word{text-align:center;font-size:clamp(32px,4vw,52px);font-weight:800;line-height:1.35;margin-bottom:15px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choice{line-height:1.5;position:relative;text-align:center;padding:11px 0 11px 18px;background:#ffffff0d;border:1px solid #ffffff4d;border-radius:11px;font-size:clamp(18px,2vw,24px);font-weight:700}
+.choice small{position:absolute;left:12px;top:50%;color:#ccdbf2;font-size:13px;transform:translateY(-50%)}
+.choice.ok{background:#15705b;border-color:#6efad4}.choice.no{background:#873b3b;border-color:#ff976b}
+.status{text-align:center;color:#dbe8ff;font-size:15px;margin-top:21px}
+.caption{padding:16px 0;border-bottom:1px solid #d5e0ed}.board h3{font-size:26px}.board p{color:#c6d8ef}
+.split{display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:start;margin:19px 0}
+.wordlist{padding:9px 18px;border-radius:13px;background:#ffffff0d;font-size:18px}
+.line{padding:8px 0;border-bottom:1px solid #ffffff20}.line:last-child{border:0}.line span{color:#b8d3ff}
+.result{font-size:26px;text-align:center;justify-content:center;margin:32px 0;gap:5%}.result strong{font-size:44px}.result em{font-style:normal;color:#96ceff}.result em:last-child{color:#ffbf77}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:25px 50px}
+dl{margin:0}dt{font-size:17px;font-weight:700}dd{margin:5px 0 18px;color:#486078}
+ol{padding-left:1.45em}li{padding-left:5px;margin:10px 0}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:13px;border-bottom:1px solid #dbe6f1;vertical-align:top}th{color:#33639d}td:first-child{font-weight:600;min-width:5em}
+@media(max-width:750px){.cols,.split{grid-template-columns:1fr;gap:5px}header{font-size:12px;height:66px}header a{font-size:15px}header a img{width:26px}nav{gap:5px}nav button{padding:8px 10px;font-size:14px}nav small{display:none}
+.teams{gap:9px}.side{padding:13px 7px}.choices{grid-template-columns:1fr;gap:6px}.choice{font-size:16px;padding:6px 0 6px 12px}.choice small{left:6px;font-size:11px}.team{font-size:14px;gap:4px}.team strong{font-size:21px}.top,.status{font-size:12px}.top{gap:4px}.top span:nth-child(2){padding:3px 6px}.word{font-size:26px;margin:10px auto}.result{font-size:15px}.result strong{font-size:26px}td,th{padding:8px 5px;font-size:14px}.board{min-height:350px;padding:15px}.wordlist{font-size:15px}h1{margin-top:25px}.flight{height:58px}}
+@media print{body{background:white}nav{display:none}.board{print-color-adjust:exact;break-inside:avoid}.cols{display:block}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<main>
+ <header><a href="../index.html"><img src="../assets/mark.svg" width="34" alt=""><span>九年义务教育<i></i>书架</span></a><span>课堂 PK　/　设计提案 01</span></header>
+ <h1>单词飞行赛</h1>
+ <a href="../pk.html">打开可用的课堂 PK 课件 ↗</a>
+ <p class="intro">老师在英语课本旁选一组词，两队各守半块屏幕。每答对一题，纸飞机飞过一座路标。终点会留下这一局最值得再讲的词。</p>
+ <nav aria-label="切换方案分镜"><button data-n="0">01　备课</button><button data-n="1" aria-pressed="true">02　同屏</button><button data-n="2">03　揭晓</button><button data-n="3">04　复习</button><small>可切换分镜 · 示例数据</small></nav>
+ <div id="frame" class="board"></div>
+ <p id="explain" class="caption"></p>
+ <div class="cols">
+  <section><h2>一节课里怎么用</h2>
+  <dl><dt>课前，备好一份能改的词表</dt><dd>在「互动课堂」选「课堂 PK」，也可以从当前英语书页发起。沿用年级、版本和册次，老师再选自建单元。示例词表标「原创示范」，只有核过教材内容才显示真实单元。</dd>
+  <dt>上课，按教室设备开局</dt><dd>触控大屏可让两人同时点。电脑接投影，用左手区 A / S / Z / X 和右手区 K / L / N / M，各对应四宫格的左上、右上、左下、右下。开赛前试按一次。只有鼠标时，改用轮流答题。</dd>
+  <dt>下课前，把易错词再讲一遍</dt><dd>先看两队共同答错的词，再看仅一队错的词。老师可以打开自己写的例句、返回先前的课本位置，或只用错词再来一轮。没有错词就直接结束。</dd></dl></section>
+  <section><h2>让两边都能认真作答</h2>
+  <dl><dt>同一题，两种排列</dt><dd>两队题干、正确答案和干扰项相同，选项位置分别打乱。提交后这半屏仅显示「已作答」，另一侧继续答。双方提交或超时后同时揭晓。整局可切换中译英、英译中或按轮交替。</dd>
+  <dt>默认 8 题，每题 12 秒</dt><dd>答对加 1 分，答错或未答记 0 分。双方都能得分，速度不加分。平局默认并列，可选一题加赛。老师可以不限时、暂停、跳过有歧义的题或让全班一起讲解。跳过后整题作废，优先用备用题补位。</dd>
+  <dt>适合投影，也照顾小屏</dt><dd>首版优先 16∶9 大屏与横屏平板。手机竖屏用于备课和单人复习。倒计时、选项和反馈均有文本标识，不只靠颜色。按键或点选都不会自动揭示对方答案。</dd></dl></section>
+ </div>
+ <section><h2>从一张词表到一份课件</h2>
+ <p>老师可以直接粘贴表格的两列，也可以导入 UTF-8 CSV。必填英文和中文，可选例句、教师提示、单元名。下面四条是原创数据格式示例。</p>
+ <table><thead><tr><th>英文</th><th>中文</th><th>可选提示</th></tr></thead><tbody><tr><td>bridge</td><td>桥梁</td><td>We cross the bridge.</td></tr><tr><td>river</td><td>河流</td><td>The river runs under the bridge.</td></tr><tr><td>valley</td><td>山谷</td><td>Look down into the valley.</td></tr><tr><td>forest</td><td>森林</td><td>A path leads into the forest.</td></tr></tbody></table>
+ <ol><li><b>先查题。</b> 去除空行，提示空释义、重复词、同义选项和多义词。每题必须有一个唯一正确答案，开局前可逐题换掉干扰项。少于四组有效词时引导补词，词量不够一局时可以缩短题数。</li>
+ <li><b>再保存。</b> 词表默认保存在老师这台设备上。支持导出可再编辑的词表和离线单文件课件。导入时把词条当纯文本处理，导出时防止表格公式被意外执行。老师可先预览学生会看到的内容。</li>
+ <li><b>最后发给学生。</b> 默认沿用两支队名，不要求填姓名或登录。导出包含当前整份词库、例句、队名、配置和已确认的题目，不含学生成绩、本机路径或课本 PDF。请检查全部词条和例句，确认可分享后再分发。</li></ol>
+ </section>
+ <section><h2>实现顺序与验收</h2>
+ <table><thead><tr><th>阶段</th><th>交付范围</th><th>怎样算完成</th></tr></thead><tbody>
+ <tr><td>第一版</td><td>英语词表编辑、同屏四选一、计分、暂停、错题回看和课本返回。</td><td>一台电脑断网能打完一局。两侧同时提交，长按、双击或触摸后合成的点击都只记一次。切到后台自动暂停，恢复后剩余时间准确。</td></tr>
+ <tr><td>第二版</td><td>独立课件导出、交换左右、错词重赛和投影适配。</td><td>在另一台电脑双击课件可离线重开。只剩一个错词时，能从原词表补足三个干扰项。换边复赛沿用原题。</td></tr>
+ <tr><td>再扩科</td><td>语文字词辨析、数学口算与看图判断。复用书架的插图和计分规则。</td><td>共用题目结构。数值等价、单位换算和多个可接受的词义都先由老师审核。联机对战另行评估。</td></tr>
+ </tbody></table>
+ <p style="margin-top:20px">动效预算以投影可读性为准。纸飞机在揭晓后用 420 毫秒滑到下一格，比分同步出现「+1」，答错保留正确词义。使用 SVG 与 CSS，不循环播放。系统开启减少动态效果时直接呈现结果。对战脚本只在老师打开课件后加载。</p>
+ </section>
+</main>
+<script>
+const frame=document.querySelector('#frame'),explain=document.querySelector('#explain');
+const line=(a,b)=>'<div class="line"><b>'+a+'</b><span>'+b+'</span></div>';
+const topbar=(a,b,c)=>'<div class="top"><span>'+a+'</span><span>'+b+'</span><span>'+c+'</span></div>';
+function track(score,y,c){
+ return '<g transform="translate(18 '+y+')"><path d="M0 0H954" stroke="#a4b9d1" stroke-width="2" opacity=".36" stroke-dasharray="7 6"/><path d="M0 0H'+score*116+'" stroke="'+c+'" stroke-width="3"/>'+
+ Array.from({length:9},(_,i)=>'<circle cx="'+(i*116)+'" r="5.5" fill="'+(i<=score?c:'#566987')+'"/>').join('')+
+ '<g transform="translate('+score*116+' 0)"><path d="M-34-12 31-3-28 16-17 2Z" fill="'+c+'"/><path d="M-34-12 31-3-17 2Z" fill="white"/><path d="M-17 2 31-3-7 4-20 13Z" fill="#425582"/></g></g>';
+}
+function team(right,reveal){
+ const words=right?['山谷','桥梁','森林','河流']:['桥梁','森林','河流','山谷'],keys=right?'KLNM':'ASZX';
+ return '<div class="side"><div class="team"><span>'+(right?'P2　橙队':'P1　蓝队')+'</span><strong>'+(right?2:reveal?4:3)+'</strong></div><div class="word">bridge</div><div class="choices">'+words.map((w,i)=>{
+ let c=reveal?(w==='桥梁'?'ok':right&&w==='河流'?'no':''):'';
+ return '<div class="choice '+c+'"><small>'+keys[i]+'</small>'+(c==='ok'?'✓ ':c==='no'?'× ':'')+w+'</div>'
+ }).join('')+'</div></div>';
+}
+let lastStage=1;
+function show(n){
+ for(const btn of document.querySelectorAll('[data-n]'))btn.setAttribute('aria-pressed',+btn.dataset.n===n);
+ const reveal=n===2;
+ if(n===0){
+  frame.innerHTML=topbar('教师视图','原创示范词表','预览 · 课前')+'<div class="split"><div><h3>在路上 · 8 组词</h3><div class="wordlist">'+[['bridge','桥梁'],['river','河流'],['forest','森林'],['valley','山谷'],['lake','湖泊'],['hill','小山'],['road','道路'],['village','村庄']].map(x=>line(...x)).join('')+'</div></div><div><h3>投屏前检查</h3><p>方向　英译中<br>题量　8 题，每题 12 秒<br>设备　触控大屏 / 双人键盘<br>反馈　老师控制换题</p><br><p>✓　没有重复词<br>✓　每题有 4 个不同的选项<br>✓　开局前检查两侧按键</p></div></div>'
+ }else if(n===3){
+  frame.innerHTML=topbar('本局复习','答题 8 / 8','两队合计错 3 题次')+'<div class="result"><em>蓝队</em><strong>7　∶　6</strong><em>橙队</em></div><div class="wordlist">'+line('valley　山谷','两队都需复习')+line('bridge　桥梁','橙队需复习')+'</div><p class="status">Look down into the valley.　看一看下面的山谷。</p>';
+ }else{
+  frame.innerHTML=topbar('在路上 · 英译中','第 4 / 8 题',reveal?'已揭晓':'剩余 12 秒')+'<svg viewBox="0 0 1000 86" class="flight" aria-label="两队飞行进度">'+track(reveal?4:3,23,'#65bcff')+track(2,61,'#ffad55')+'<path d="M979 9V76M980 11l18 7-18 9" stroke="white" fill="white" stroke-width="3"/></svg><div class="teams">'+team(false,reveal)+team(true,reveal)+'</div><div class="status">'+(reveal?'蓝队 +1　　bridge 是桥梁，river 是河流。':'两边各选一项　·　答对得 1 分　·　双方作答后一起揭晓')+'</div>'
+ }
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  if(lastStage===1 && n===2){
+   const flyer=frame.querySelector('.flight>g>g');
+   flyer.animate([{transform:'translateX(348px)'},{transform:'translateX(464px)'}],{duration:420,easing:'cubic-bezier(.25,.84,.29,1)'});
+   const points=frame.querySelector('.team strong');
+   points.animate([{transform:'scale(.87)'},{transform:'scale(1.17)'},{transform:'scale(1)'}],{duration:395});
+  }else frame.animate([{opacity:.76,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:220});
+ }
+ lastStage=n;
+ explain.textContent=['老师可以粘贴词表，修改选项，再开始投影。样例的 8 个词可组成 8 道题。','同屏四选一。两边的答案位置不同，先提交的一方等待，计时结束时统一公布答案。','蓝队飞过一个路标。橙队会看到错选项和正确词义。老师讲完易混点，再进入下一轮。','两队都答错的词排在前面。用错词再赛一轮，或回到开赛前的教材书页。'][n];
+}
+document.querySelectorAll('button').forEach(btn=>btn.onclick=()=>show(+btn.dataset.n));show(1);
+</script></body></html>

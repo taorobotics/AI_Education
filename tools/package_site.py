@@ -1,0 +1,24 @@
+"""Build a portable, allowlisted site bundle without textbook binaries or caches."""
+from pathlib import Path
+from zipfile import ZipFile, ZIP_DEFLATED
+
+base = Path(__file__).resolve().parents[1]
+out = base / "output" / "bookshelf.zip"
+out.parent.mkdir(exist_ok=True)
+include = ["index.html","pk.html","README.md","LICENSE",".gitignore","src/*.js","src/*.css","assets/*.svg",
+           "docs/images/*.webp","docs/living/README.md","docs/words.csv",
+           "assets/flight.woff2","tools/pk/*.py","tools/pk/*.cjs",
+           "assets/*.webp","assets/fonts/noto-sans-sc/v41/*","vendor/pdfjs/*",
+           "docs/classroom-pk.html","docs/living/*.css","docs/living/*.html",
+           "docs/living/*.js","docs/living/*.py","tools/*.py","tools/pdf/*",
+           "tools/catalog/*.py","tools/catalog/*.json","tools/catalog/*.jsonl",
+           "tools/catalog/*.md","tools/catalog/.gitignore"]
+files = sorted({p for pattern in include for p in base.glob(pattern) if p.is_file()})
+with ZipFile(out, "w", compression=ZIP_DEFLATED, compresslevel=9) as z:
+    for p in files:
+        assert p.suffix.lower() in {"", ".html",".js",".mjs",".cjs",".css",".svg",".webp",".woff2",".txt",".json",".jsonl",".md",".py",".gitignore",".csv"}
+        z.write(p,p.relative_to(base).as_posix())
+with ZipFile(out) as z:
+    assert z.testzip() is None
+    assert {"index.html","pk.html","src/catalog.js","LICENSE","docs/images/bookshelf.webp","docs/classroom-pk.html","vendor/pdfjs/engine.js","assets/fonts/noto-sans-sc/v41/OFL.txt"} <= set(z.namelist())
+print(f"{out.name}   {len(files)} files   {out.stat().st_size:,} bytes")

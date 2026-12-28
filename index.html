@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f9fbfd">
+<title>九年义务教育·书架</title>
+<meta name="description" content="按年级、学科和版本找到课本，拖动插图做实验，打开双人单词飞行赛。支持本地 PDF 和离线备课。">
+<meta property="og:title" content="九年义务教育·书架">
+<meta property="og:description" content="一至九年级课本检索、原创互动插图和双人同屏单词 PK。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://taorobotics.github.io/AI_Education/docs/images/bookshelf.webp">
+<meta property="og:image:alt" content="九年义务教育·书架首页，可选择年级、学科与教材版本">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="assets/fonts/noto-sans-sc/v41/noto-sans-sc.3bcf594a184524ef.css">
+<link rel="stylesheet" href="src/site.css">
+<link rel="stylesheet" href="src/reader.css">
+</head>
+<body>
+<div id="home">
+  <header class="mast"><div class="wrap bar">
+    <a class="brand" href="#books" data-home><img width="40" height="40" src="assets/mark.svg" alt="">九年义务教育<span class="dot">·</span>书架</a>
+    <nav aria-label="主导航" id="main-nav">
+      <button data-tab="books" aria-current="page"><i data-icon="library"></i>课本书架</button>
+      <button data-tab="labs"><i data-icon="orbit"></i>互动课堂</button>
+      <button data-pk><i data-icon="jet"></i>课堂 PK</button>
+      <button data-tab="saved"><i data-icon="mark"></i>我的收藏</button>
+    </nav>
+    <div class="actions">
+      <button id="search" aria-label="搜索课本"><i data-icon="search"></i><span>搜索课本、版本</span><kbd>/</kbd></button>
+      <button class="round" data-action="recent" aria-label="阅读记录" title="阅读记录"><i data-icon="clock"></i></button>
+    </div>
+  </div></header>
+  <main class="wrap">
+    <section id="banner" class="banner">
+      <div class="sky" aria-hidden="true"><div class="glints"></div></div>
+      <div class="intro"><h1>让课本<span>活起来<svg viewBox="0 0 156 18" fill="none" aria-hidden="true"><path d="M3 13Q65 -1 152 6Q111 7 84 14" stroke="#ffb340" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></h1>
+      <p>一至九年级 · 新课标教材与原创互动插图</p>
+      <button id="feature" class="primary"><i data-icon="play"></i>体验互动插图<i data-icon="right"></i></button></div>
+    </section>
+    <div id="filters">
+      <div class="filter"><h2><i data-icon="cap"></i>年级</h2><div id="grades" class="options"></div></div>
+      <div class="filter"><h2><i data-icon="book"></i>学科</h2><div id="subjects" class="options"></div></div>
+    </div>
+    <section aria-labelledby="listing">
+      <div class="shelf-tools">
+        <h2 id="listing"></h2>
+        <div class="tools">
+          <button id="edition" class="plain"><i data-icon="filter"></i><span>2022 课标修订版</span><i data-icon="down"></i></button>
+          <button id="volume" class="plain"><span>上册</span><i data-icon="down"></i></button>
+          <div class="layout"><button aria-label="网格视图" aria-pressed="true" data-layout="grid"><i data-icon="grid"></i></button><button aria-label="列表视图" aria-pressed="false" data-layout="list"><i data-icon="list"></i></button></div>
+        </div>
+      </div>
+      <div id="results"></div>
+      <div id="extra"></div>
+    </section>
+  </main>
+  <footer class="wrap bottom"><span>九年义务教育·书架</span><span>封面为原创示意图</span><button data-action="about">书目与来源<i data-icon="info"></i></button></footer>
+</div>
+<div id="reader" hidden></div>
+<div id="menu" popover></div>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<dialog id="flight" aria-label="课堂 PK · 单词飞行赛"></dialog>
+<div id="notice" role="status"></div>
+<noscript>请开启 JavaScript，以便按年级筛选书目和操作插图。</noscript>
+<script src="src/catalog.js"></script>
+<script src="src/previews.js"></script>
+<script src="src/spots.js"></script>
+<script src="src/extra-covers.js"></script>
+<script src="docs/living/triangle.js"></script>
+<script src="docs/living/light.js"></script>
+<script src="src/stem.js"></script>
+<script src="src/arts.js"></script>
+<script src="src/pdf.js"></script>
+<script src="src/search.js"></script>
+<script src="src/site.js"></script>
+<script src="src/reader.js"></script>
+<script src="src/classroom.js"></script>
+</body></html>

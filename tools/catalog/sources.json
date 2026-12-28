@@ -1,0 +1,18 @@
+{
+  "repositorySnapshot": "2026-12-21",
+  "moduleVersion": 1779292744,
+  "platformCounts": {
+    "all": 3563,
+    "revised": 1509,
+    "unknownGrade": 5
+  },
+  "sha256": {
+    "https://raw.githubusercontent.com/NBrangerF/China-Textbook-New/51cfcdb80106f321c1e85d9905315735d305bafd/catalog.json": "83a45d2309b4ddb517c66e1f5a2f6c0c9a713136026d67694c19e76246f2be37",
+    "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json": "640e4e0199c70e95758c644f908689f4fabd2503de8826e9e06a8c29cfd1a1d8",
+    "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_100.json": "6bb8ad20d8bb35afd745d3729056df94cfd6782dc50890aba02968d181811fee",
+    "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_101.json": "02c8edc209037c01187830364d0efcbe4057955e6fff04d9ff377e3f6045e7b3",
+    "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_102.json": "758711003ea59b9b9fa6fe3c1936c685fc3172f8f2d1b8c923ad3b041e000e37",
+    "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_103.json": "7c917706cb3bce502075d78b5b95441604fc7d6e2fc400c10aec42b4edb4e8ea"
+  },
+  "recordsSha256": "182b91f8f2aa1d2ba4523a1d8dcd19ea04379711902e42c5b17fdaefceebc0af"
+}

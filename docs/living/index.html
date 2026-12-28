@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#e5edf2">
+<title>九年义务教育·书架｜会动的课本插图</title>
+<link rel="stylesheet" href="leaf.css">
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<symbol id="refresh" viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2.5 7"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="m9.5 14.5 5-5M8.3 9l4.1-4.1a4.7 4.7 0 0 1 6.7 6.7L16 14.7M8 9.3 4.9 12.4a4.7 4.7 0 0 0 6.7 6.7l3.7-3.7"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+<symbol id="shrink" viewBox="0 0 24 24"><path d="M4 9h5V4m11 5h-5V4M4 15h5v5m11-5h-5v5"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4.6a1 1 0 0 1 1.5-.87L20 11.2a1 1 0 0 1 0 1.7L7.5 20.3a1 1 0 0 1-1.5-.86z" stroke="none"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+<symbol id="ruler" viewBox="0 0 24 24"><path d="m3 21 18-18v18H3zm10-4h4v-4zm-3-3 2 2m-6 2 2 2m6-10 2 2m2-6 2 2"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M19 5l-1.5 1.5m-11 11L5 19m12.5-1.5L19 19"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path d="m5 13 4 4L20 6"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5L2 8zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+</defs></svg>
+<header class="top">
+<div class="signature"><svg viewBox="0 0 46 43" width="41" aria-hidden="true"><path d="M3 8q9 0 18 6v26Q11 34 3 34z" fill="#24469d"/><path d="M25 14q8-6 18-6v26q-9 0-18 6z" fill="#527bec"/><path d="M28 17q6-4 12-4m-12 9q6-4 12-4" stroke="#dceaff" stroke-width="1.6" fill="none"/><circle cx="23" cy="5.5" r="5" fill="#ef7347"/></svg><span class="book-name">九年义务教育<span class="book-dot">·</span>书架</span></div>
+<nav aria-label="切换学科"><button data-topic="math" aria-pressed="true"><svg class="icon"><use href="#ruler"/></svg>数学</button><button data-topic="light" aria-pressed="false"><svg class="icon"><use href="#sun"/></svg>物理</button></nav>
+<button id="share" class="tool" aria-label="复制此刻的链接"><svg class="icon"><use href="#link"/></svg><span>分享这一刻</span></button>
+</header>
+<main id="desk">
+<div class="cover"></div>
+<div class="spread">
+<article class="left page">
+<div class="head">
+<div class="subject"><span id="unit">初中数学</span><span class="rule"></span><span id="theme">图形与几何</span></div>
+<h1 id="title">三角形的内角和</h1>
+<p class="lead" id="lead">把三角形拉高，再压扁。三个内角的大小都可能改变，它们的和也会变吗？</p>
+<svg class="paperbird" viewBox="0 0 142 104" aria-hidden="true"><path fill="none" stroke="#85a2e7" stroke-width="1.7" d="M3 89C34 93 39 51 18 59S9 108 63 63" stroke-dasharray="4 5"/><path fill="#85b3f3" d="M43 40 136 6 71 67z"/><path fill="#375cac" d="m71 67 65-61-63 78z"/><path fill="#274883" d="m73 84 11-28 52-50z"/><path fill="#b4d8fc" d="m80 53 56-47-22 80z"/></svg>
+<svg class="paperbird boat" viewBox="0 0 142 104" aria-hidden="true"><circle cx="100" cy="33" r="23" fill="#ffd289"/><path d="M32 60 68 12 69 59Z" fill="#add5ff"/><path d="m73 21 25 36H73Z" fill="#619be8"/><path d="m19 64 98-4-21 21H41Z" fill="#3268af"/><path d="M18 82q14-10 28 0t28 0t28 0t28 0M43 94q14-10 28 0t28 0" fill="none" stroke="#5dbecc" stroke-width="3" stroke-linecap="round"/></svg>
+</div>
+<div class="variants">
+<div class="sub"><h2 id="variantTitle">换一个三角形</h2><small id="status"></small></div>
+<div class="sets" id="presets"></div>
+</div>
+<div class="lesson">
+<div class="readout" id="readout"></div>
+<div class="question">
+<div class="sub"><h2 id="questionTitle">想一想</h2><button id="again">再答一次</button></div>
+<p id="questionText"></p><div class="choices" id="choices"></div>
+</div>
+</div>
+<div class="folio"><span id="leftNo">01</span><span class="footline"></span><span class="book-name">九年义务教育<span class="book-dot">·</span>书架原创</span></div>
+</article>
+<section class="right page" aria-label="互动插图">
+<header class="righttop"><h2 id="figureTitle">拼一拼，三个角能排成什么？</h2>
+<div class="tools"><button id="pin" class="tool" aria-pressed="false" title="保留此时的图，与下一次比较"><svg class="icon"><use href="#layers"/></svg><span id="pinLabel">留影</span></button><button id="reset" class="tool" aria-label="重置本页" title="重置本页"><svg class="icon"><use href="#refresh"/></svg></button><button id="focus" class="tool" aria-label="放大插图" title="放大插图"><svg class="icon"><use id="focusGlyph" href="#zoom"/></svg></button></div></header>
+<div class="figure">
+<svg id="math" class="scene" role="group" viewBox="0 0 560 410" aria-label="可拖动的三角形。拖动顶点 A 或用方向键调整位置"></svg>
+<svg id="light" class="scene" role="group" viewBox="0 0 560 410" aria-label="光的折射。移动光源或用方向键调整入射角" hidden></svg>
+</div>
+<div class="console">
+<div class="transport"><button class="primary" id="playBtn"><svg class="icon"><use id="playGlyph" href="#play"/></svg><span id="verb">拼角</span></button>
+<div class="seek"><input type="range" id="timeline" min="0" max="1000" value="0" aria-label="演示进度，可拖动或用方向键逐步观看"><div class="markers"><span id="from">原图</span><span id="to">拼合</span></div></div></div>
+<div class="prompt"><i></i><span id="explanation"></span></div>
+</div>
+<div class="folio"><span id="figureNo">图 1　内角的拼合</span><span class="footline"></span><span id="rightNo">02</span></div>
+</section>
+</div>
+</main>
+<footer class="sill">
+<button class="textbutton" id="reduce" aria-pressed="false"><span class="switch"></span><span id="motionText">减少动态效果</span></button>
+<span class="note">原创互动读本</span>
+<button id="other" class="textbutton">下一页　光的折射 →</button>
+</footer>
+<div id="notice" role="status" hidden></div>
+<dialog id="copyDialog"><form method="dialog"><h2>分享这个实验</h2><p id="shareText"></p><input id="shareUrl" aria-label="实验链接" readonly><button class="primary">完成</button></form></dialog>
+<noscript>请在浏览器启用 JavaScript 体验插图。三角形内角和是 180°。光从空气斜射入水中时，折射光线偏向法线。</noscript>
+<script src="triangle.js"></script>
+<script src="light.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
