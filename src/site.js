@@ -202,7 +202,6 @@ function available(b){
 }
 function hasTerm(b){return state.term==='全部册次'||state.term===b.term||state.term==='其他分册'&&b.term.startsWith('C')}
 function subjectList(){const choices=new Set(B.filter(b=>available(b)&&hasTerm(b)).map(b=>b.subject));return ['全部',...sequence.filter(s=>choices.has(s))]}
-function selectSubject(subject){sync({subject})}
 const narrow=matchMedia('(max-width:720px)'),medium=matchMedia('(max-width:1090px)');
 for(const m of [narrow,medium])m.addEventListener('change',()=>{if($('#reader').hidden)draw()});
 function draw(){
@@ -278,8 +277,12 @@ document.addEventListener('click',e=>{
  const el=e.target.closest('button,a');if(!el)return;const d=el.dataset;
  if('home' in d){e.preventDefault();sync(initial);scrollTo(0,0)}
  if(d.tab)changeTab(d.tab);
- if(d.grade)sync({grade:+d.grade,subject:'全部'});
- if(d.subject){sheet.close();selectSubject(d.subject)}
+ if(d.grade||d.subject){
+   if(sheet.open)sheet.close();
+   sync(d.grade?{grade:+d.grade,subject:'全部'}:{subject:d.subject});
+   // draw() replaces the filter buttons. Keep keyboard focus on the new selection.
+   if(!e.detail)$(d.grade?'#grades [aria-pressed=true]':'#subjects [aria-pressed=true]').focus({preventScroll:true});
+ }
  if(d.layout)sync({layout:d.layout});
  if(d.save)toggleSave(byID.get(d.save));
  if(d.open){

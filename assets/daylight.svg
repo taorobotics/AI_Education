@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" preserveAspectRatio="none" fill="none">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#89ceff"/>
+   <stop offset=".62" stop-color="#c0e8ff"/>
+   <stop offset="1" stop-color="#ecf8ff"/>
+  </linearGradient>
+  <radialGradient id="light" cx="0" cy=".68" r=".74">
+   <stop stop-color="#f8fcff"/>
+   <stop offset="1" stop-color="#f8fcff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="cloud" x2="0" y2="1">
+   <stop stop-color="#fff"/>
+   <stop offset=".65" stop-color="#edf8ff"/>
+   <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="mist" x2="0" y2="1">
+   <stop stop-color="#fff"/>
+   <stop offset="1" stop-color="#fff" stop-opacity=".28"/>
+  </linearGradient>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h1200v320H0z"/>
+ <path fill="url(#light)" d="M0 0h1200v320H0z"/>
+ <g fill="url(#cloud)">
+  <path opacity=".62" d="M-12 44Q18 28 45 48Q64 40 81 62Q123 61 155 85H-12Z"/>
+  <path opacity=".57" d="M386 60Q408 49 427 51Q436 36 460 40C470 18 504 12 522 35Q544 32 556 46Q587 42 611 60Z"/>
+  <path opacity=".84" d="M1050 169Q1060 126 1106 122Q1121 96 1158 104C1165 77 1190 65 1210 65V217H1017Q1019 184 1050 169Z"/>
+  <path opacity=".73" d="M-12 180C20 178 40 197 46 219Q68 215 81 231Q138 213 165 258Q199 250 234 275V348H-12Z"/>
+  <path opacity=".77" d="M211 300Q265 256 318 260Q342 220 393 230C407 183 464 162 500 185C533 142 618 159 632 211Q672 209 701 248Q752 228 797 278L811 372H211Z"/>
+ </g>
+ <path fill="url(#mist)" opacity=".94" d="M-10 245Q22 228 49 254Q72 246 96 269Q162 258 202 311Q250 283 311 295Q354 248 418 271Q431 245 468 245C479 208 546 193 575 242Q619 227 651 266Q685 248 715 274Q750 249 803 264Q866 218 952 271Q1012 231 1063 252Q1096 203 1141 207Q1162 169 1210 173V339H-10Z"/>
+ <path fill="url(#mist)" d="M-10 277Q39 273 61 308Q108 301 129 330H360Q394 281 456 298Q480 267 510 277Q569 240 628 298Q693 271 746 309Q782 300 806 326H964Q994 292 1028 298Q1058 269 1095 284Q1141 231 1210 242V351H-10Z"/>
+</svg>

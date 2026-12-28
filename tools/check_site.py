@@ -62,6 +62,19 @@ def check_site(browser, mobile):
                 ['sponsored','noopener','noreferrer'].every(t=>a.relList.contains(t)))""")
         step('LinoRoute links')
 
+        for selector, key in [('#grades [data-grade="7"]', 'Enter'),
+                              ('#subjects [data-subject="数学"]', 'Space')]:
+            find(selector).press(key)
+            assert find(selector).evaluate("el=>el.matches(':focus[aria-pressed=true]')")
+        assert page.evaluate("""() => {
+            const selected = [...document.querySelectorAll('#filters [aria-pressed=true]')];
+            const primary = getComputedStyle(document.querySelector('#feature'));
+            return selected.length === 2 && selected.every(el =>
+                getComputedStyle(el).backgroundColor === primary.backgroundColor &&
+                getComputedStyle(el).color === primary.color);
+        }""")
+        step('keyboard focus and selected filters')
+
         for grade in range(1, 10):
             click(f'[data-grade="{grade}"]')
             ids = find('#results .book').evaluate_all('els=>els.map(e=>e.dataset.open)')
