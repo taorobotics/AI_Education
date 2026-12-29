@@ -13,7 +13,7 @@
 <meta property="og:image:alt" content="九年义务教育·书架首页，可选择年级、学科与教材版本">
 <link rel="icon" href="assets/mark.svg?v=1.2.0">
 <link rel="stylesheet" href="assets/fonts/noto-sans-sc/v41/noto-sans-sc.3bcf594a184524ef.css">
-<link rel="stylesheet" href="src/site.css?v=1.3.3">
+<link rel="stylesheet" href="src/site.css?v=1.3.4">
 <link rel="stylesheet" href="src/reader.css?v=1.3.0">
 </head>
 <body>
@@ -35,6 +35,7 @@
     <section id="banner" class="banner">
       <div class="sky" aria-hidden="true">
         <img src="assets/sky.webp" alt="" width="2172" height="724" fetchpriority="high">
+        <canvas class="air" width="1172" height="208"></canvas>
         <canvas class="river" width="320" height="424"></canvas>
       </div>
       <div class="intro"><h1>让课本<span>活起来<svg viewBox="0 0 156 18" fill="none" aria-hidden="true"><path d="M3 13Q65 -1 152 6Q111 7 84 14" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></h1>
@@ -113,7 +114,7 @@
 <script src="src/pdf.js"></script>
 <script src="src/search.js"></script>
 <script src="src/site.js?v=1.3.3"></script>
-<script src="src/river.js" defer></script>
+<script src="src/banner.js" defer></script>
 <script src="src/reader.js?v=1.3.1"></script>
 <script src="src/classroom.js"></script>
 <script src="docs/qrcodes/links.js"></script>

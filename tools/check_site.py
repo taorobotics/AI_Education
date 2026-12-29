@@ -55,18 +55,24 @@ def check_site(browser, mobile):
         assert not any('/vendor/pdfjs/' in r for r in requests)
         step('initial shelf')
         assert find('.sky img').evaluate('img => img.naturalWidth === 2172 && img.naturalHeight === 724')
-        # Compare pixels around the book spine so stray spray cannot pass this check.
-        pixels = "document.querySelector('.river').getContext('2d').getImageData(170, 200, 68, 1).data"
+        # Sample across the balloon, flag and book spine. Compare colors as well
+        # as alpha, since the sky behind the moving figures is opaque.
+        samples = [
+            f"document.querySelector('.{layer}').getContext('2d').getImageData({area}).data"
+            for layer, area in [('air', '92,120,154,1'), ('air', '642,166,1,32'), ('river', '170,200,68,1')]
+        ]
+        still = '() => ' + ' && '.join(f'!{pixels}.some(Boolean)' for pixels in samples)
         if mobile:
-            assert not page.evaluate(f"{pixels}.some(Boolean)")
+            assert page.evaluate(still)
             page.emulate_media(reduced_motion="no-preference")
-        first = page.wait_for_function(f"() => {{const data = {pixels}; return data.some(Boolean) && data}}")
-        page.wait_for_function(f"prev => {pixels}.some((v,i) => v !== prev[i])", arg=first)
-        first.dispose()
+        for pixels in samples:
+            first = page.wait_for_function(f"() => {{const data = {pixels}; return data.some(Boolean) && data}}")
+            page.wait_for_function(f"prev => {pixels}.some((v,i) => v !== prev[i])", arg=first)
+            first.dispose()
         if mobile:
             page.emulate_media(reduced_motion="reduce")
-            page.wait_for_function(f"() => !{pixels}.some(Boolean)")
-        step('river flow and reduced motion')
+            page.wait_for_function(still)
+        step('sky, river and reduced motion')
         for group in ('.service-links', '.service-cards'):
             links = find(group + ' a')
             assert links.evaluate_all('items=>items.map(a=>a.href)') == [
