@@ -51,7 +51,9 @@ def check_site(browser, mobile):
     try:
         page.goto(SITE)
         find('#results .book').first.wait_for()
-        assert find('[data-grade="8"]').get_attribute("aria-pressed") == 'true'
+        assert find('#grades [aria-pressed="true"]').inner_text() == '全部'
+        assert find('#subjects [aria-pressed="true"]').inner_text() == '全部'
+        assert find('#listing').inner_text().startswith('全部课本')
         assert not any('/vendor/pdfjs/' in r for r in requests)
         step('initial shelf')
         assert find('.sky img').evaluate('img => img.naturalWidth === 2172 && img.naturalHeight === 724')
@@ -73,6 +75,12 @@ def check_site(browser, mobile):
             page.emulate_media(reduced_motion="reduce")
             page.wait_for_function(still)
         step('sky, river and reduced motion')
+        for tab in ('labs', 'books'):
+            click(f'[data-tab="{tab}"]')
+            assert find('#grades [data-grade="0"]').get_attribute("aria-pressed") == 'true'
+        page.reload()
+        find('#grades [data-grade="0"][aria-pressed="true"]').wait_for()
+        step('all grades across tabs and reload')
         for group in ('.service-links', '.service-cards'):
             links = find(group + ' a')
             assert links.evaluate_all('items=>items.map(a=>a.href)') == [

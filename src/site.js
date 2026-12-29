@@ -173,7 +173,7 @@ function showSearch(){
    if(e.key==='Enter'&&!e.isComposing)hits.querySelector('.xrow')?.click();
  };
 }
-const initial={tab:'books',grade:8,subject:'全部',version:'2022 课标修订版',term:'全部册次',layout:'grid'};
+const initial={tab:'books',grade:0,subject:'全部',version:'2022 课标修订版',term:'全部册次',layout:'grid'};
 let state={...initial},limit=24,groups=[],stashY=0;
 const terms=['全部册次','上册','下册','全一册','其他分册'],versions=['2022 课标修订版','全部版本','未标修订','修订版含全文','全部含全文'];
 const tabs=['books','labs','saved'];
@@ -181,10 +181,11 @@ const currentHash=()=>`#${state.tab}?${new URLSearchParams({g:state.grade,s:stat
 function sync(change={}){
  Object.assign(state,change);limit=24;history.replaceState(null,'',currentHash());draw();
 }
-function changeTab(tab){sync({...initial,tab,layout:state.layout,grade:tab==='saved'?0:state.grade||8,term:'全部册次',version:tab==='saved'?'全部版本':versions[0]});window.scrollTo(0,0)}
+function changeTab(tab){sync({...initial,tab,layout:state.layout,grade:tab==='saved'?initial.grade:state.grade,version:tab==='saved'?'全部版本':initial.version});window.scrollTo(0,0)}
 function showBooks(key){
  const [tab,args]=key.split('?'),p=new URLSearchParams(args);
- state={...initial,tab:tabs.includes(tab)?tab:'books',grade:p.has('g')&&grades[+p.get('g')]?+p.get('g'):8,subject:sequence.includes(p.get('s'))?p.get('s'):'全部',term:terms[Number(p.get('t'))]||terms[0],version:versions[Number(p.get('v'))]||versions[0],layout:p.get('l')==='list'?'list':'grid'};
+ const grade=Number(p.get('g')??initial.grade);
+ state={...initial,tab:tabs.includes(tab)?tab:'books',grade:grades[grade]?grade:initial.grade,subject:sequence.includes(p.get('s'))?p.get('s'):'全部',term:terms[Number(p.get('t'))]||terms[0],version:versions[Number(p.get('v'))]||versions[0],layout:p.get('l')==='list'?'list':'grid'};
  $('#reader').hidden=true;$('#home').hidden=false;document.body.classList.remove('reading');document.title=BRAND;
  draw();scrollTo(0,stashY);
 }

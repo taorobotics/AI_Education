@@ -150,7 +150,8 @@ def check(browser, mode, mobile=False):
         find('#hits .xrow').first.wait_for()
 
     try:
-        page.goto(SITE)
+        # These fixtures use grade 8 Chinese books, independent of the homepage default.
+        page.goto(SITE + '#books?g=8')
         find('#results.grid .book .cover[data-book-id]').first.wait_for()
         urls = page.evaluate('Object.fromEntries(CATALOG.map(b=>[b.id, window.coverFor(b)]))')
         for key, asset in SAMPLES.items():
