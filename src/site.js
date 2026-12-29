@@ -24,7 +24,6 @@ const marks={
 };
 const icon=name=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${marks[name]}" ${name==='play'?'fill="currentColor"':''}/></svg>`;
 all('[data-icon]').forEach(i=>i.outerHTML=icon(i.dataset.icon));
-$('.glints').innerHTML=Array.from({length:11},(_,i)=>`<i style="--x:${(i-5)*6-20}px;--y:${44+12*Math.sin(i)}px;animation-delay:${i*.18}s"></i>`).join('');
 const B=window.CATALOG, byID=new Map(B.map(b=>[b.id,b])), BRAND='九年义务教育·书架';
 const grades=['全部','一年级','二年级','三年级','四年级','五年级','六年级','七年级','八年级','九年级'];
 const sequence=['语文','数学','英语','物理','生物学','地理','化学','历史','道德与法治','科学','音乐','美术','体育与健康','地理图册','日语','俄语','法语','德语','西班牙语','舞蹈','戏剧','影视'];

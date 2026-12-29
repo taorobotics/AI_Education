@@ -35,7 +35,10 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:var
 .round{width:38px;height:38px;border-radius:50%;justify-content:center;color:#44576f}
 .round .ic{width:22px;height:22px}
 .banner{isolation:isolate;position:relative;background:#cceeff url("../assets/daylight.svg") center/100% 100% no-repeat;margin-top:24px;height:clamp(214px,18.7vw,267px);border-radius:22px;overflow:hidden}
-.sky{position:absolute;right:0;top:0;width:68%;height:100%;background:url("../assets/sky.webp") right center/100% 100% no-repeat;mask-image:linear-gradient(90deg,transparent,#000 32%);z-index:-1;animation:rise 1.2s var(--ease)}
+.sky{position:absolute;right:0;top:0;width:68%;height:100%;mask-image:linear-gradient(90deg,transparent,#000 32%);z-index:-1;animation:rise 1.2s var(--ease);pointer-events:none}
+.sky img{position:absolute;inset:0;width:100%;height:100%}
+/* Only the river, from (1000,300) to (1320,724) in the 2172 × 724 illustration. */
+.river{position:absolute;left:calc(100% * 1000/2172);top:calc(100% * 300/724);width:calc(100% * 320/2172);height:calc(100% * 424/724)}
 .banner:after{position:absolute;inset:0;content:"";border-radius:inherit;box-shadow:inset 0 0 0 1px #418cce1c;pointer-events:none}
 .intro{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;height:100%;padding-left:5%}
 .intro h1{font:810 clamp(36px,3.68vw,54px)/1.35 var(--sans);letter-spacing:.065em;color:#0b305c}
@@ -46,9 +49,6 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:var
 .primary:hover{background:var(--blue-deep);box-shadow:0 6px 15px #0a62c331;transform:translateY(-2px)}
 .intro .primary{font-weight:650;background-image:linear-gradient(#ffffff12,transparent 72%);box-shadow:0 5px 13px #0866cd36,inset 0 1px #ffffff42}
 .primary .ic{width:17px;height:17px}
-.glints{position:absolute;left:55%;top:75%}
-.glints i{position:absolute;width:5px;height:5px;border-radius:50%;background:white;opacity:0;box-shadow:0 0 6px #fff;animation:droplet 2.7s ease-out both}
-@keyframes droplet{0%,30%{opacity:0;transform:translate(0,0)}40%,70%{opacity:.9}100%{opacity:0;transform:translate(var(--x),var(--y))}}
 @keyframes underline{from{stroke-dashoffset:235}to{stroke-dashoffset:0}}
 @keyframes rise{from{opacity:.3;transform:translateY(5px) scale(1.025)}}
 #filters{padding:21px 0 20px;border-bottom:1px solid var(--line);display:grid;gap:10px}
