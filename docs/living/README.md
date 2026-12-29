@@ -1,6 +1,6 @@
 # 九年义务教育·书架｜会动的课本插图
 
-[返回书架说明](../../README.md)　[在线体验折射](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1)　[查看原型代码](index.html)
+[返回书架说明](../../README.md)　[在线体验折射](https://edu.quizwink.com/#read/g87a8088c1/lesson/1)　[查看原型代码](index.html)
 
 **原型的起点是一幅能被改变的插图。** 找书之后，学生能在同一页里猜一次、改变一个条件、留下对照、把过程倒回去，再用自己的话解释。两页图文完全独立绘制，未导入教材 PDF，没有绑定尚未核实的书册和页码。
 

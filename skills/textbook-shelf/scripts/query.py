@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 import unicodedata
 
-SITE = 'https://taorobotics.github.io/AI_Education/'
+SITE = 'https://edu.quizwink.com/'
 INDEX = Path(__file__).resolve().parents[1] / 'assets' / 'index.json'
 NUMERALS = '一二三四五六七八九'
 SUBJECTS = {'生物': '生物学', '道法': '道德与法治', '政治': '道德与法治',

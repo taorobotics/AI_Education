@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taorobotics.github.io/AI_Education/"><img src=".github/readme/cover.svg" width="1200" alt="九年义务教育·书架 · 一至九年级 · 互动书页与单词 PK"></a>
+  <a href="https://edu.quizwink.com/"><img src=".github/readme/cover.svg" width="1200" alt="九年义务教育·书架 · 一至九年级 · 互动书页与单词 PK"></a>
 </p>
 
 <p align="center">
@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <a href="https://taorobotics.github.io/AI_Education/"><img src=".github/readme/shelf-zh.svg" width="132" alt="打开书架"></a>
+  <a href="https://edu.quizwink.com/"><img src=".github/readme/shelf-zh.svg" width="132" alt="打开书架"></a>
   &nbsp;
-  <a href="https://taorobotics.github.io/AI_Education/pk.html"><img src=".github/readme/flight-zh.svg" width="132" alt="单词飞行赛"></a>
+  <a href="https://edu.quizwink.com/pk.html"><img src=".github/readme/flight-zh.svg" width="132" alt="单词飞行赛"></a>
 </p>
 
 <p align="center">
-  <strong>在线体验地址</strong> &ensp; <a href="https://taorobotics.github.io/AI_Education/"><code>https://taorobotics.github.io/AI_Education/</code></a>
+  <strong>在线体验地址</strong> &ensp; <a href="https://edu.quizwink.com/"><code>https://edu.quizwink.com/</code></a>
 </p>
 
 ## <a name="contents"></a>目录
@@ -67,9 +67,9 @@
 
 一到九年级的互动教材书架。选一本书，翻到感兴趣的知识点，动手改变插图里的条件。英语课上，两队还可以共用一块屏幕，来一局老师自己出题的单词飞行赛。
 
-[![书架首页，按年级、学科、版本和册次筛选教材](docs/images/bookshelf.webp)](https://taorobotics.github.io/AI_Education/)
+[![书架首页，按年级、学科、版本和册次筛选教材](docs/images/bookshelf.webp)](https://edu.quizwink.com/)
 
-可以直接对比[一年级](https://taorobotics.github.io/AI_Education/#books?g=1)与[八年级](https://taorobotics.github.io/AI_Education/#books?g=8)的语文上册。不同学制、出版社和上下册分别匹配，选具体学科可以并排看各版封面。
+可以直接对比[一年级](https://edu.quizwink.com/#books?g=1)与[八年级](https://edu.quizwink.com/#books?g=8)的语文上册。不同学制、出版社和上下册分别匹配，选具体学科可以并排看各版封面。
 
 ## <a name="skill"></a><img src=".github/readme/icons/skill.svg" width="28" align="absmiddle" alt=""> 03　课程查询 Skill
 
@@ -90,9 +90,9 @@ $textbook-shelf 请查人教版八年级物理上册的「光的折射」，给�
 
 ## <a name="labs"></a><img src=".github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　互动插图
 
-| [物理 · 光的折射](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形的内角和](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [物理 · 光的折射](https://edu.quizwink.com/#read/g87a8088c1/lesson/1) | [数学 · 三角形的内角和](https://edu.quizwink.com/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
-| [![光从空气进入水中，调节光源并对比折射角](docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![拖动三角形顶点，观察三个角拼成平角](docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [![光从空气进入水中，调节光源并对比折射角](docs/images/refraction.webp)](https://edu.quizwink.com/#read/g87a8088c1/lesson/1) | [![拖动三角形顶点，观察三个角拼成平角](docs/images/triangle.webp)](https://edu.quizwink.com/#read/gb5ca0b733/lesson/1) |
 | 把入射角调到 45°，选「水」，记下折射角。保持入射角不变，换成「玻璃」，看看光线是否更靠近法线。 | 先拖出一个钝角三角形，再点「拼一拼」。让三个角拼成平角后，继续拖动顶点。 |
 
 按 `/` 搜索「一年级语文上册」，还可以看看「山、水、日」的字形变化。用方向键、轻扫或页码框翻页。复制书页链接，学生打开时就能到达同一册的同一页。自选的本地文件不会随链接分享。
@@ -106,11 +106,11 @@ $textbook-shelf 请查人教版八年级物理上册的「光的折射」，给�
 
 ## <a name="flight"></a><img src=".github/readme/icons/flight.svg" width="28" align="absmiddle" alt=""> 05　课堂单词对战
 
-[开始对战](https://taorobotics.github.io/AI_Education/pk.html)　·　[下载单文件课件](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html)　·　[下载 CSV 范例](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv)　·　[查看演示视频](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
+[开始对战](https://edu.quizwink.com/pk.html)　·　[下载单文件课件](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html)　·　[下载 CSV 范例](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv)　·　[查看演示视频](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
 
 | 两队同屏答题 | 老师编辑词库 |
 | --- | --- |
-| [![两架飞机在跑道上竞速，答题揭晓，双方比分 4 比 3](docs/images/flight.webp)](https://taorobotics.github.io/AI_Education/pk.html) | [![编辑英文、中文和例句，也可以从表格粘贴](docs/images/editor.webp)](docs/images/editor.webp) |
+| [![两架飞机在跑道上竞速，答题揭晓，双方比分 4 比 3](docs/images/flight.webp)](https://edu.quizwink.com/pk.html) | [![编辑英文、中文和例句，也可以从表格粘贴](docs/images/editor.webp)](docs/images/editor.webp) |
 
 从书架或英语课本进入会优先匹配当前年级。单独打开时默认使用五年级「在路上」。内置 9 组、共 120 个原创示范词和例句，老师可以换成本周的教学内容。
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taorobotics.github.io/AI_Education/"><img src="../.github/readme/cover-ja.svg" width="1200" alt="小中学校の教科書棚 · 小学1年〜中学3年 · 図解と単語対戦"></a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/cover-ja.svg" width="1200" alt="小中学校の教科書棚 · 小学1年〜中学3年 · 図解と単語対戦"></a>
 </p>
 
 <p align="center">
@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <a href="https://taorobotics.github.io/AI_Education/"><img src="../.github/readme/shelf-ja.svg" width="132" alt="本棚を開く"></a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/shelf-ja.svg" width="132" alt="本棚を開く"></a>
   &nbsp;
-  <a href="https://taorobotics.github.io/AI_Education/pk.html"><img src="../.github/readme/flight-ja.svg" width="132" alt="単語対戦"></a>
+  <a href="https://edu.quizwink.com/pk.html"><img src="../.github/readme/flight-ja.svg" width="132" alt="単語対戦"></a>
 </p>
 
 <p align="center">
-  <strong>公開サイト</strong> &ensp; <a href="https://taorobotics.github.io/AI_Education/"><code>https://taorobotics.github.io/AI_Education/</code></a>
+  <strong>公開サイト</strong> &ensp; <a href="https://edu.quizwink.com/"><code>https://edu.quizwink.com/</code></a>
 </p>
 
 ## <a name="contents"></a>目次
@@ -69,9 +69,9 @@
 
 **サイトの表示と解説は中国語（簡体字）です。** 画面と照らし合わせられるよう、このページでもボタン名や検索語は簡体字で記載しています。
 
-[![本棚のトップ画面。学年、教科、版、巻で教科書を絞り込めます](../docs/images/bookshelf.webp)](https://taorobotics.github.io/AI_Education/)
+[![本棚のトップ画面。学年、教科、版、巻で教科書を絞り込めます](../docs/images/bookshelf.webp)](https://edu.quizwink.com/)
 
-まずは [1 年生](https://taorobotics.github.io/AI_Education/#books?g=1)と [8 年生](https://taorobotics.github.io/AI_Education/#books?g=8)の「语文」（中国の国語科）の上巻を見比べてみてください。学制や出版社、上下巻の違いに合わせて表紙が切り替わります。教科を 1 つ選ぶと、各版の表紙を並べて比較できます。
+まずは [1 年生](https://edu.quizwink.com/#books?g=1)と [8 年生](https://edu.quizwink.com/#books?g=8)の「语文」（中国の国語科）の上巻を見比べてみてください。学制や出版社、上下巻の違いに合わせて表紙が切り替わります。教科を 1 つ選ぶと、各版の表紙を並べて比較できます。
 
 ## <a name="skill"></a><img src="../.github/readme/icons/skill.svg" width="28" align="absmiddle" alt=""> 03　教材検索スキル
 
@@ -94,9 +94,9 @@ $textbook-shelf 人教版の 8 年生用物理教科書（上巻）で「光の�
 
 ## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　体験できる図解
 
-| [物理 · 光の屈折](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [数学 · 三角形の内角の和](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [物理 · 光の屈折](https://edu.quizwink.com/#read/g87a8088c1/lesson/1) | [数学 · 三角形の内角の和](https://edu.quizwink.com/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
-| [![空気中から水中に進む光。光源を動かして屈折の様子を観察できます](../docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![三角形の頂点を動かし、3 つの角を 1 か所に集めて平角になることを確かめます](../docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [![空気中から水中に進む光。光源を動かして屈折の様子を観察できます](../docs/images/refraction.webp)](https://edu.quizwink.com/#read/g87a8088c1/lesson/1) | [![三角形の頂点を動かし、3 つの角を 1 か所に集めて平角になることを確かめます](../docs/images/triangle.webp)](https://edu.quizwink.com/#read/gb5ca0b733/lesson/1) |
 | 「水」を選び、懐中電灯を動かして入射角を 45° に合わせます。「发射光束」で光の道筋を確かめ、角度を変えずに「玻璃」（ガラス）に切り替えます。水とガラスでは、どちらの屈折光が法線に近いでしょうか。 | 頂点をドラッグして鈍角三角形を作り、「拼一拼」を押します。3 つの角が集まって平角（180°）になったら、もう一度頂点を動かしてみましょう。 |
 
 本棚で <kbd>/</kbd> を押して「一年级语文上册」を検索すると、「山」「水」「日」の字形の移り変わりも見られます。ページをめくるには、左右の矢印キー、スワイプ、ページ番号の入力欄を使います。「分享书页」でリンクをコピーして生徒に送ると、同じ教科書の同じページが開きます。端末から選んだファイルはリンクに含まれません。
@@ -110,11 +110,11 @@ $textbook-shelf 人教版の 8 年生用物理教科書（上巻）で「光の�
 
 ## <a name="flight"></a><img src="../.github/readme/icons/flight.svg" width="28" align="absmiddle" alt=""> 05　単語フライト対戦
 
-[対戦を始める](https://taorobotics.github.io/AI_Education/pk.html)　·　[教材を HTML ファイル 1 つでダウンロード](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html)　·　[CSV の記入例](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv)　·　[デモ動画](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
+[対戦を始める](https://edu.quizwink.com/pk.html)　·　[教材を HTML ファイル 1 つでダウンロード](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html)　·　[CSV の記入例](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv)　·　[デモ動画](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
 
 | 2 チームが同じ画面で解答 | 先生用の単語リスト編集画面 |
 | --- | --- |
-| [![2 機の飛行機が競う対戦画面。正解が表示され、得点は 4 対 3](../docs/images/flight.webp)](https://taorobotics.github.io/AI_Education/pk.html) | [![英語、中国語、例文の編集画面。表計算ソフトから貼り付けることもできます](../docs/images/editor.webp)](../docs/images/editor.webp) |
+| [![2 機の飛行機が競う対戦画面。正解が表示され、得点は 4 対 3](../docs/images/flight.webp)](https://edu.quizwink.com/pk.html) | [![英語、中国語、例文の編集画面。表計算ソフトから貼り付けることもできます](../docs/images/editor.webp)](../docs/images/editor.webp) |
 
 本棚や英語の教科書から「课堂 PK」を開くと、選択中の学年の単語リストが優先されます。単独で開いた場合の初期設定は 5 年生の「在路上」です。学年別のサンプルは全 9 組で、計 120 語にオリジナルの例文が付いています。今週の授業で習う単語に入れ替えて使えます。
 

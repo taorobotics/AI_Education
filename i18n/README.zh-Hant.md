@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taorobotics.github.io/AI_Education/"><img src="../.github/readme/cover-zh-Hant.svg" width="1200" alt="九年義務教育·書架 · 一至九年級 · 互動書頁與單字對戰"></a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/cover-zh-Hant.svg" width="1200" alt="九年義務教育·書架 · 一至九年級 · 互動書頁與單字對戰"></a>
 </p>
 
 <p align="center">
@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <a href="https://taorobotics.github.io/AI_Education/"><img src="../.github/readme/shelf-zh-Hant.svg" width="132" alt="開啟書架"></a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/shelf-zh-Hant.svg" width="132" alt="開啟書架"></a>
   &nbsp;
-  <a href="https://taorobotics.github.io/AI_Education/pk.html"><img src="../.github/readme/flight-zh-Hant.svg" width="132" alt="單字飛行賽"></a>
+  <a href="https://edu.quizwink.com/pk.html"><img src="../.github/readme/flight-zh-Hant.svg" width="132" alt="單字飛行賽"></a>
 </p>
 
 <p align="center">
-  <strong>線上體驗</strong> &ensp; <a href="https://taorobotics.github.io/AI_Education/"><code>https://taorobotics.github.io/AI_Education/</code></a>
+  <strong>線上體驗</strong> &ensp; <a href="https://edu.quizwink.com/"><code>https://edu.quizwink.com/</code></a>
 </p>
 
 ## <a name="contents"></a>目錄
@@ -67,9 +67,9 @@
 
 這座互動書架收錄中國大陸一至九年級的教材，**網站介面使用簡體中文**。選一本課本，翻到感興趣的主題，試著改變插圖裡的條件，看看結果怎麼變。上英語課時，老師還能自己出題，讓兩隊共用一個螢幕，來一場單字飛行賽。
 
-[![書架首頁，可依年級、科目、版本和冊次篩選教材](../docs/images/bookshelf.webp)](https://taorobotics.github.io/AI_Education/)
+[![書架首頁，可依年級、科目、版本和冊次篩選教材](../docs/images/bookshelf.webp)](https://edu.quizwink.com/)
 
-試著比較[一年級](https://taorobotics.github.io/AI_Education/#books?g=1)和[八年級](https://taorobotics.github.io/AI_Education/#books?g=8)的語文上冊。書架會依學制、出版社及冊次顯示對應的封面。選定科目後，就能並排比較各個版本。
+試著比較[一年級](https://edu.quizwink.com/#books?g=1)和[八年級](https://edu.quizwink.com/#books?g=8)的語文上冊。書架會依學制、出版社及冊次顯示對應的封面。選定科目後，就能並排比較各個版本。
 
 ## <a name="skill"></a><img src="../.github/readme/icons/skill.svg" width="28" align="absmiddle" alt=""> 03　課程查詢 Skill
 
@@ -90,9 +90,9 @@ $textbook-shelf 請查人教版八年級物理上冊的「光的折射」，提�
 
 ## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　互動插圖
 
-| [物理 · 光的折射](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [數學 · 三角形的內角和](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [物理 · 光的折射](https://edu.quizwink.com/#read/g87a8088c1/lesson/1) | [數學 · 三角形的內角和](https://edu.quizwink.com/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
-| [![光從空氣斜射入水中，折射光線向法線偏折](../docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![拖曳三角形的頂點，觀察三個內角如何拼成平角](../docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [![光從空氣斜射入水中，折射光線向法線偏折](../docs/images/refraction.webp)](https://edu.quizwink.com/#read/g87a8088c1/lesson/1) | [![拖曳三角形的頂點，觀察三個內角如何拼成平角](../docs/images/triangle.webp)](https://edu.quizwink.com/#read/gb5ca0b733/lesson/1) |
 | 拖曳光源，把入射角調到 45°。先選「水」，記下折射角。保持入射角不變，再選「玻璃」，比較兩次的折射角。哪一道折射光更靠近法線？ | 先拖曳頂點 A，畫出一個鈍角三角形，再按「拼一拼」。三個內角拼成平角後，繼續移動頂點，看看結果會不會改變。 |
 
 按 `/` 搜尋「一年级语文上册」，還可以看看「山、水、日」的字形演變。用方向鍵、輕掃螢幕或輸入頁碼都能翻頁。把書頁連結複製給學生，對方一開啟就能讀到同一冊的同一頁。你從裝置上選取的檔案不會隨連結分享。
@@ -106,11 +106,11 @@ $textbook-shelf 請查人教版八年級物理上冊的「光的折射」，提�
 
 ## <a name="flight"></a><img src="../.github/readme/icons/flight.svg" width="28" align="absmiddle" alt=""> 05　課堂單字對戰
 
-[開始對戰](https://taorobotics.github.io/AI_Education/pk.html)　·　[下載單檔版互動教材](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html)　·　[下載 CSV 範例](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv)　·　[觀看示範影片](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
+[開始對戰](https://edu.quizwink.com/pk.html)　·　[下載單檔版互動教材](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html)　·　[下載 CSV 範例](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv)　·　[觀看示範影片](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
 
 | 兩隊在同一個螢幕上答題 | 老師編輯單字庫 |
 | --- | --- |
-| [![兩架紙飛機在跑道上競速，答案揭曉時，兩隊比數為 4 比 3](../docs/images/flight.webp)](https://taorobotics.github.io/AI_Education/pk.html) | [![編輯英文、中文和例句，也可以從試算表貼上資料](../docs/images/editor.webp)](../docs/images/editor.webp) |
+| [![兩架紙飛機在跑道上競速，答案揭曉時，兩隊比數為 4 比 3](../docs/images/flight.webp)](https://edu.quizwink.com/pk.html) | [![編輯英文、中文和例句，也可以從試算表貼上資料](../docs/images/editor.webp)](../docs/images/editor.webp) |
 
 從書架或英語課本進入單字飛行賽，系統會優先選用目前年級的單字庫。單獨開啟時，預設使用五年級的「在路上」。內建 9 組原創練習，共有 120 個單字與搭配的例句。老師可以換成本週要教的內容。
 

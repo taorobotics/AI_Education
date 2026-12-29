@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taorobotics.github.io/AI_Education/"><img src="../.github/readme/cover-en.svg" width="1200" alt="Textbook Shelf · GRADES 1–9 · INTERACTIVE LESSONS"></a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/cover-en.svg" width="1200" alt="Textbook Shelf · GRADES 1–9 · INTERACTIVE LESSONS"></a>
 </p>
 
 <p align="center">
@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <a href="https://taorobotics.github.io/AI_Education/"><img src="../.github/readme/shelf-en.svg" width="132" alt="Open shelf"></a>
+  <a href="https://edu.quizwink.com/"><img src="../.github/readme/shelf-en.svg" width="132" alt="Open shelf"></a>
   &nbsp;
-  <a href="https://taorobotics.github.io/AI_Education/pk.html"><img src="../.github/readme/flight-en.svg" width="132" alt="Word Flight"></a>
+  <a href="https://edu.quizwink.com/pk.html"><img src="../.github/readme/flight-en.svg" width="132" alt="Word Flight"></a>
 </p>
 
 <p align="center">
-  <strong>Live demo</strong> &ensp; <a href="https://taorobotics.github.io/AI_Education/"><code>https://taorobotics.github.io/AI_Education/</code></a>
+  <strong>Live demo</strong> &ensp; <a href="https://edu.quizwink.com/"><code>https://edu.quizwink.com/</code></a>
 </p>
 
 ## <a name="contents"></a>Table of contents
@@ -65,13 +65,13 @@
 
 <p align="center"><a href="https://github.com/taorobotics/AI_Education/releases/latest/download/bookshelf.zip">Download offline</a> &ensp;·&ensp; <a href="https://github.com/taorobotics/AI_Education/releases/latest">All releases</a></p>
 
-[Textbook Shelf](https://taorobotics.github.io/AI_Education/) brings together textbooks for grades 1–9 in China. Pick a book, find a topic and change one thing in the diagram to see what happens. For English class, two teams can race on a shared screen using words their teacher has chosen.
+[Textbook Shelf](https://edu.quizwink.com/) brings together textbooks for grades 1–9 in China. Pick a book, find a topic and change one thing in the diagram to see what happens. For English class, two teams can race on a shared screen using words their teacher has chosen.
 
 The site is in Simplified Chinese. This guide includes the Chinese labels you'll see on screen.
 
-[![Textbook Shelf with filters for grade, subject, edition and volume](../docs/images/bookshelf.webp)](https://taorobotics.github.io/AI_Education/)
+[![Textbook Shelf with filters for grade, subject, edition and volume](../docs/images/bookshelf.webp)](https://edu.quizwink.com/)
 
-Try comparing the first volume (上册) of the Chinese language textbook (语文) for [Grade 1](https://taorobotics.github.io/AI_Education/#books?g=1) and [Grade 8](https://taorobotics.github.io/AI_Education/#books?g=8). Select a subject to see the covers of different editions side by side. The catalog distinguishes school systems, publishers and volumes.
+Try comparing the first volume (上册) of the Chinese language textbook (语文) for [Grade 1](https://edu.quizwink.com/#books?g=1) and [Grade 8](https://edu.quizwink.com/#books?g=8). Select a subject to see the covers of different editions side by side. The catalog distinguishes school systems, publishers and volumes.
 
 ## <a name="skill"></a><img src="../.github/readme/icons/skill.svg" width="28" align="absmiddle" alt=""> 03　Course lookup skill
 
@@ -94,9 +94,9 @@ Give me the link to the interactive diagram and the verified page number in the 
 
 ## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　Interactive diagrams
 
-| [Physics · Refraction of light](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [Math · The sum of a triangle's interior angles](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [Physics · Refraction of light](https://edu.quizwink.com/#read/g87a8088c1/lesson/1) | [Math · The sum of a triangle's interior angles](https://edu.quizwink.com/#read/gb5ca0b733/lesson/1) |
 | --- | --- |
-| [![A beam of light bends as it passes from air into water](../docs/images/refraction.webp)](https://taorobotics.github.io/AI_Education/#read/g87a8088c1/lesson/1) | [![The three interior angles of a triangle fit together to form a straight angle](../docs/images/triangle.webp)](https://taorobotics.github.io/AI_Education/#read/gb5ca0b733/lesson/1) |
+| [![A beam of light bends as it passes from air into water](../docs/images/refraction.webp)](https://edu.quizwink.com/#read/g87a8088c1/lesson/1) | [![The three interior angles of a triangle fit together to form a straight angle](../docs/images/triangle.webp)](https://edu.quizwink.com/#read/gb5ca0b733/lesson/1) |
 | Set the flashlight to 45°. Select 水 (water) and note the angle of refraction. Switch to 玻璃 (glass). Which ray is closer to the dashed vertical line, called the normal? | Drag vertex A until the triangle has an obtuse angle. Click 拼一拼 to bring all three angles together. Once they form a straight angle, drag A again. What changes? |
 
 Press `/` and search for `一年级语文上册` to see how the characters 山 (mountain), 水 (water) and 日 (sun) evolved. Turn pages with the arrow keys, swipe or type a page number. Copy the page link to send students straight to the same volume and page. The link never includes a file you opened from your device.
@@ -110,11 +110,11 @@ Press `/` and search for `一年级语文上册` to see how the characters 山 (
 
 ## <a name="flight"></a><img src="../.github/readme/icons/flight.svg" width="28" align="absmiddle" alt=""> 05　Word Flight
 
-[Play Word Flight](https://taorobotics.github.io/AI_Education/pk.html) · [Download the standalone HTML lesson](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html) · [Download a sample CSV](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv) · [Watch the demo](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
+[Play Word Flight](https://edu.quizwink.com/pk.html) · [Download the standalone HTML lesson](https://github.com/taorobotics/AI_Education/releases/latest/download/word-race.html) · [Download a sample CSV](https://github.com/taorobotics/AI_Education/releases/latest/download/words.csv) · [Watch the demo](https://github.com/taorobotics/AI_Education/releases/latest/download/flight.mp4)
 
 | Two teams, one screen | The teacher's word list editor |
 | --- | --- |
-| [![Two planes race as the answers appear, with the blue team ahead 4–3](../docs/images/flight.webp)](https://taorobotics.github.io/AI_Education/pk.html) | [![Edit English words, Chinese meanings and example sentences or paste them from a spreadsheet](../docs/images/editor.webp)](../docs/images/editor.webp) |
+| [![Two planes race as the answers appear, with the blue team ahead 4–3](../docs/images/flight.webp)](https://edu.quizwink.com/pk.html) | [![Edit English words, Chinese meanings and example sentences or paste them from a spreadsheet](../docs/images/editor.webp)](../docs/images/editor.webp) |
 
 When you launch Word Flight from the bookshelf or an English textbook, it picks a word list for the current grade if available. The standalone version defaults to the Grade 5 list 在路上 (On the Road). The nine original sample lists include 120 words with example sentences. You can replace them with this week's vocabulary.
 
