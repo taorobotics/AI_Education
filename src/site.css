@@ -123,7 +123,8 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:var
 .bottom button:first-of-type{margin-left:auto;color:var(--blue-deep)}
 .bottom .ic{width:16px}
 /* Sponsor links are separate from the reading and classroom controls. */
-#banner[hidden] ~ :is(.service-links,.service-panel){display:none}
+author-codes{max-width:950px;--qr-accent:var(--blue-deep)}
+#banner[hidden] ~ :is(.service-links,.service-panel,author-codes){display:none}
 .service-links,.service-links a{display:flex;align-items:center}
 .service-links{gap:18px;margin-top:8px;padding:0 4px;justify-content:flex-end;color:var(--muted);font-size:13px}
 .service-links + #filters{padding-top:8px}
@@ -154,7 +155,7 @@ kbd{margin-left:auto;font:13px var(--sans);width:21px;line-height:21px;color:var
  .service-links svg{display:none}
  .service-links{gap:clamp(8px,3.8vw,16px)}
 }
-@media print{.service-links,.service-panel{display:none}}
+@media print{.service-links,.service-panel,author-codes{display:none}}
 #menu,dialog{border:1px solid #e0e8f1;border-radius:18px;box-shadow:0 12px 48px #233a601f,0 3px 10px #2148760a;background:#fff;color:var(--ink);padding:12px}
 #menu{position:fixed;inset:auto;margin:0;max-height:65vh;overflow-y:auto;min-width:146px;max-width:min(360px,94vw);border-radius:14px;padding:7px}
 #menu:popover-open,.popgrid{display:grid;animation:reveal .2s var(--ease)}

@@ -200,44 +200,33 @@ python tools/package_site.py
 
 ## <a name="contact"></a><img src="../.github/readme/icons/contact.svg" width="28" align="absmiddle" alt=""> 09　WeChat
 
+公式アカウントで更新情報をお届けします。友だち追加にはメインのアカウントを、追加できない場合は予備をお使いください。
+
 <table>
   <tr>
-    <th align="center" width="33%">公式</th>
-    <th align="center" width="33%">メイン</th>
-    <th align="center" width="33%">予備</th>
+    <th align="center" width="256">公式</th>
+    <th align="center" width="256">メイン</th>
+    <th align="center" width="256">予備</th>
   </tr>
   <tr>
-    <td align="center" valign="top">
-      <img src="../docs/qrcodes/wechat-official.png" width="180" alt="公式"><br>
-      <sub>準備中</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="../docs/qrcodes/wechat.png" width="180" alt="メイン"><br>
-      <sub>準備中</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="../docs/qrcodes/wechat-backup.png" width="180" alt="予備"><br>
-      <sub>準備中</sub>
-    </td>
+    <td align="center" valign="middle"><a href="../docs/qrcodes/wechat-official.png"><img src="../docs/qrcodes/wechat-official.png" width="172" alt="公式"></a></td>
+    <td align="center" valign="middle"><a href="../docs/qrcodes/wechat.jpg"><img src="../docs/qrcodes/wechat.jpg" width="214" alt="メイン"></a></td>
+    <td align="center" valign="middle"><a href="../docs/qrcodes/wechat-backup.jpg"><img src="../docs/qrcodes/wechat-backup.jpg" width="214" alt="予備"></a></td>
   </tr>
 </table>
 
 ## <a name="support"></a><img src="../.github/readme/icons/support.svg" width="28" align="absmiddle" alt=""> 10　開発を応援
 
+下の二つの QR コードは寄付専用です。ご支援ありがとうございます。
+
 <table>
   <tr>
-    <th align="center" width="50%">WeChat Pay</th>
-    <th align="center" width="50%">Alipay</th>
+    <th align="center" width="384">WeChat Pay</th>
+    <th align="center" width="384">Alipay</th>
   </tr>
   <tr>
-    <td align="center" valign="top">
-      <img src="../docs/qrcodes/wechat-pay.png" width="180" alt="WeChat Pay"><br>
-      <sub>準備中</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="../docs/qrcodes/alipay.png" width="180" alt="Alipay"><br>
-      <sub>準備中</sub>
-    </td>
+    <td align="center" valign="middle"><a href="../docs/qrcodes/wechat-pay.png"><img src="../docs/qrcodes/wechat-pay.png" width="286" alt="WeChat Pay"></a></td>
+    <td align="center" valign="middle"><a href="../docs/qrcodes/alipay.jpg"><img src="../docs/qrcodes/alipay.jpg" width="262" alt="Alipay"></a></td>
   </tr>
 </table>
 

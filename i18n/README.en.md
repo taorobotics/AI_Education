@@ -202,44 +202,33 @@ We welcome [catalog corrections and new interactive pages](https://github.com/ta
 
 ## <a name="contact"></a><img src="../.github/readme/icons/contact.svg" width="28" align="absmiddle" alt=""> 09　WeChat
 
+Follow the official account for updates. To add me on WeChat, try the main account first and use the backup if needed.
+
 <table>
   <tr>
-    <th align="center" width="33%">Official</th>
-    <th align="center" width="33%">Main</th>
-    <th align="center" width="33%">Backup</th>
+    <th align="center" width="256">Official</th>
+    <th align="center" width="256">Main</th>
+    <th align="center" width="256">Backup</th>
   </tr>
   <tr>
-    <td align="center" valign="top">
-      <img src="../docs/qrcodes/wechat-official.png" width="180" alt="Official"><br>
-      <sub>Coming soon</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="../docs/qrcodes/wechat.png" width="180" alt="Main"><br>
-      <sub>Coming soon</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="../docs/qrcodes/wechat-backup.png" width="180" alt="Backup"><br>
-      <sub>Coming soon</sub>
-    </td>
+    <td align="center" valign="middle"><a href="../docs/qrcodes/wechat-official.png"><img src="../docs/qrcodes/wechat-official.png" width="172" alt="Official"></a></td>
+    <td align="center" valign="middle"><a href="../docs/qrcodes/wechat.jpg"><img src="../docs/qrcodes/wechat.jpg" width="214" alt="Main"></a></td>
+    <td align="center" valign="middle"><a href="../docs/qrcodes/wechat-backup.jpg"><img src="../docs/qrcodes/wechat-backup.jpg" width="214" alt="Backup"></a></td>
   </tr>
 </table>
 
 ## <a name="support"></a><img src="../.github/readme/icons/support.svg" width="28" align="absmiddle" alt=""> 10　Leave a tip
 
+These two codes are for optional tips. Thank you for supporting the project.
+
 <table>
   <tr>
-    <th align="center" width="50%">WeChat Pay tip</th>
-    <th align="center" width="50%">Alipay tip</th>
+    <th align="center" width="384">WeChat Pay</th>
+    <th align="center" width="384">Alipay</th>
   </tr>
   <tr>
-    <td align="center" valign="top">
-      <img src="../docs/qrcodes/wechat-pay.png" width="180" alt="WeChat Pay tip"><br>
-      <sub>Coming soon</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="../docs/qrcodes/alipay.png" width="180" alt="Alipay tip"><br>
-      <sub>Coming soon</sub>
-    </td>
+    <td align="center" valign="middle"><a href="../docs/qrcodes/wechat-pay.png"><img src="../docs/qrcodes/wechat-pay.png" width="286" alt="WeChat Pay"></a></td>
+    <td align="center" valign="middle"><a href="../docs/qrcodes/alipay.jpg"><img src="../docs/qrcodes/alipay.jpg" width="262" alt="Alipay"></a></td>
   </tr>
 </table>
 

@@ -7,7 +7,8 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 GUIDES = {ROOT / 'README.md', *(ROOT / 'i18n').glob('README.*.md')}
 SERVICES = ['https://linoroute.com/', 'https://shop.linoroute.com/']
-QR_SLOTS = {'contact': ['wechat-official', 'wechat', 'wechat-backup'], 'support': ['wechat-pay', 'alipay']}
+QR_SLOTS = {'contact': ['wechat-official.png', 'wechat.jpg', 'wechat-backup.jpg'],
+            'support': ['wechat-pay.png', 'alipay.jpg']}
 SECTIONS = ['recommended', 'books', 'skill', 'labs', 'flight', 'catalog', 'setup', 'license', *QR_SLOTS]
 SKILL_URL = 'https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf'
 
@@ -48,7 +49,7 @@ def check(guide):
         images = re.findall(r'<img src="([^"]*qrcodes/[^"]+)"[^>]* alt="([^"]+)"', tables[0])
         assert labels == [alt for _, alt in images] and len(set(labels)) == len(names), (guide, section)
         assert [(guide.parent / src).resolve() for src, _ in images] == [
-            ROOT / 'docs/qrcodes' / (name + '.png') for name in names
+            ROOT / 'docs/qrcodes' / name for name in names
         ], (guide, section)
     skill = chapters['skill']
     assert 'Python 3.10+' in skill, guide

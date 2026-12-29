@@ -196,44 +196,33 @@ python tools/package_site.py
 
 ## <a name="contact"></a><img src=".github/readme/icons/contact.svg" width="28" align="absmiddle" alt=""> 09　联系与关注
 
+关注公众号获取项目更新。加好友请优先使用主微信，主微信无法添加时可用备用微信。
+
 <table>
   <tr>
-    <th align="center" width="33%">公众号</th>
-    <th align="center" width="33%">主微信</th>
-    <th align="center" width="33%">备用微信</th>
+    <th align="center" width="256">公众号</th>
+    <th align="center" width="256">主微信</th>
+    <th align="center" width="256">备用微信</th>
   </tr>
   <tr>
-    <td align="center" valign="top">
-      <img src="docs/qrcodes/wechat-official.png" width="180" alt="公众号"><br>
-      <sub>待上传</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="docs/qrcodes/wechat.png" width="180" alt="主微信"><br>
-      <sub>待上传</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="docs/qrcodes/wechat-backup.png" width="180" alt="备用微信"><br>
-      <sub>待上传</sub>
-    </td>
+    <td align="center" valign="middle"><a href="docs/qrcodes/wechat-official.png"><img src="docs/qrcodes/wechat-official.png" width="172" alt="公众号"></a></td>
+    <td align="center" valign="middle"><a href="docs/qrcodes/wechat.jpg"><img src="docs/qrcodes/wechat.jpg" width="214" alt="主微信"></a></td>
+    <td align="center" valign="middle"><a href="docs/qrcodes/wechat-backup.jpg"><img src="docs/qrcodes/wechat-backup.jpg" width="214" alt="备用微信"></a></td>
   </tr>
 </table>
 
 ## <a name="support"></a><img src=".github/readme/icons/support.svg" width="28" align="absmiddle" alt=""> 10　打赏支持
 
+以下两个二维码仅用于自愿打赏。感谢你的支持。
+
 <table>
   <tr>
-    <th align="center" width="50%">微信打赏</th>
-    <th align="center" width="50%">支付宝打赏</th>
+    <th align="center" width="384">微信打赏</th>
+    <th align="center" width="384">支付宝打赏</th>
   </tr>
   <tr>
-    <td align="center" valign="top">
-      <img src="docs/qrcodes/wechat-pay.png" width="180" alt="微信打赏"><br>
-      <sub>待上传</sub>
-    </td>
-    <td align="center" valign="top">
-      <img src="docs/qrcodes/alipay.png" width="180" alt="支付宝打赏"><br>
-      <sub>待上传</sub>
-    </td>
+    <td align="center" valign="middle"><a href="docs/qrcodes/wechat-pay.png"><img src="docs/qrcodes/wechat-pay.png" width="286" alt="微信打赏"></a></td>
+    <td align="center" valign="middle"><a href="docs/qrcodes/alipay.jpg"><img src="docs/qrcodes/alipay.jpg" width="262" alt="支付宝打赏"></a></td>
   </tr>
 </table>
 

@@ -7,8 +7,8 @@ out = base / "output" / "bookshelf.zip"
 out.parent.mkdir(exist_ok=True)
 include = ["index.html","pk.html","README.md","LICENSE",".gitignore","src/*.js","src/*.css","assets/*.svg",
            "i18n/README.*.md",".github/readme/**/*.svg","tools/readme-*.svg",
-           "docs/qrcodes/README.md","docs/qrcodes/wechat.png","docs/qrcodes/wechat-official.png",
-           "docs/qrcodes/wechat-backup.png","docs/qrcodes/wechat-pay.png","docs/qrcodes/alipay.png",
+           "docs/qrcodes/README.md","docs/qrcodes/links.js","docs/qrcodes/wechat.jpg","docs/qrcodes/wechat-official.png",
+           "docs/qrcodes/wechat-backup.jpg","docs/qrcodes/wechat-pay.png","docs/qrcodes/alipay.jpg",
            "docs/images/*.webp","docs/images/grades/*.webp","docs/living/README.md","docs/words.csv",
            "assets/flight.woff2","tools/pk/*.py","tools/pk/*.cjs",
            "assets/*.webp","assets/fonts/noto-sans-sc/v41/*","vendor/pdfjs/*",
@@ -21,7 +21,7 @@ include = ["index.html","pk.html","README.md","LICENSE",".gitignore","src/*.js",
 files = sorted({p for pattern in include for p in base.glob(pattern) if p.is_file()})
 with ZipFile(out, "w", compression=ZIP_DEFLATED, compresslevel=9) as z:
     for p in files:
-        assert p.suffix.lower() in {"", ".html",".js",".mjs",".cjs",".css",".svg",".png",".webp",".woff2",".txt",".json",".jsonl",".md",".py",".gitignore",".csv",".yaml"}
+        assert p.suffix.lower() in {"", ".html",".js",".mjs",".cjs",".css",".svg",".png",".jpg",".webp",".woff2",".txt",".json",".jsonl",".md",".py",".gitignore",".csv",".yaml"}
         z.write(p,p.relative_to(base).as_posix())
 with ZipFile(out) as z:
     assert z.testzip() is None

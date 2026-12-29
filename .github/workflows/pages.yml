@@ -45,7 +45,7 @@ jobs:
           git diff --exit-code --stat -- pk.html
       - name: Copy only public site files
         run: |
-          mkdir -p _site/{src,vendor,docs/living,docs/images}
+          mkdir -p _site/{src,vendor,docs/living,docs/images,docs/qrcodes}
           cp index.html pk.html LICENSE _site/
           cp -R assets _site/
           cp -R vendor/pdfjs _site/vendor/
@@ -53,6 +53,7 @@ jobs:
           cp docs/living/{triangle,light}.js _site/docs/living/
           cp docs/images/bookshelf.webp _site/docs/images/
           cp -R docs/images/grades _site/docs/images/
+          cp docs/qrcodes/{links.js,wechat-official.png,wechat.jpg,wechat-backup.jpg,wechat-pay.png,alipay.jpg} _site/docs/qrcodes/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
