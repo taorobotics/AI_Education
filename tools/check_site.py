@@ -56,6 +56,17 @@ def check_site(browser, mobile):
         assert find('#listing').inner_text().startswith('全部课本')
         assert not any('/vendor/pdfjs/' in r for r in requests)
         step('initial shelf')
+        repo = find('.mast a[href="https://github.com/taorobotics/AI_Education"]')
+        assert repo.is_visible() and 'GitHub' in repo.get_attribute('aria-label')
+        assert repo.evaluate("""a => a.target === '_blank' && a.relList.contains('noopener')
+            && a.relList.contains('noreferrer') && a.querySelector('img').naturalWidth > 0""")
+        for test_width in (width, 320 if mobile else 1091):
+            page.set_viewport_size({"width": test_width, "height": height})
+            repo.click(trial=True)
+            assert find('.mast .brand').evaluate("el => el.offsetHeight <= 40")
+            assert find('#search span').evaluate("el => el.offsetHeight <= 24")
+        page.set_viewport_size({"width": width, "height": height})
+        step('GitHub repository link')
         assert find('.sky img').evaluate('img => img.naturalWidth === 2172 && img.naturalHeight === 724')
         # Sample across the balloon, flag and book spine. Compare colors as well
         # as alpha, since the sky behind the moving figures is opaque.
