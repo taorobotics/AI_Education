@@ -73,78 +73,41 @@
 
 ## <a name="skill"></a><img src="../.github/readme/icons/skill.svg" width="28" align="absmiddle" alt=""> 03　課程查詢 Skill
 
-查詢程式只需 Python 3.10+ 的標準函式庫，就能離線查詢書目、原創互動內容和英語單字對戰的範例詞庫。查詢範圍不含教材全文，只有部分主題已核對 PDF 檔案頁碼。
+把 01 傳給能存取 GitHub、安裝 Skill 並執行 Python 3.10+ 的 AI 助理，裝好後任選一項。
+
+可離線查詢書目、原創互動課程和英語 PK 示範詞庫。暫不支援教材全文搜尋，只有部分主題核對過 PDF 檔案頁碼。
 
 **01　安裝 Skill**
 
-將以下提示詞傳給支援安裝 Skill、能存取 GitHub 並執行 Python 的 AI 助理。若助理無法寫入技能目錄，請依下方平台指南手動安裝。
-
 ```text
-請從以下網址安裝 textbook-shelf Skill。依目前 AI 助理支援的方式安裝，視需要在獨立環境中安裝相依套件，並確認能否使用。若已有同名 Skill，請先告知我，不要覆寫。
+請為目前的 AI 助理安裝 textbook-shelf Skill。
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
+依照目前的環境選擇安裝方式，保留既有的本機修改。
+安裝後用一個範例驗證，告訴我結果。若無法完成，請說明原因。
 ```
 
-**02　試用 Skill**
+**02　查詢教材版本**
 
 ```text
-請用 textbook-shelf Skill 查找人教版八年級物理上冊的「光的折射」，提供互動課程連結和已核對的 PDF 檔案頁碼。
+請用 textbook-shelf 查統編版一年級語文上冊。
+列出六三制和五四制的書名與預覽連結。
 ```
 
-**依平台手動安裝**　·　[下載 Skill ZIP](https://edu.quizwink.com/downloads/textbook-shelf-skill.zip)　·　[官網說明](https://edu.quizwink.com/?lang=zh-Hant#skill)　·　[查看原始碼](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf)
+**03　找互動課程與 PDF 頁碼**
 
-<details>
-<summary><strong>Codex</strong></summary>
+```text
+請用 textbook-shelf 查詢人教版八年級物理上冊的「光的折射」。
+給我互動課程連結、已核對的 PDF 檔案頁碼和一道自測題，先不顯示答案。
+```
 
-解壓縮後，將 `textbook-shelf/` 放入 `~/.agents/skills/`。也可以請 `$skill-installer` 從[原始碼目錄](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf)安裝。開啟新對話，輸入 `$textbook-shelf` 和查詢內容。
+**04　準備英語 PK 詞庫**
 
-[官方指南](https://developers.openai.com/codex/skills/)
+```text
+請用 textbook-shelf 從五年級英語 PK 示範詞庫中選出 6 個單字。
+將英文、中文和例句整理成表格，附上課堂 PK 連結。
+```
 
-</details>
-
-<details>
-<summary><strong>Claude Code</strong></summary>
-
-解壓縮後，將 `textbook-shelf/` 放入 `~/.claude/skills/`。在本機的 Claude Code 中輸入 `/textbook-shelf`，再寫下查詢內容。
-
-[官方指南](https://code.claude.com/docs/en/skills)
-
-</details>
-
-<details>
-<summary><strong>Cursor</strong></summary>
-
-解壓縮後，將 `textbook-shelf/` 放入專案的 `.cursor/skills/`。在該專案的 Agent 對話中傳送上方的試用提示詞。
-
-[官方指南](https://cursor.com/docs/context/skills)
-
-</details>
-
-<details>
-<summary><strong>Google Antigravity</strong></summary>
-
-解壓縮後，將 `textbook-shelf/` 放入專案的 `.agents/skills/`。開啟該工作區，傳送上方的試用提示詞。
-
-[官方指南](https://antigravity.google/docs/skills/)
-
-</details>
-
-<details>
-<summary><strong>騰訊 WorkBuddy</strong></summary>
-
-在「技能」中依序選擇「添加技能」「上傳技能」，選取本機技能包。如果系統要求選擇資料夾，請先解壓縮再選取含 `SKILL.md` 的 `textbook-shelf/`。確認技能已啟用，再傳送試用提示詞。
-
-[官方指南](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
-
-</details>
-
-<details>
-<summary><strong>ChatGPT</strong></summary>
-
-若工作區支援上傳，請在 Skills 中選擇 Add，再選 Upload from your computer，依畫面提示上傳技能包。執行查詢需要工作區允許執行 Python。
-
-[官方指南](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
-
-</details>
+[在官網複製提示詞](https://edu.quizwink.com/?lang=zh-Hant#skill)　·　[查看 Skill 原始碼](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf)
 
 ## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　互動插圖
 

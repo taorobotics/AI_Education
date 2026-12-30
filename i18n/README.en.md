@@ -75,78 +75,43 @@ Try comparing the first volume (上册) of the Chinese language textbook (语文
 
 ## <a name="skill"></a><img src="../.github/readme/icons/skill.svg" width="28" align="absmiddle" alt=""> 03　Course lookup skill
 
-The search script uses only the Python 3.10+ standard library. It searches the catalog, original interactive lessons and Word Flight sample lists offline. It doesn't search the full text of textbooks. Only some topics have verified PDF page numbers.
+Send 01 to an AI assistant that can access GitHub, install Skills and run Python 3.10+. Once installed, try any of the other prompts.
 
-**01　Install the skill**
+Search the catalog, original interactive lessons and sample English word lists offline. Full-text search is unavailable. Only some topics have verified PDF page numbers.
 
-Send this prompt to an AI assistant that can install skills, access GitHub and run Python. If it cannot write to the skills directory, follow the manual steps below.
+**01　Install the Skill**
 
 ```text
-Install the textbook-shelf Skill from the link below using the method supported by this AI assistant. Install any required dependencies in an isolated environment and verify that the skill works. If a skill with the same name exists, let me know before overwriting it.
+Install the textbook-shelf Skill for this AI assistant.
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
+Use the method that fits this environment and preserve local edits.
+Test it with one example. Report the result or explain what prevented setup.
 ```
 
-**02　Try the skill**
+**02　Find textbook editions**
 
 ```text
-Use the textbook-shelf Skill to find “Refraction of light” (光的折射) in Grade 8 Physics, Volume 1 (人教版). Give me the interactive lesson link and the verified page number in the PDF.
+Use textbook-shelf to find Grade 1 Chinese, volume 1 (统编版).
+List the full title and preview link for each school system (六三制 and 五四制).
 ```
 
-**Manual installation by platform**　·　[Download Skill ZIP](https://edu.quizwink.com/downloads/textbook-shelf-skill.zip)　·　[Website guide](https://edu.quizwink.com/?lang=en#skill)　·　[View source](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf)
+**03　Find a lesson and its PDF page**
 
-<details>
-<summary><strong>Codex</strong></summary>
+```text
+Use textbook-shelf to find 光的折射 in Grade 8 Physics, volume 1 (人教版).
+Give me the lesson link, verified PDF file page and a quiz question.
+Keep the answer hidden until I respond.
+```
 
-Unzip the archive and place `textbook-shelf/` in `~/.agents/skills/`. You can also ask `$skill-installer` to install it from the [source folder](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf). Start a new chat and type `$textbook-shelf` followed by your question.
+**04　Build a vocabulary quiz**
 
-[Official guide](https://developers.openai.com/codex/skills/)
+```text
+Use textbook-shelf to pick 6 words from the Grade 5 English PK sample list.
+Make a table with each word, its Chinese meaning and an example sentence.
+Include the link to the classroom game.
+```
 
-</details>
-
-<details>
-<summary><strong>Claude Code</strong></summary>
-
-Unzip the archive and place `textbook-shelf/` in `~/.claude/skills/`. In a local Claude Code session, type `/textbook-shelf` followed by your question.
-
-[Official guide](https://code.claude.com/docs/en/skills)
-
-</details>
-
-<details>
-<summary><strong>Cursor</strong></summary>
-
-Unzip the archive and place `textbook-shelf/` in the project’s `.cursor/skills/` folder. Send the sample query above in an Agent chat in that project.
-
-[Official guide](https://cursor.com/docs/context/skills)
-
-</details>
-
-<details>
-<summary><strong>Google Antigravity</strong></summary>
-
-Unzip the archive and place `textbook-shelf/` in the project’s `.agents/skills/` folder. Open that workspace and send the sample query above.
-
-[Official guide](https://antigravity.google/docs/skills/)
-
-</details>
-
-<details>
-<summary><strong>WorkBuddy</strong></summary>
-
-In Skills, choose Add Skill, then Upload Skill. Select the local package. If prompted for a folder, unzip the archive and select the `textbook-shelf/` folder containing `SKILL.md`. Check that the skill is enabled, then send the sample query.
-
-[Official guide](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
-
-</details>
-
-<details>
-<summary><strong>ChatGPT</strong></summary>
-
-If your workspace supports uploads, open Skills, select Add, then Upload from your computer and follow the prompts to upload the skill package. Your workspace must allow Python execution for queries to run.
-
-[Official guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
-
-</details>
+[Copy prompts on the website](https://edu.quizwink.com/?lang=en#skill)　·　[View Skill source](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf)
 
 ## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　Interactive diagrams
 

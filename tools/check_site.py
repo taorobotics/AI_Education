@@ -1,5 +1,6 @@
 """Offline smoke tests. Run python tools/check_site.py with Playwright and Chrome installed."""
 from pathlib import Path
+import re
 import sys
 
 from playwright.sync_api import sync_playwright
@@ -108,24 +109,21 @@ def check_site(browser, mobile):
             find('.skill-lang').select_option(lang)
             readme = 'README.md' if lang == 'zh' else f'i18n/README.{lang}.md'
             text = (Path(__file__).resolve().parents[1] / readme).read_text(encoding='utf8')
-            for index, selector in enumerate(('#copy-skill', '#copy-query')):
+            chapter = text.split('## <a name="skill">')[1].split('## <a name="labs">')[0]
+            expected = re.findall(r'^```text\n(.+?)\n```$', chapter, re.M | re.S)
+            assert find('.skill-prompt button').count() == len(expected) == 4
+            assert find('.skill-install details, .skill-install [download]').count() == 0
+            for index, selector in enumerate(('#copy-skill', '#copy-books', '#copy-query', '#copy-words')):
                 prompt = find('.skill-prompt p').nth(index).text_content()
-                assert prompt in text and '$' not in prompt and 'Codex' not in prompt
+                assert prompt == expected[index]
                 click(selector)
                 assert page.evaluate('window.copied') == prompt
-            assert find('.skill-install details[open]').count() == 0
-            assert find('.skill-install details').count() == 6
-            for guide in find('.skill-install details').all():
-                guide.locator('summary').click()
-                assert guide.locator('p').is_visible()
-                assert guide.locator('a').last.get_attribute('href') in text
-                guide.locator('summary').click()
             assert find('#sheet').evaluate('el => el.scrollWidth <= el.clientWidth + 1')
         page.evaluate("Object.defineProperty(navigator,'clipboard',{configurable:true,value:undefined})")
-        click('#copy-query')
+        click('#copy-words')
         assert page.evaluate('window.getSelection().toString()') == prompt
         page.evaluate('delete navigator.clipboard')
-        step('localized Skill prompts and platform guides')
+        step('localized Skill installation and task prompts')
         click('#sheet [data-action=dismiss]')
         page.evaluate('window.scrollTo(0,0)')
 

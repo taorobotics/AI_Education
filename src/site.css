@@ -189,36 +189,29 @@ html:has(dialog[open]){overflow:hidden}
 .note{line-height:1.9;color:#425772}
 .note a,.inlink{color:var(--blue-deep);text-decoration:underline;text-underline-offset:4px}
 .note p+p{margin-top:13px}
-#sheet:has(.skill-install){width:min(610px,94%);max-height:89dvh}
-#sheet:has(.skill-install) .topline{gap:8px;margin-bottom:8px}
+#sheet:has(.skill-install){width:min(668px,94%);max-height:90dvh;padding:0 clamp(14px,3vw,24px) 18px;scroll-padding-top:76px}
+#sheet:has(.skill-install) .topline{position:sticky;top:0;gap:8px;margin:0;padding:16px 0 10px;background:white}
 #sheet:has(.skill-install) h2{font-size:clamp(17px,4vw,22px)}
 .skill-lang{margin-left:auto;border:1px solid var(--line);border-radius:8px;font-size:13px;padding:6px;background:white;cursor:pointer}
 .skill-install{font-size:14px;line-height:1.7;overflow-wrap:anywhere}
-.skill-install>p,.skill-install details p{color:var(--muted)}
-.skill-prompts{padding:0 18px;margin:16px 0 21px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
-.skill-prompt{padding:10px 0 15px}
-.skill-prompt+.skill-prompt,.skill-install details{border-top:1px solid var(--line)}
-.skill-prompt header,.skill-install summary,.skill-resources{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.skill-install>p{color:var(--muted);text-wrap:balance}
+.skill-prompts{display:grid;gap:10px;margin:15px 0 12px}
+.skill-prompt{padding:10px 16px 14px;border:1px solid var(--line);border-radius:14px}
+.skill-prompt:first-child{border-color:#b7d8fc;background:var(--paper)}
+.skill-prompt header{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .skill-install h3{font-size:15px;font-weight:650}
 .skill-prompt h3 span{font-variant-numeric:tabular-nums;color:var(--blue);margin-right:10px}
 .skill-prompt button{border:1px solid #c7def9;color:var(--blue-deep);border-radius:9px;background:white;padding:5px 12px;font-size:13px;min-height:34px;flex:none}
 .skill-prompt button:hover{background:var(--sky-hover)}
-.skill-prompt p{white-space:pre-wrap;user-select:all;color:#294965;margin-top:6px}
-.skill-resources{justify-content:flex-start;flex-wrap:wrap;gap:8px 20px;margin:9px 0 14px}
+.skill-prompt:first-child button{background:var(--blue);border-color:transparent;color:white}
+.skill-prompt:first-child button:hover{background:var(--blue-deep)}
+.skill-prompt p{white-space:pre-wrap;text-wrap:balance;user-select:all;color:#294965;margin-top:6px}
 .skill-install a{color:var(--blue-deep);text-underline-offset:3px}
 .skill-install a:hover{text-decoration:underline}
-.skill-resources a[download]{display:inline-block;border-radius:9px;padding:7px 13px;background:var(--blue);color:white;font-weight:550}
-.skill-install summary{list-style:none;min-height:45px;cursor:pointer;font-weight:550}
-.skill-install summary::-webkit-details-marker{display:none}
-.skill-install summary:hover,.skill-install details[open] summary{color:var(--blue-deep)}
-.skill-install summary .ic{width:16px;color:var(--blue)}
-.skill-install details:not([open]) .ic:last-child,.skill-install details[open] .ic:first-child{display:none}
-.skill-install details p{padding:0 0 16px;white-space:pre-line}
-.skill-install code{background:var(--paper);color:var(--ink);padding:2px 4px;border-radius:5px;font-size:.94em}
 @media (max-width:450px){
- .skill-prompts{padding:0 12px}
+ .skill-prompt{padding:10px 12px 12px}
  .skill-lang{font-size:12px;padding:6px 2px}
- .skill-prompt header,.skill-resources{flex-wrap:wrap}
+ .skill-prompt button{padding-inline:9px}
 }
 .empty{grid-column:1/-1;text-align:center;padding:52px 0 90px}
 .empty .ic{width:46px;height:46px;margin:0 auto 15px;color:var(--blue)}
