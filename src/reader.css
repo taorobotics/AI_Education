@@ -1,6 +1,6 @@
 body.reading{min-height:100vh;background:radial-gradient(ellipse at 50% 10%,#f7fbfe 10%,#e5edf3 90%);color:#172f4b}
 .reader-wrapper{width:min(93%,1150px);margin:auto}
-.reading-top{background:#ffffffbc;border-bottom:1px solid #dfe7ef}
+.reading-top{background:#ffffffc2;border-bottom:var(--glass-edge)}
 .reading-top>div,.exit,.book-name,.r-actions,.r-tabs,.chapter,.page-foot,.attempt,.turns,.turn,.text-tool,.page-tools,.turns label,.to-page,.variants,.playback,.reference,.reference button,.paper-bar,.buttons{display:flex;align-items:center}
 .reading-top>div,.chapter,.page-foot,.reference,.paper-bar{justify-content:space-between}
 .reading-top>div{height:66px}
@@ -13,9 +13,10 @@ body.reading{min-height:100vh;background:radial-gradient(ellipse at 50% 10%,#f7f
 .r-actions{gap:8px}
 .r-actions .save{padding:8px;color:#42576d}
 .r-actions .ic{width:21px;height:21px}
-.r-tabs{margin:18px auto 20px;justify-content:center;width:fit-content;border:1px solid #dce6ee;background:#e3ecf3;border-radius:24px;padding:4px;gap:3px}
+.r-tabs,.turn{border:var(--glass-edge);background:var(--glass);box-shadow:var(--glass-light)}
+.r-tabs{margin:18px auto 20px;justify-content:center;width:fit-content;background-color:#e3f0fbd9;border-radius:24px;padding:4px;gap:3px}
 .r-tabs button{padding:8px 25px;border-radius:24px;line-height:1.4;font-weight:600;color:#4f6580}
-.r-tabs button[aria-pressed=true]{background:white;box-shadow:0 2px 6px #2b4a6b1f;color:#215aca}
+.r-tabs button[aria-pressed=true]{background:linear-gradient(160deg,#fff,#ffffffce);box-shadow:0 2px 6px #2b4a6b21,inset 0 1px white;color:var(--blue-deep)}
 #folio{position:relative;perspective:1750px}
 .spread{min-height:clamp(520px,66vh,680px);position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:#2d557d;border-radius:17px 20px 20px 17px;
  padding:2px 4px 5px;box-shadow:0 4px 0 #244668,0 9px 12px -4px #1a33594a,0 23px 40px -18px #1839574d}
@@ -48,7 +49,7 @@ body.reading{min-height:100vh;background:radial-gradient(ellipse at 50% 10%,#f7f
 #dock>.text-tool:first-child{justify-self:start}
 #dock>.text-tool:last-child{justify-self:end}
 .turns{gap:20px}
-.turn{border-radius:22px;border:1px solid #cddae7;background:#ffffffdb;padding:0 17px}
+.turn{border-radius:22px;padding:0 17px}
 .turn .ic{width:16px}
 .turn:not(:disabled):hover{background:#e0ecff}
 .turns label{gap:8px;color:#4b6078;white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -118,7 +119,8 @@ html:has(.expanded){overflow:hidden}
  .instruction h3{font-size:14px;display:inline;margin-right:8px}.attempt{margin:7px 0 0;font-size:14px}
  #graphic{padding-top:8px}.page-foot{padding-top:15px;font-size:12px}
  .turn-shadow{width:100%}
- #dock{position:sticky;z-index:3;bottom:8px;bottom:max(8px,env(safe-area-inset-bottom));background:#f7fafff7;box-shadow:0 4px 18px #16314514;border:1px solid #d9e4ef;border-radius:28px;padding:7px 12px;margin:17px auto 12px}
+ #dock{position:sticky;z-index:3;bottom:8px;bottom:max(8px,env(safe-area-inset-bottom));background:var(--glass);box-shadow:var(--glass-light),0 4px 18px #16314514;border:var(--glass-edge);border-radius:28px;padding:7px 12px;margin:17px auto 12px;
+  -webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}
  .turns{gap:10px}.turn{padding:0 12px}.turn,.text-tool{min-height:36px;font-size:14px}
  .page-tools{gap:2px}.text-tool .ic{width:18px;height:18px}
  [data-r=spread]{display:none}

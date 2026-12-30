@@ -76,6 +76,13 @@ h1,h2,h3,p{margin:0}b,strong{font-weight:750}
 .sun{min-height:58px;color:#422407;padding:0 22px;background:linear-gradient(#ffe58c,#ffbe4d 88%);font-size:clamp(18px,1.6vw,24px);font-weight:850;letter-spacing:.02em;border-radius:15px;box-shadow:inset 0 2px #fff2c6,0 4px #c36d20,0 6px 16px #08123640;white-space:nowrap}
 .sun .ico{width:22px;height:22px;stroke-width:2.3}
 .ribbon .sun{margin:1px 0 4px 10px}
+@supports (backdrop-filter:blur(1px)){
+ .ribbon{
+  background:linear-gradient(118deg,#214a83ba,#0a1d47c9 48%,#1c355ebd);
+  backdrop-filter:blur(16px) saturate(145%);
+  box-shadow:0 18px 42px -14px #010e2c99,inset 0 1px #ffffff35,inset 0 -1px #ffffff10;
+ }
+}
 .sun:not(:disabled):active{box-shadow:0 1px #99541c;transform:translateY(3px)}
 .quick{gap:19px;color:#e6efff;text-shadow:0 1px 5px #001239}
 .link{padding:7px 10px;text-shadow:inherit;min-height:40px}
@@ -238,6 +245,8 @@ input::placeholder,textarea::placeholder{color:#8397ae;font-weight:400}
 .row-tools .icon-btn{width:36px;height:36px}
 .row-tools .ico{width:18px}
 .edit-meta{grid-template-columns:minmax(0,1fr) 178px;gap:18px}
+.edit-meta input#bank-name{border-radius:14px;background:linear-gradient(150deg,#fff,#f3f9ffda);box-shadow:inset 0 1px #fff,0 2px 6px #22416308}
+.edit-meta input#bank-name:focus{box-shadow:0 0 0 3px #4383d926}
 .editor-tools{gap:10px;margin:20px 0 15px}
 .editor-tools .outline{min-height:36px;padding:7px 12px;font-size:14px}
 .editor-tools small{margin-left:auto;color:#6b829e;white-space:nowrap}

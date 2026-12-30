@@ -130,15 +130,46 @@ function modal(title,html){
  sheet.scrollTop=0;
 }
 sheet.addEventListener('click',e=>{const r=sheet.getBoundingClientRect();if(e.target===sheet&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))sheet.close()});
-function pop(btn,opts,active,fn){
- if(menu.matches(':popover-open'))menu.hidePopover();
- menu.innerHTML=opts.map((v,i)=>`<button data-opt="${i}" aria-pressed="${active===v}">${esc(v)}</button>`).join('');
- menu.showPopover();const r=btn.getBoundingClientRect();
- menu.style.left=Math.max(6,Math.min(innerWidth-menu.offsetWidth-12,r.right-menu.offsetWidth))+'px';
- menu.style.top=(r.bottom+menu.offsetHeight+12>innerHeight&&r.top>menu.offsetHeight+9?r.top-menu.offsetHeight-6:r.bottom+6)+'px';
- menu.onclick=e=>{const t=e.target.closest('button');if(t){menu.hidePopover();fn(opts[+t.dataset.opt])}};
+function closeMenu(){if(menu.matches(':popover-open'))menu.hidePopover()}
+function pop(event,opts,active,fn){
+ const btn=event.currentTarget;
+ event.preventDefault();
+ if(btn.ariaExpanded==='true'){closeMenu();return}
+ closeMenu();
+ menu.innerHTML=opts.map((v,i)=>`<button data-opt="${i}" aria-pressed="${active===v}">${esc(v)}${active===v?icon('check'):''}</button>`).join('');
+ btn.setAttribute('aria-expanded','true');
+ btn.popoverTargetElement=menu;
+ menu.onbeforetoggle=e=>{
+   if(e.newState==='closed'){
+     btn.setAttribute('aria-expanded','false');
+     btn.popoverTargetElement=null;
+   }
+ };
+ const r=btn.getBoundingClientRect(),gap=10;
+ menu.style.maxHeight='';
+ menu.showPopover({source:btn});
+ const below=innerHeight-r.bottom-gap*2,above=r.top-gap*2;
+ const flip=below<menu.offsetHeight&&above>below;
+ menu.classList.toggle('above',flip);
+ menu.style.maxHeight=Math.max(0,flip?above:below)+'px';
+ menu.style.left=Math.max(gap,Math.min(document.documentElement.clientWidth-gap,r.right)-menu.offsetWidth)+'px';
+ menu.style.top=(flip?r.top-menu.offsetHeight-gap:r.bottom+gap)+'px';
+ const current=menu.querySelector('[aria-pressed=true]');
+ menu.scrollTop=current.offsetTop-(menu.clientHeight-current.offsetHeight)/2;
+ if(!event.detail)current.focus({preventScroll:true});
+ menu.onclick=e=>{
+   const t=e.target.closest('button');if(!t)return;
+   closeMenu();fn(opts[+t.dataset.opt]);btn.focus({preventScroll:true});
+ };
 }
-addEventListener('scroll',()=>{if(menu.matches(':popover-open'))menu.hidePopover()},{passive:true});
+menu.onkeydown=e=>{
+ if(!['ArrowUp','ArrowDown','Home','End'].includes(e.key))return;
+ e.preventDefault();
+ const n=menu.children.length,i=+e.target.dataset.opt;
+ menu.children[e.key==='Home'?0:e.key==='End'?n-1:(i+(e.key==='ArrowDown'?1:-1)+n)%n].focus();
+};
+addEventListener('scroll',closeMenu,{passive:true});
+addEventListener('resize',closeMenu);
 const empty=(title,para)=>`<div class="empty">${icon('book')}<h3>${title}</h3><p>${para}</p><button class="primary" data-action="reset">浏览课本书架</button></div>`;
 const saveBtn=b=>`<button class="save" data-save="${b.id}" aria-label="${favorites.has(b.id)?'取消收藏':'收藏'}${bookTitle(b)}" aria-pressed="${favorites.has(b.id)}">${icon('mark')}</button>`;
 function toggleSave(b){
@@ -262,8 +293,8 @@ function about(){
  modal('书目与来源',`<div class="note"><p>书架按年级、学科和册次组织，共收录 ${B.length.toLocaleString()} 条书目。其中 ${B.filter(b=>b.revised).length.toLocaleString()} 条标为依据 2022 年版课标修订。课标年份与出版年份分开记录。</p><p>书目来自 ${ext('https://basic.smartedu.cn/tchMaterial','国家中小学智慧教育平台')} 和 ${ext('https://github.com/NBrangerF/China-Textbook-New','China-Textbook-New')}。收录范围受公开数据限制，选用版本请以学校为准。</p><p>封面按每册的资源编号匹配。各年级首排附有小图，其余封面、教材预览和在线 PDF 由浏览器按需向外部书源请求。缺图、离线或加载失败时显示「示意封面」。原书权利归各权利人所有。也可以选择本地 PDF 阅读。收藏、阅读记录和自建词库保存在本机浏览器。</p><p>${ext('https://github.com/taorobotics/AI_Education','GitHub 源码与使用说明')}　${ext('https://github.com/taorobotics/AI_Education/issues','反馈问题')}</p></div>`);
 }
 $('#search').onclick=showSearch;
-$('#edition').onclick=e=>pop(e.currentTarget,versions,state.version,v=>sync({version:v}));
-$('#volume').onclick=e=>pop(e.currentTarget,terms,state.term,term=>sync({term}));
+$('#edition').onclick=e=>pop(e,versions,state.version,v=>sync({version:v}));
+$('#volume').onclick=e=>pop(e,terms,state.term,term=>sync({term}));
 $('#feature').onclick=()=>enterBook('g87a8088c1','lesson',1);
 document.addEventListener('click',e=>{
  const el=e.target.closest('button,a');if(!el)return;const d=el.dataset;

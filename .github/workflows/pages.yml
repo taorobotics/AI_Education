@@ -50,7 +50,7 @@ jobs:
           cp -R assets _site/
           cp -R vendor/pdfjs _site/vendor/
           python3 tools/package_skill.py _site/downloads
-          cp src/{site,reader}.css src/{catalog,covers,grade-previews,previews,spots,extra-covers,stem,arts,lessons,pdf,search,site,skill-guides,skill,banner,reader,classroom}.js _site/src/
+          cp src/{site,reader,select}.css src/{catalog,covers,grade-previews,previews,spots,extra-covers,stem,arts,lessons,pdf,search,site,skill-guides,skill,banner,reader,classroom}.js _site/src/
           cp docs/living/{triangle,light}.js _site/docs/living/
           cp docs/images/bookshelf.webp _site/docs/images/
           cp -R docs/images/grades _site/docs/images/

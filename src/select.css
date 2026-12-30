@@ -1,0 +1,51 @@
+/* Shared by the Skill dialog and the self-contained classroom editor. */
+dialog select:is(.skill-lang,#bank-grade,[data-option]){
+ border-radius:14px;
+ background:linear-gradient(150deg,#fffffff5,#edf6ffae);
+ border:1px solid #265d9c38;
+ box-shadow:inset 0 1px #fff,0 2px 6px #22416308;
+ color:#173c65;
+}
+dialog select.skill-lang{border-radius:22px;padding-inline:10px}
+dialog select:focus-visible{outline:2px solid #2868cc;outline-offset:2px}
+@supports (appearance:base-select){
+ dialog select,dialog select::picker(select){appearance:base-select}
+ dialog select{align-items:center;gap:8px}
+ dialog select::picker-icon{
+  content:"";width:6px;height:6px;flex:none;
+  border:solid currentColor;border-width:0 1.5px 1.5px 0;
+  transform:translateY(-2px) rotate(45deg);
+ }
+ dialog select:open::picker-icon{transform:translateY(2px) rotate(225deg)}
+ dialog select::picker(select){
+  color:#173c65;background:#f9fcff;
+  border:1px solid #10457e24;border-radius:19px;padding:6px;
+  margin-block:9px;min-width:144px;max-width:min(88vw,460px);
+  max-height:min(56dvh,410px);overflow:auto;overscroll-behavior:contain;
+  box-shadow:inset 0 1px #fff,0 18px 44px #103d731c,0 3px 10px #102d590c;
+  scrollbar-width:thin;
+ }
+ @supports (backdrop-filter:blur(1px)){
+  dialog select::picker(select){
+   background:linear-gradient(145deg,#ffffffde,#f1f8ffb8 60%,#ffffffcb);
+   backdrop-filter:blur(16px) saturate(150%);
+  }
+ }
+ dialog select option{
+  font-size:14px;min-height:39px;border-radius:13px;
+  padding:7px 12px;white-space:normal;overflow-wrap:anywhere;
+ }
+ dialog select option::checkmark{order:1;margin-left:auto;color:#125fce}
+ dialog select option:not(:disabled):hover{background:#1b5db712}
+ dialog select option:checked{font-weight:650;color:#0e52b6;background:#398bff24}
+ dialog select option:focus-visible{outline:2px solid #3473c8;outline-offset:-2px}
+ @media (pointer:coarse){dialog select option{min-height:44px}}
+ @media (prefers-reduced-motion:no-preference){
+  dialog select::picker-icon{transition:transform .2s var(--ease)}
+  dialog select::picker(select){animation:open-picker .24s var(--ease)}
+  @keyframes open-picker{from{opacity:0;transform:scale(.96,.93)}}
+ }
+}
+@media(max-width:390px){
+ dialog select.skill-lang{font-size:12px;padding-inline:7px}
+}

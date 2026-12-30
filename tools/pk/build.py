@@ -15,6 +15,7 @@ def data(path):
 def build():
     scripts=['pk-words','pk-engine','pk-ui','pk-teacher','pk-race']
     styles=read('src/pk.css').replace('url(../assets/flight.webp)','url(data:image/webp;base64,'+data('assets/flight.webp')+')')
+    styles+='\n'+read('src/select.css')
     font=ROOT/'assets/flight.woff2'
     if font.exists():
         styles=(
