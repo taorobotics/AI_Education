@@ -75,18 +75,76 @@
 
 查询脚本只用 Python 3.10+ 标准库，可离线查书目、原创互动内容和英语 PK 示范词库。它不搜索教材全文，只有部分知识点核对过 PDF 文件页码。
 
-复制这段安装提示词，发送给 Codex。
+**01　安装 Skill**
+
+将下面的提示词发给支持安装 Skill、能访问 GitHub 并运行 Python 的 AI 助手。若助手无法写入技能目录，请按下方平台指南手动安装。
 
 ```text
-请用 $skill-installer 从以下地址安装 textbook-shelf。如果已有同名 Skill，请先告诉我，不要覆盖。
+请从以下地址安装 textbook-shelf Skill。按当前 AI 助手支持的方式安装，按需在独立环境中安装依赖，并验证能否使用。若已有同名 Skill，请先告知我，不要覆盖。
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
 ```
 
-安装好后，在下一条消息里试试这条查询。如果 Codex 没有识别这个 Skill，可以重启 Codex 再试。
+**02　试用 Skill**
 
 ```text
-$textbook-shelf 请查人教版八年级物理上册的「光的折射」，给我互动插图链接和已核对的 PDF 文件页码。
+请用 textbook-shelf Skill 查找人教版八年级物理上册的「光的折射」，给我互动课链接和已核对的 PDF 文件页码。
 ```
+
+**按平台手动安装**　·　[下载 Skill ZIP](https://edu.quizwink.com/downloads/textbook-shelf-skill.zip)　·　[官网说明](https://edu.quizwink.com/?lang=zh#skill)　·　[查看源码](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf)
+
+<details>
+<summary><strong>Codex</strong></summary>
+
+解压后，将 `textbook-shelf/` 放入 `~/.agents/skills/`。也可以让 `$skill-installer` 从[源码目录](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf)安装。新开对话，用 `$textbook-shelf` 加上查询内容。
+
+[官方指南](https://developers.openai.com/codex/skills/)
+
+</details>
+
+<details>
+<summary><strong>Claude Code</strong></summary>
+
+解压后，将 `textbook-shelf/` 放入 `~/.claude/skills/`。在本机的 Claude Code 中输入 `/textbook-shelf`，再写下查询内容。
+
+[官方指南](https://code.claude.com/docs/en/skills)
+
+</details>
+
+<details>
+<summary><strong>Cursor</strong></summary>
+
+解压后，将 `textbook-shelf/` 放入项目的 `.cursor/skills/`。在该项目的 Agent 对话中发送上面的试用提示词。
+
+[官方指南](https://cursor.com/docs/context/skills)
+
+</details>
+
+<details>
+<summary><strong>Google Antigravity</strong></summary>
+
+解压后，将 `textbook-shelf/` 放入项目的 `.agents/skills/`。打开该工作区，发送上面的试用提示词。
+
+[官方指南](https://antigravity.google/docs/skills/)
+
+</details>
+
+<details>
+<summary><strong>腾讯 WorkBuddy</strong></summary>
+
+在「技能」中依次选择「添加技能」「上传技能」，选择本地技能包。若要求选择文件夹，请先解压并选中含 `SKILL.md` 的 `textbook-shelf/`。确认技能已启用，再发送试用提示词。
+
+[官方指南](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
+
+</details>
+
+<details>
+<summary><strong>ChatGPT</strong></summary>
+
+若工作区支持上传，在 Skills 中选 Add，再选 Upload from your computer，按界面提示上传技能包。运行查询需要工作区允许执行 Python。
+
+[官方指南](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+
+</details>
 
 ## <a name="labs"></a><img src=".github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　互动插图
 

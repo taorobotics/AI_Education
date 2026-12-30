@@ -90,20 +90,31 @@ def check_site(browser, mobile):
         step('LinoRoute links')
 
         click('[data-action="skill"]')
-        field = find('#sheet textarea')
-        prompt = field.input_value()
-        assert prompt in (Path(__file__).resolve().parents[1] / 'README.md').read_text(encoding='utf8')
         # Test both clipboard paths without writing to the user's clipboard.
         page.evaluate("""() => Object.defineProperty(navigator,'clipboard',{configurable:true,
             value:{writeText:async text=>{window.copied=text}}})""")
-        click('#copy-skill')
-        assert page.evaluate('window.copied') == prompt
-        page.evaluate('delete navigator.clipboard')
+        for lang in ('zh', 'zh-Hant', 'en', 'ja'):
+            find('.skill-lang').select_option(lang)
+            readme = 'README.md' if lang == 'zh' else f'i18n/README.{lang}.md'
+            text = (Path(__file__).resolve().parents[1] / readme).read_text(encoding='utf8')
+            for index, selector in enumerate(('#copy-skill', '#copy-query')):
+                prompt = find('.skill-prompt p').nth(index).text_content()
+                assert prompt in text and '$' not in prompt and 'Codex' not in prompt
+                click(selector)
+                assert page.evaluate('window.copied') == prompt
+            assert find('.skill-install details[open]').count() == 0
+            assert find('.skill-install details').count() == 6
+            for guide in find('.skill-install details').all():
+                guide.locator('summary').click()
+                assert guide.locator('p').is_visible()
+                assert guide.locator('a').last.get_attribute('href') in text
+                guide.locator('summary').click()
+            assert find('#sheet').evaluate('el => el.scrollWidth <= el.clientWidth + 1')
         page.evaluate("Object.defineProperty(navigator,'clipboard',{configurable:true,value:undefined})")
-        click('#copy-skill')
-        assert field.evaluate('el=>el.selectionStart===0 && el.selectionEnd===el.value.length')
+        click('#copy-query')
+        assert page.evaluate('window.getSelection().toString()') == prompt
         page.evaluate('delete navigator.clipboard')
-        step('copy skill installation prompt')
+        step('localized Skill prompts and platform guides')
         click('#sheet [data-action=dismiss]')
         page.evaluate('window.scrollTo(0,0)')
 

@@ -11,6 +11,15 @@ QR_SLOTS = {'contact': ['wechat-official.png', 'wechat.jpg', 'wechat-backup.jpg'
             'support': ['wechat-pay.png', 'alipay.jpg']}
 SECTIONS = ['recommended', 'books', 'skill', 'labs', 'flight', 'catalog', 'setup', 'license', *QR_SLOTS]
 SKILL_URL = 'https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf'
+SKILL_ZIP = 'https://edu.quizwink.com/downloads/textbook-shelf-skill.zip'
+PLATFORM_GUIDES = {
+    'Codex': '~/.agents/skills/',
+    'Claude Code': '~/.claude/skills/',
+    'Cursor': '.cursor/skills/',
+    'Google Antigravity': '.agents/skills/',
+    'WorkBuddy': 'SKILL.md',
+    'ChatGPT': 'Upload from your computer',
+}
 
 
 def check(guide):
@@ -53,11 +62,19 @@ def check(guide):
         ], (guide, section)
     skill = chapters['skill']
     assert 'Python 3.10+' in skill, guide
-    prompts = re.findall(r'^```text\n(.+?)\n```$', skill, re.M | re.S)
+    # Copyable prompts work independently of client-specific commands.
+    default = skill.split('<details>', 1)[0]
+    prompts = re.findall(r'^```text\n(.+?)\n```$', default, re.M | re.S)
     assert len(prompts) == 2, (guide, 'expected installation and query prompts')
     install, query = prompts
-    assert '$skill-installer' in install and SKILL_URL in install.splitlines(), guide
-    assert query.startswith('$textbook-shelf ') and 'PDF' in query, guide
+    assert SKILL_URL in install.splitlines() and 'textbook-shelf' in query and 'PDF' in query, guide
+    assert not re.search(r'\$(?:skill-installer|textbook-shelf)|(?<!\w)/textbook-shelf', default), guide
+    assert SKILL_ZIP in default and f'https://edu.quizwink.com/?lang={lang}#skill' in default, guide
+    panels = re.findall(r'<details>\s*<summary>(.*?)</summary>(.*?)</details>', skill, re.S)
+    for platform, marker in PLATFORM_GUIDES.items():
+        assert platform not in default, (guide, platform)
+        matches = [body for title, body in panels if platform in title]
+        assert len(matches) == 1 and marker in matches[0], (guide, platform)
     local = set()
     links = re.findall(r'(?:src|href)="([^"]+)"|\]\(([^)]+)\)', text)
     for html, md in links:

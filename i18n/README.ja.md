@@ -77,20 +77,76 @@
 
 検索には Python 3.10+ の標準ライブラリだけを使います。目録、オリジナルの図解、英語の単語対戦用のサンプルリストをオフラインで検索できます。教科書の本文は検索対象外です。PDF のページ番号を確認済みのテーマは一部に限られます。
 
-次のプロンプトをコピーして Codex に送り、Skill をインストールします。
+**01　スキルをインストール**
+
+スキルをインストールでき、GitHub へのアクセスと Python の実行が可能な AI アシスタントに、次のプロンプトを送ってください。スキルの保存先に書き込めない場合は、下の手順で手動インストールしてください。
 
 ```text
-$skill-installer を使って、次の URL から textbook-shelf をインストールしてください。
-同名の Skill がすでにある場合は、上書きせずに知らせてください。
+以下のリンクから textbook-shelf Skill を、この AI アシスタントに対応した方法でインストールしてください。必要な依存パッケージは専用の環境にインストールし、動作を確認してください。同名のスキルがある場合は上書きせず、先に知らせてください。
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
 ```
 
-インストール後、次のメッセージでこの質問を試してみてください。Skill が見つからない場合は、Codex を再起動してもう一度お試しください。
+**02　スキルを試す**
 
 ```text
-$textbook-shelf 人教版の 8 年生用物理教科書（上巻）で「光の屈折」（光的折射）を探してください。
-図解へのリンクと、確認済みの PDF ファイル上のページ番号を教えてください。
+textbook-shelf Skill を使って、人教版の 8 年生用物理教科書（上巻）で「光の屈折」（光的折射）を探してください。図解付きの授業へのリンクと、確認済みの PDF ファイル上のページ番号を教えてください。
 ```
+
+**環境別の手動インストール**　·　[スキルの ZIP をダウンロード](https://edu.quizwink.com/downloads/textbook-shelf-skill.zip)　·　[公式サイトの使い方](https://edu.quizwink.com/?lang=ja#skill)　·　[ソースを見る](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf)
+
+<details>
+<summary><strong>Codex</strong></summary>
+
+ZIP を展開し、`textbook-shelf/` を `~/.agents/skills/` に置きます。`$skill-installer` に[ソースフォルダー](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf)からのインストールを依頼することもできます。新しいチャットで `$textbook-shelf` に続けて質問を入力します。
+
+[公式ガイド](https://developers.openai.com/codex/skills/)
+
+</details>
+
+<details>
+<summary><strong>Claude Code</strong></summary>
+
+ZIP を展開し、`textbook-shelf/` を `~/.claude/skills/` に置きます。ローカルの Claude Code で `/textbook-shelf` に続けて質問を入力します。
+
+[公式ガイド](https://code.claude.com/docs/en/skills)
+
+</details>
+
+<details>
+<summary><strong>Cursor</strong></summary>
+
+ZIP を展開し、`textbook-shelf/` をプロジェクトの `.cursor/skills/` に置きます。そのプロジェクトで Agent のチャットを開き、上の質問例を送信します。
+
+[公式ガイド](https://cursor.com/docs/context/skills)
+
+</details>
+
+<details>
+<summary><strong>Google Antigravity</strong></summary>
+
+ZIP を展開し、`textbook-shelf/` をプロジェクトの `.agents/skills/` に置きます。そのワークスペースを開き、上の質問例を送信します。
+
+[公式ガイド](https://antigravity.google/docs/skills/)
+
+</details>
+
+<details>
+<summary><strong>WorkBuddy</strong></summary>
+
+「技能」で「添加技能」「上传技能」の順に選び、ローカルのパッケージを指定します。フォルダーを求められた場合は ZIP を展開し、`SKILL.md` が入った `textbook-shelf/` を選択します。スキルが有効になったことを確認し、質問例を送信します。
+
+[公式ガイド](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
+
+</details>
+
+<details>
+<summary><strong>ChatGPT</strong></summary>
+
+ワークスペースでアップロードが許可されている場合は、Skills で Add、次に Upload from your computer を選び、案内に従ってスキルをアップロードします。検索には Python の実行権限が必要です。
+
+[公式ガイド](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+
+</details>
 
 ## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　体験できる図解
 

@@ -1,15 +1,21 @@
 """Exercise a stand-alone copy of the skill without network or site source files."""
 import json
+from io import BytesIO
 from pathlib import Path
-import shutil
 import subprocess
 import sys
 import tempfile
+from zipfile import ZipFile
+
+from package_skill import FILES, skill_zip
 
 
 def check(root):
     skill = root / 'skills with spaces' / 'textbook-shelf'
-    shutil.copytree(Path(__file__).resolve().parents[1] / 'skills/textbook-shelf', skill)
+    with ZipFile(BytesIO(skill_zip())) as archive:
+        assert archive.testzip() is None
+        assert set(archive.namelist()) == {'textbook-shelf/' + name for name in (*FILES, 'LICENSE')}
+        archive.extractall(skill.parent)
 
     def query(*args):
         result = subprocess.check_output(

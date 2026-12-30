@@ -77,20 +77,76 @@ Try comparing the first volume (上册) of the Chinese language textbook (语文
 
 The search script uses only the Python 3.10+ standard library. It searches the catalog, original interactive lessons and Word Flight sample lists offline. It doesn't search the full text of textbooks. Only some topics have verified PDF page numbers.
 
-Copy this installation prompt into Codex.
+**01　Install the skill**
+
+Send this prompt to an AI assistant that can install skills, access GitHub and run Python. If it cannot write to the skills directory, follow the manual steps below.
 
 ```text
-Use $skill-installer to install textbook-shelf from the URL below.
-If a skill with that name already exists, let me know and leave it untouched.
+Install the textbook-shelf Skill from the link below using the method supported by this AI assistant. Install any required dependencies in an isolated environment and verify that the skill works. If a skill with the same name exists, let me know before overwriting it.
 https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf
 ```
 
-After installation, try this in your next message. If Codex can't find the skill, restart Codex and try again.
+**02　Try the skill**
 
 ```text
-$textbook-shelf Find “Refraction of light” (光的折射) in Grade 8 Physics, Volume 1 (人教版).
-Give me the link to the interactive diagram and the verified page number in the PDF.
+Use the textbook-shelf Skill to find “Refraction of light” (光的折射) in Grade 8 Physics, Volume 1 (人教版). Give me the interactive lesson link and the verified page number in the PDF.
 ```
+
+**Manual installation by platform**　·　[Download Skill ZIP](https://edu.quizwink.com/downloads/textbook-shelf-skill.zip)　·　[Website guide](https://edu.quizwink.com/?lang=en#skill)　·　[View source](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf)
+
+<details>
+<summary><strong>Codex</strong></summary>
+
+Unzip the archive and place `textbook-shelf/` in `~/.agents/skills/`. You can also ask `$skill-installer` to install it from the [source folder](https://github.com/taorobotics/AI_Education/tree/main/skills/textbook-shelf). Start a new chat and type `$textbook-shelf` followed by your question.
+
+[Official guide](https://developers.openai.com/codex/skills/)
+
+</details>
+
+<details>
+<summary><strong>Claude Code</strong></summary>
+
+Unzip the archive and place `textbook-shelf/` in `~/.claude/skills/`. In a local Claude Code session, type `/textbook-shelf` followed by your question.
+
+[Official guide](https://code.claude.com/docs/en/skills)
+
+</details>
+
+<details>
+<summary><strong>Cursor</strong></summary>
+
+Unzip the archive and place `textbook-shelf/` in the project’s `.cursor/skills/` folder. Send the sample query above in an Agent chat in that project.
+
+[Official guide](https://cursor.com/docs/context/skills)
+
+</details>
+
+<details>
+<summary><strong>Google Antigravity</strong></summary>
+
+Unzip the archive and place `textbook-shelf/` in the project’s `.agents/skills/` folder. Open that workspace and send the sample query above.
+
+[Official guide](https://antigravity.google/docs/skills/)
+
+</details>
+
+<details>
+<summary><strong>WorkBuddy</strong></summary>
+
+In Skills, choose Add Skill, then Upload Skill. Select the local package. If prompted for a folder, unzip the archive and select the `textbook-shelf/` folder containing `SKILL.md`. Check that the skill is enabled, then send the sample query.
+
+[Official guide](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
+
+</details>
+
+<details>
+<summary><strong>ChatGPT</strong></summary>
+
+If your workspace supports uploads, open Skills, select Add, then Upload from your computer and follow the prompts to upload the skill package. Your workspace must allow Python execution for queries to run.
+
+[Official guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+
+</details>
 
 ## <a name="labs"></a><img src="../.github/readme/icons/labs.svg" width="28" align="absmiddle" alt=""> 04　Interactive diagrams
 

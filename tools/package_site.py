@@ -1,6 +1,7 @@
 """Build a portable, allowlisted site bundle without textbook binaries or caches."""
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
+from package_skill import ZIP_NAME, skill_zip
 
 base = Path(__file__).resolve().parents[1]
 out = base / "output" / "bookshelf.zip"
@@ -20,6 +21,7 @@ include = ["index.html","pk.html","README.md","LICENSE",".gitignore","src/*.js",
            "skills/textbook-shelf/scripts/query.py","skills/textbook-shelf/assets/index.json"]
 files = sorted({p for pattern in include for p in base.glob(pattern) if p.is_file()})
 with ZipFile(out, "w", compression=ZIP_DEFLATED, compresslevel=9) as z:
+    z.writestr('downloads/' + ZIP_NAME, skill_zip())
     for p in files:
         assert p.suffix.lower() in {"", ".html",".js",".mjs",".cjs",".css",".svg",".png",".jpg",".webp",".woff2",".txt",".json",".jsonl",".md",".py",".gitignore",".csv",".yaml"}
         z.write(p,p.relative_to(base).as_posix())
@@ -31,4 +33,4 @@ with ZipFile(out) as z:
     assert {"i18n/README.en.md", "i18n/README.ja.md", "i18n/README.zh-Hant.md", ".github/readme/cover.svg"} <= set(z.namelist())
     assert {"src/grade-previews.js", *(f"docs/images/grades/{i}.webp" for i in range(1,10))} <= set(z.namelist())
     assert {"index.html","pk.html","src/catalog.js","src/covers.js","LICENSE","docs/images/bookshelf.webp","docs/classroom-pk.html","vendor/pdfjs/engine.js","assets/fonts/noto-sans-sc/v41/OFL.txt"} <= set(z.namelist())
-print(f"{out.name}   {len(files)} files   {out.stat().st_size:,} bytes")
+print(f"{out.name}   {len(files)+1} files   {out.stat().st_size:,} bytes")
